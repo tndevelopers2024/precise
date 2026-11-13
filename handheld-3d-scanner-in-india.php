@@ -440,7 +440,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="iga-icon-circle"><img src="assets/images/3d-handheld-scanner/iga_icon1.png" alt="Icon"></div>
                         <h4 class="iga-title">Quality Inspection</h4>
                         <p class="iga-desc">Compare parts to CAD and generate inspection reports with GD&T and color maps.</p>
-                        <a href="3d-scanners-by-application.php#v-pills-profile" class="btn-learn-more">Learn More</a>
+                        <!-- <a href="3d-scanners-by-application.php#v-pills-profile" class="btn-learn-more">Learn More</a> -->
                     </div>
                 </div>
 
@@ -453,7 +453,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="iga-icon-circle"><img src="assets/images/3d-handheld-scanner/iga_icon2.png" alt="Icon"></div>
                         <h4 class="iga-title">Reverse Engineering</h4>
                         <p class="iga-desc">Convert physical parts into editable CAD models for redesign or documentation.</p>
-                        <a href="3d-scanners-by-application.php#v-pills-home" class="btn-learn-more">Learn More</a>
+                        <!-- <a href="3d-scanners-by-application.php#v-pills-home" class="btn-learn-more">Learn More</a> -->
                     </div>
                 </div>
 
@@ -466,7 +466,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="iga-icon-circle"><img src="assets/images/3d-handheld-scanner/iga_icon3.png" alt="Icon"></div>
                         <h4 class="iga-title">Casting Validation</h4>
                         <p class="iga-desc">Validate castings and forgings for dimensional conformity and defects.</p>
-                        <a href="3d-scanners-by-application.php#v-pills-profile" class="btn-learn-more">Learn More</a>
+                        <!-- <a href="3d-scanners-by-application.php#v-pills-profile" class="btn-learn-more">Learn More</a> -->
                     </div>
                 </div>
 
@@ -479,7 +479,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="iga-icon-circle"><img src="assets/images/3d-handheld-scanner/iga_icon4.png" alt="Icon"></div>
                         <h4 class="iga-title">Tool & Die Inspection</h4>
                         <p class="iga-desc">Inspect molds, dies and tooling to ensure precision before production.</p>
-                        <a href="3d-scanners-by-application.php#v-pills-profile" class="btn-learn-more">Learn More</a>
+                        <!-- <a href="3d-scanners-by-application.php#v-pills-profile" class="btn-learn-more">Learn More</a> -->
                     </div>
                 </div>
 
@@ -492,7 +492,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="iga-icon-circle"><img src="assets/images/3d-handheld-scanner/iga_icon5.png" alt="Icon"></div>
                         <h4 class="iga-title">Automotive Manufacturing</h4>
                         <p class="iga-desc">BMW, panels, interior tooling and supplier quality inspection.</p>
-                        <a href="best-3d-scanners-for-automotive.php" class="btn-learn-more">Learn More</a>
+                        <!-- <a href="best-3d-scanners-for-automotive.php" class="btn-learn-more">Learn More</a> -->
                     </div>
                 </div>
 
@@ -506,7 +506,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="iga-icon-circle"><img src="assets/images/3d-handheld-scanner/iga_icon6.png" alt="Icon"></div>
                         <h4 class="iga-title">Aerospace Inspection</h4>
                         <p class="iga-desc">High-accuracy inspection for complex aerospace components.</p>
-                        <a href="3d-scanners-for-aerospace.php" class="btn-learn-more">Learn More</a>
+                        <!-- <a href="3d-scanners-for-aerospace.php" class="btn-learn-more">Learn More</a> -->
                     </div>
                 </div>
             </div>

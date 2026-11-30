@@ -1,718 +1,896 @@
-<!DOCTYPE html>
+<?php
+session_start();
+ini_set('upload_max_filesize', '40000M');
+ini_set('post_max_size', '40000M');
+ini_set('max_input_time', 300000);
+ini_set('max_execution_time', '-1');
+?>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name text-white="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PMI Based Inspection | 3D Inspection Service</title>
-    <meta name="description" content="Geomagic control X, 3D software services, product development, PMI tools for NDT testing, PMI safety inspection, PMI modeling service for CAD">
-    <meta name="keywords" content="">
     <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Scan Based PMI Inspection | Precise3DM</title>
+    <meta name="description" content="Discover professional scan-based PMI inspection services. Reliable measurement and analysis for your parts.">
+    <meta name="keywords" content="PMI inspection, scan based inspection, 3D scanning, Precise3DM">
     <meta name="robots" content="index, follow" />
     <meta name="googlebot" content="index, follow" />
     <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="revisit-after" content="7 days" />
-    <meta name="twitter:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
-    <meta name="twitter:card" content="Precise3dm" />
-    <meta name="twitter:site" content="@precise3d_m" />
-    <meta property="twitter:title" content="PMI Based Inspection | 3D Inspection Service"/> 
-    <meta name="twitter:description" content="Geomagic control X, 3D software services, product development, PMI tools for NDT testing, PMI safety inspection, PMI modeling service for CAD" />
-    <meta property="og:type" content="3D Scanning" />
-    <meta property="og:title" content="PMI Based Inspection | 3D Inspection Service " />
-    <meta property="og:url" content="https://www.precise3dm.com/pmi-based-inspection.php" />
-    <meta property="twitter:url" content="https://www.precise3dm.com/pmi-based-inspection.php" />
-    <meta property="og:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
-    <meta property="og:description" content="Geomagic control X, 3D software services, product development, PMI tools for NDT testing, PMI safety inspection, PMI modeling service for CAD" />
-    <link rel="canonical" href="https://www.precise3dm.com/pmi-based-inspection.php"/>
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
-    <!--bootstrap css-->
+
+    <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
-    <!-- custom css-->
+
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <!-- Slick Carousel CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Site-Wide CSS -->
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="stylesheet" href="assets/css/optical-blue-light.css">
-    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
-    <link rel="stylesheet" href="assets/css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="assets/css/parametric-cad.css">
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-96527116-1"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
+    <link rel="stylesheet" href="assets/css/index.css">
 
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-        gtag('js', new Date());
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/scan-based-pmi-inspection.css">
 
-        gtag('config', 'UA-96527116-1');
-    </script>
-    <!-- Facebook Pixel Code -->
-    <script>
-        ! function(f, b, e, v, n, t, s) {
-            if (f.fbq) return;
-            n = f.fbq = function() {
-                n.callMethod ?
-                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
-            };
-            if (!f._fbq) f._fbq = n;
-            n.push = n;
-            n.loaded = !0;
-            n.version = '2.0';
-            n.queue = [];
-            t = b.createElement(e);
-            t.async = !0;
-            t.src = v;
-            s = b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t, s)
-        }(window, document, 'script',
-            'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '2980089008869976');
-        fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2980089008869976&ev=PageView&noscript=1" /></noscript>
-    <!-- End Facebook Pixel Code -->
-    <script type="text/javascript">
-        _linkedin_partner_id = "2283548";
-        window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
-        window._linkedin_data_partner_ids.push(_linkedin_partner_id);
-    </script>
-    <script type="text/javascript">
-        (function() {
-            var s = document.getElementsByTagName("script")[0];
-            var b = document.createElement("script");
-            b.type = "text/javascript";
-            b.async = true;
-            b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
-            s.parentNode.insertBefore(b, s);
-        })();
-    </script>
-    
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org/", 
-      "@type": "BreadcrumbList", 
-      "itemListElement": [{
-        "@type": "ListItem", 
-        "position": 1, 
-        "name": "Precise3DM",
-        "item": "https://www.precise3dm.com/"  
-      },{
-        "@type": "ListItem", 
-        "position": 2, 
-        "name": "PMI Based Inspection",
-        "item": "https://www.precise3dm.com/pmi-based-inspection.php"  
-      }]
-    }
-    </script>
-    
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.precise3dm.com/pmi-based-inspection.php"
-      },
-      "headline": "PMI Based Inspection | 3D Inspection Service",
-      "description": "Geomagic control X, 3D software services, product development, PMI tools for NDT testing, PMI safety inspection, PMI modeling service for CAD",
-      "image": "https://www.precise3dm.com/assets/images/about-logo.png",  
-      "author": {
-        "@type": "Organization",
-        "name": "Precise3DM",
-        "url": "https://www.precise3dm.com/"
-      },  
-      "publisher": {
-        "@type": "Organization",
-        "name": "Precise3DM",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.precise3dm.com/assets/images/Precise%20Logos-08.png"
-        }
-      },
-      "datePublished": "2025-04-20",
-      "dateModified": "2025-05-01"
-    }
-    </script>
-
-
-    
-    <noscript>
-        <img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=2283548&fmt=gif" />
-    </noscript>
-    
-    <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5FX95R9');</script>
-<!-- End Google Tag Manager -->
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
 </head>
-<style>
-  	html{
-      scroll-padding-top:150px;
-   }
-    .need-to-fixtop{
-        position:fixed;
-        top:195px;
-    }
-    #myTabnew li a i{
-        float:right;
-        padding-top:4px;
-    }
-</style>
+
 <body>
-    
-     <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FX95R9"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-
-    <!-- header start -->
     <?php include('includes/header.php'); ?>
-    <!-- header end -->
 
-    <!--about us banner section start-->
-    <section id="pmi-based-inspection" class="pt-4">
-        <div class="container">
-            <div class="row h-300">
+    <!-- Main Content Starts Here -->
+
+    <!-- Hero Section Starts -->
+    <section class="sbpi-hero-section">
+        <div class="sbpi-container container-fluid">
+            <!-- Top Right: Contact Phone -->
+            <div class="sbpi-hero-top-contact d-flex justify-content-end pt-4">
+                <div class="sbpi-contact-item d-flex align-items-center">
+                    <img src="assets/images/scan-based-pmi-inspection/phone-icon.png" alt="Phone" class="sbpi-contact-icon">
+                    <div class="sbpi-contact-text">
+                        <strong>Call us now</strong><br>
+                        <a href="tel:+919840478347">+91 98404 78347</a> <span class="divider">|</span> <a href="tel:+916374406179">+91 63744 06179</a>
+                    </div>
+                </div>
             </div>
-        </div>
-        <div class="heading m-320">
-            <div class="container">
-                <div class="row ">
-                    <div class="col-md-6 aboutus-herohead pl-0">
-                        <h1>PMI Based Inspection</h1>
+
+            <div class="row align-items-center mt-3 position-relative pb-4">
+                <!-- Left Side -->
+                <div class="col-lg-5 pb-4">
+                    <h1 class="sbpi-hero-title">Scan Based PMI Inspection</h1>
+                    <h3 class="sbpi-hero-subtitle">(PRODUCT MANUFACTURING INFORMATION)</h3>
+                    <p class="sbpi-hero-desc">
+                        Use PMI Information From CAD and
+                        Quickly Measure Predefined Dimensions
+                        on Scan Data
+                    </p>
+
+                    <!-- Buttons -->
+                    <div class="d-flex flex-wrap gap-3 mb-5" style="gap: 12px;">
+                        <a href="3d-inspection-software-in-india.php" class="sca-hero-btn">3D Inspection software</a>
+                        <a href="Get-3d-scan-service-quote.php" class="sca-hero-btn">Request a Quote</a>
+                        <a href="Book-demo-get-quote-for-3D-scanner.php" class="sca-hero-btn">Book a Live Demo</a>
+                    </div>
+
+                    <!-- Email Section Directly Below Buttons -->
+                    <div class="sbpi-contact-item d-flex align-items-center mb-2">
+                        <img src="assets/images/scan-based-pmi-inspection/mail-logo.png" alt="Email" class="sbpi-contact-icon">
+                        <div class="sbpi-contact-text">
+                            <strong>Email us</strong><br>
+                            <a href="mailto:sm@precise3dm.com">sm@precise3dm.com</a> <span class="divider">|</span> <a href="mailto:sales@precise3dm.com">sales@precise3dm.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side -->
+                <div class="col-lg-7 pb-5">
+                    <div class="sbpi-hero-bg-image"></div>
+                </div>
+
+                <!-- Absolute Right Stats -->
+                <div class="sbpi-absolute-stats">
+                    <div class="d-flex justify-content-center align-items-start text-center flex-wrap sbpi-hero-features">
+                        <div class="sbpi-feature-item">
+                            <img src="assets/images/scan-based-pmi-inspection/hero-stat-1.svg" alt="100% Digital Inspection" class="sbpi-feature-icon">
+                            <p class="sbpi-feature-label">100% Digital<br>Inspection</p>
+                        </div>
+                        <div class="sbpi-feature-item">
+                            <img src="assets/images/scan-based-pmi-inspection/hero-stat-2.svg" alt="Automated PMI Measurement" class="sbpi-feature-icon">
+                            <p class="sbpi-feature-label">Automated<br>PMI<br>Measurement</p>
+                        </div>
+                        <div class="sbpi-feature-item">
+                            <img src="assets/images/scan-based-pmi-inspection/hero-stat-3.svg" alt="High Accuracy Results" class="sbpi-feature-icon">
+                            <p class="sbpi-feature-label">High Accuracy<br>Results</p>
+                        </div>
+                        <div class="sbpi-feature-item">
+                            <img src="assets/images/scan-based-pmi-inspection/hero-stat-4.svg" alt="Consistent Process" class="sbpi-feature-icon">
+                            <p class="sbpi-feature-label">Consistent<br>Process</p>
+                        </div>
+                        <div class="sbpi-feature-item">
+                            <img src="assets/images/scan-based-pmi-inspection/hero-stat-5.svg" alt="Detailed Reporting" class="sbpi-feature-icon">
+                            <p class="sbpi-feature-label">Detailed<br>Reporting</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!-- about us banner section end-->
+    <!-- Hero Section Ends -->
 
-    <!-- about us section starts-->
-    <section id="aboutus-bg" class="pb-3">
-        <div class="aboutus-sec2">
-
+    <!-- About Section Starts -->
+    <section class="sbpi-about-section">
+        <div class="sbpi-container container-fluid">
+            <div class="sbpi-about-card">
+                <p class="sbpi-about-text">
+                    Leverage the full power of Product Manufacturing Information (PMI) to automate inspection. Import PMI from your CAD model and instantly measure all defined dimensions, GD&T, and annotations on 3D scan data with high accuracy and speed.
+                </p>
+            </div>
         </div>
-        <div class="container mt-4">
-            <div class="row">
-                <div class="col-md-4 cad-left-pills">
-                    <div class="w-100">
-                        <div class="my-stick-nav">
-                            <ul class="nav" id="myTabnew">
-                                <li class="nav-item">
-                                    <a class="nav-link active" id="overview-tab" href="#overview">OVERVIEW <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="workflow-tab" href="#workflow">WORKFLOW <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="imagegallery-tab" href="#imagegallery">IMAGE GALLERY <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="videogallery-tab" href="#videogallery">VIDEO GALLERY <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                
-                                <li class="nav-item">
-                                    <a class="nav-link" id="cadindustry-tab" href="#cadindustry">INDUSTRY <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="whatsnext-tab" href="#whatsnext">WHAT'S NEXT <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="cadblog-tab" href="#rel_blog">BLOGS<i class="fas fa-angle-right"></i></a>
-                                </li>
+    </section>
+    <!-- About Section Ends -->
+
+    <!-- How It Works Section Starts -->
+    <section class="sbpi-how-section">
+        <div class="sbpi-container container-fluid">
+            <h2 class="sbpi-how-section-title">How Scan Based PMI Inspection Works</h2>
+            <div class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-4 mt-2">
+
+                <!-- Card 1 -->
+                <div class="col py-4">
+                    <div class="sbpi-how-card">
+                        <div class="sbpi-how-number">1</div>
+                        <h4 class="sbpi-how-title">IMPORT CAD WITH PMI</h4>
+                        <p class="sbpi-how-text">Import CAD model containing PMI (dimensions, GD&T, datums, notes).</p>
+                        <img src="assets/images/scan-based-pmi-inspection/how-1.png" alt="Import CAD" class="sbpi-how-img">
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col py-4">
+                    <div class="sbpi-how-card">
+                        <div class="sbpi-how-number">2</div>
+                        <h4 class="sbpi-how-title">SCAN COMPONENT</h4>
+                        <p class="sbpi-how-text">Capture the physical part using a high accuracy 3D scanner.</p>
+                        <img src="assets/images/scan-based-pmi-inspection/how-2.png" alt="Scan Component" class="sbpi-how-img">
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col py-4">
+                    <div class="sbpi-how-card">
+                        <div class="sbpi-how-number">3</div>
+                        <h4 class="sbpi-how-title">ALIGN TO CAD</h4>
+                        <p class="sbpi-how-text">Align scan data to the CAD model using best-fit alignment.</p>
+                        <img src="assets/images/scan-based-pmi-inspection/how-3.png" alt="Align to CAD" class="sbpi-how-img">
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col py-4">
+                    <div class="sbpi-how-card">
+                        <div class="sbpi-how-number">4</div>
+                        <h4 class="sbpi-how-title">MEASURE PMI</h4>
+                        <p class="sbpi-how-text">All PMI dimensions and GD&T are automatically measured on scan data.</p>
+                        <img src="assets/images/scan-based-pmi-inspection/how-4.png" alt="Measure PMI" class="sbpi-how-img">
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col py-4">
+                    <div class="sbpi-how-card">
+                        <div class="sbpi-how-number">5</div>
+                        <h4 class="sbpi-how-title">GENERATE REPORT</h4>
+                        <p class="sbpi-how-text">Generate detailed inspection report with PASS / FAIL results.</p>
+                        <img src="assets/images/scan-based-pmi-inspection/how-5.png" alt="Generate Report" class="sbpi-how-img">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- How It Works Section Ends -->
+
+    <!-- What Can Be Measured Section Starts -->
+    <section class="sbpi-what-section">
+        <div class="sbpi-container container-fluid">
+            <h2 class="sbpi-what-title">WHAT CAN BE MEASURED USING PMI?</h2>
+
+            <div class="row row-cols-2 row-cols-md-4 row-cols-lg-6 g-4 justify-content-center">
+
+                <!-- Item 1 -->
+                <div class="col py-3">
+                    <div class="sbpi-what-item">
+                        <div class="sbpi-what-icon-circle">
+                            <img src="assets/images/scan-based-pmi-inspection/what-1.svg" alt="LINEAR DIMENSIONS">
+                        </div>
+                        <h4 class="sbpi-what-text">LINEAR<br>DIMENSIONS</h4>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="col py-3">
+                    <div class="sbpi-what-item">
+                        <div class="sbpi-what-icon-circle">
+                            <img src="assets/images/scan-based-pmi-inspection/what-2.svg" alt="DIAMETERS & RADII">
+                        </div>
+                        <h4 class="sbpi-what-text">DIAMETERS<br>& RADII</h4>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="col py-3">
+                    <div class="sbpi-what-item">
+                        <div class="sbpi-what-icon-circle">
+                            <img src="assets/images/scan-based-pmi-inspection/what-3.svg" alt="HOLE PATTERNS">
+                        </div>
+                        <h4 class="sbpi-what-text">HOLE<br>PATTERNS</h4>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="col py-3">
+                    <div class="sbpi-what-item">
+                        <div class="sbpi-what-icon-circle">
+                            <img src="assets/images/scan-based-pmi-inspection/what-4.svg" alt="DATUMS & DATUM TARGETS">
+                        </div>
+                        <h4 class="sbpi-what-text">DATUMS<br>& DATUM TARGETS</h4>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="col py-3">
+                    <div class="sbpi-what-item">
+                        <div class="sbpi-what-icon-circle">
+                            <img src="assets/images/scan-based-pmi-inspection/what-5.svg" alt="GD&T">
+                        </div>
+                        <h4 class="sbpi-what-text">GD&T</h4>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="col py-3">
+                    <div class="sbpi-what-item">
+                        <div class="sbpi-what-icon-circle">
+                            <img src="assets/images/scan-based-pmi-inspection/what-6.svg" alt="ANGLES">
+                        </div>
+                        <h4 class="sbpi-what-text">ANGLES</h4>
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="col py-3">
+                    <div class="sbpi-what-item">
+                        <div class="sbpi-what-icon-circle">
+                            <img src="assets/images/scan-based-pmi-inspection/what-7.svg" alt="PROFILE TOLERANCES">
+                        </div>
+                        <h4 class="sbpi-what-text">PROFILE<br>TOLERANCES</h4>
+                    </div>
+                </div>
+
+                <!-- Item 8 -->
+                <div class="col py-3">
+                    <div class="sbpi-what-item">
+                        <div class="sbpi-what-icon-circle">
+                            <img src="assets/images/scan-based-pmi-inspection/what-8.svg" alt="POSITION TOLERANCES">
+                        </div>
+                        <h4 class="sbpi-what-text">POSITION<br>TOLERANCES</h4>
+                    </div>
+                </div>
+
+                <!-- Item 9 -->
+                <div class="col py-3">
+                    <div class="sbpi-what-item">
+                        <div class="sbpi-what-icon-circle">
+                            <img src="assets/images/scan-based-pmi-inspection/what-9.svg" alt="RUNOUT TOLERANCES">
+                        </div>
+                        <h4 class="sbpi-what-text">RUNOUT<br>TOLERANCES</h4>
+                    </div>
+                </div>
+
+                <!-- Item 10 -->
+                <div class="col py-3">
+                    <div class="sbpi-what-item">
+                        <div class="sbpi-what-icon-circle">
+                            <img src="assets/images/scan-based-pmi-inspection/what-8.svg" alt="SYMMETRY">
+                        </div>
+                        <h4 class="sbpi-what-text">SYMMETRY</h4>
+                    </div>
+                </div>
+
+                <!-- Item 11 -->
+                <div class="col py-3">
+                    <div class="sbpi-what-item">
+                        <div class="sbpi-what-icon-circle">
+                            <img src="assets/images/scan-based-pmi-inspection/what-8.svg" alt="THICKNESS">
+                        </div>
+                        <h4 class="sbpi-what-text">THICKNESS</h4>
+                    </div>
+                </div>
+
+                <!-- Item 12 -->
+                <div class="col py-3">
+                    <div class="sbpi-what-item">
+                        <div class="sbpi-what-icon-circle">
+                            <img src="assets/images/scan-based-pmi-inspection/what-8.svg" alt="NOTES & OTHER ANNOTATIONS">
+                        </div>
+                        <h4 class="sbpi-what-text">NOTES & OTHER<br>ANNOTATIONS</h4>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- What Can Be Measured Section Ends -->
+
+    <!-- Why PMI Section Starts -->
+    <section class="sbpi-why-section">
+        <div class="sbpi-container container-fluid">
+            <div class="row g-5 align-items-center">
+
+                <!-- Left Side -->
+                <div class="col-lg-6">
+                    <div class="sbpi-why-left-card">
+                        <h2 class="sbpi-why-title">WHY USE PMI FOR INSPECTION?</h2>
+                        <ul class="sbpi-why-list">
+                            <li>Eliminates manual dimension creation</li>
+                            <li>100% reliable reference from CAD</li>
+                            <li>Faster inspection setup</li>
+                            <li>Automatically updates with CAD changes</li>
+                            <li>Reduces human error</li>
+                            <li>Consistent and repeatable process</li>
+                            <li>Complete traceability and documentation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right Side -->
+                <div class="col-lg-6">
+                    <h2 class="sbpi-report-title">PMI Inspection Report Example</h2>
+                    <div class="table-responsive sbpi-report-table-wrapper">
+                        <table class="table sbpi-report-table table-bordered mb-0">
+                            <thead>
+                                <tr>
+                                    <th class="bg-dark-header">ID</th>
+                                    <th>TYPE</th>
+                                    <th>NOMINAL</th>
+                                    <th>MEASURED</th>
+                                    <th>DEVIATION</th>
+                                    <th>TOLERANCE</th>
+                                    <th>STATUS</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>D1</strong></td>
+                                    <td>Ø</td>
+                                    <td>12.50</td>
+                                    <td>12.48</td>
+                                    <td>-0.02</td>
+                                    <td>±0.10</td>
+                                    <td class="status-pass">PASS</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>D2</strong></td>
+                                    <td>Ø</td>
+                                    <td>8.00</td>
+                                    <td>8.06</td>
+                                    <td>+0.06</td>
+                                    <td>±0.10</td>
+                                    <td class="status-pass">PASS</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>D3</strong></td>
+                                    <td>Ø</td>
+                                    <td>0.20<br>A B M</td>
+                                    <td>0.18</td>
+                                    <td>-0.02</td>
+                                    <td>0.20</td>
+                                    <td class="status-pass">PASS</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>D4</strong></td>
+                                    <td>//</td>
+                                    <td>0.05 A</td>
+                                    <td>0.04</td>
+                                    <td>-0.01</td>
+                                    <td>0.05</td>
+                                    <td class="status-pass">PASS</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>D5</strong></td>
+                                    <td>&#x22A5;</td>
+                                    <td>0.10 A</td>
+                                    <td>0.09</td>
+                                    <td>-0.01</td>
+                                    <td>0.10</td>
+                                    <td class="status-pass">PASS</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>D6</strong></td>
+                                    <td>&#x2220;</td>
+                                    <td>90.00&deg;</td>
+                                    <td>90.02&deg;</td>
+                                    <td>+0.02&deg;</td>
+                                    <td>±0.20&deg;</td>
+                                    <td class="status-pass">PASS</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>D7</strong></td>
+                                    <td>&mdash;</td>
+                                    <td>18.50</td>
+                                    <td>18.48</td>
+                                    <td>-0.02</td>
+                                    <td>±0.10</td>
+                                    <td class="status-pass">PASS</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Why PMI Section Ends -->
+
+    <!-- Software Used Section Starts -->
+    <section class="sbpi-software-section">
+        <div class="sbpi-container container-fluid">
+            <h2 class="sbpi-software-main-title">Software Used</h2>
+
+            <div class="row align-items-center mt-5">
+                <!-- Left Side -->
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <h3 class="sbpi-software-subtitle">Geomagic Control X</h3>
+                    <ul class="sbpi-software-list mt-4">
+                        <li><span class="sbpi-tick-circle">&#10003;</span> Native PMI Support</li>
+                        <li><span class="sbpi-tick-circle">&#10003;</span> Automated PMI Measurement</li>
+                        <li><span class="sbpi-tick-circle">&#10003;</span> GD&T Evaluation</li>
+                        <li><span class="sbpi-tick-circle">&#10003;</span> Scan to CAD Comparison</li>
+                        <li><span class="sbpi-tick-circle">&#10003;</span> Inspection Reporting</li>
+                        <li><span class="sbpi-tick-circle">&#10003;</span> SPC & Batch Inspection</li>
+                    </ul>
+                </div>
+
+                <!-- Right Side -->
+                <div class="col-lg-7 text-center">
+                    <img src="assets/images/scan-based-pmi-inspection/software-used.png" alt="Geomagic Control X" class="img-fluid">
+                </div>
+            </div>
+
+            <!-- Button Below -->
+            <div class="text-center mt-5">
+                <a href="geomagic-control-x-3d-inspection-software.php" class="sbpi-know-more-btn">Know More</a>
+            </div>
+        </div>
+    </section>
+    <!-- Software Used Section Ends -->
+
+    <!-- Recommended Scanners Section Starts -->
+    <section class="sbpi-scanners-section">
+        <div class="sbpi-container container-fluid">
+            <h2 class="sbpi-scanners-main-title">Recommended 3D Scanners</h2>
+
+            <div class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-4 mt-2">
+                <!-- Scanner 1 -->
+                <div class="col py-3">
+                    <div class="sbpi-scanner-card">
+                        <h4 class="sbpi-scanner-title">AutoScan Inspec 2</h4>
+                        <div class="sbpi-scanner-img-wrapper">
+                            <img src="assets/images/scan-based-pmi-inspection/scanner-1.png" alt="AutoScan Inspec 2" class="sbpi-scanner-img">
+                        </div>
+                        <div class="sbpi-scanner-list-wrapper">
+                            <ul class="sbpi-scanner-list">
+                                <li>Up to 200 mm</li>
+                                <li>High Accuracy</li>
+                                <li>Small Parts</li>
                             </ul>
                         </div>
+                        <a href="automatic-desktop-3d-scanner.php" class="sbpi-scanner-btn">Know More</a>
                     </div>
-                    
                 </div>
-                <div class="col-md-8 mt-3">
-                    <div class="" id="myTabContentnew">
-                        <div class="" id="overview">
-                            <h4>Overview</h4>
-                            <div class="overview-cont">
-                                <h6>PMI Based inspection</h6>
-                                <p>PMI in the computer-aided design stands for Product Manufacturing Information. PMI is non-geometric data included within a 3D CAD file. Rather than relying on 2D drawings or digital documents to convey engineering or manufacturing data, it can all be embedded within the original CAD file.  The attributes include Geometric Dimensions and Tolerances (GD&T), 3D annotation dimensions, and surface finishes. The manufacturing 3D inspection software includes features like pockets, slots, surfaces, and holes. So PMI is meant to convey information, or translate, from the CAD model to the Manufacturing. PMI eliminates the need for 2D drawings by creating manufacturing information directly on the 3D model. The direct import and evaluation of PMI data including tolerance specifications from 3D design models accelerate new product developments and production processes by 3D measurement planning on the CAD data set.</p>
-                                
-                            </div>
-                        </div>
-                        <!-- workflow tabs -->
-                        <div class="mt-5" id="workflow">
-                            <h4>WORKFLOW</h4>
-                            <div class="owl-carousel owl-theme chennai-carousel-box owl-prev-set">
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/pmi-based-inspection/1) Open Software.png" alt="PMI-safety-inspection" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>1</span>
-                                        </div>
-                                        <p>Open Software</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/pmi-based-inspection/2) Click on Menu Tab.png" alt="PMI-safety-inspection" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>2</span>
-                                        </div>
-                                        <p>Click on Menu Tab</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/pmi-based-inspection/3) select PMI Step.png" alt="PMI-safety-inspection" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>3</span>
-                                        </div>
-                                        <p>Select PMI Step</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/pmi-based-inspection/4) Shows all PMI Information.png" alt="PMI-safety-inspection" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>4</span>
-                                        </div>
-                                        <p> Shows all PMI Information</p>
-                                    </div>
-                                </div>
-                                
-                                </div>
-                                
-                                
-                            </div>
-                        </div>
-                        <!-- workflow tabs end-->
-                        <!-- image tabs -->
-                        <div class="mt-5" id="imagegallery">
-                            <h4>IMAGE</h4>
-                            <div id="demo" class="carousel slide" data-ride="carousel">
 
-                                <!-- Indicators -->
-                                <ul class="carousel-indicators">
-                                    <li data-target="#demo" data-slide-to="0" class="active"></li>
-                                    <li data-target="#demo" data-slide-to="1"></li>
-                                    <li data-target="#demo" data-slide-to="2"></li>
-                                </ul>
-
-                                <!-- The slideshow -->
-                                <div class="carousel-inner">
-                                    <div class="carousel-item active">
-                                        <img src="assets/images/pmi-based-inspection/PMI.png" alt="PMI-safety-inspection">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>PMI Based Inspection</p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <img src="assets/images/pmi-based-inspection/PMI.png" alt="PMI-safety-inspection">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>PMI Based Inspection</p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <img src="assets/images/pmi-based-inspection/PMI.png" alt="PMI-safety-inspection">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>PMI Based Inspection</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Left and right controls -->
-                                <a class="carousel-control-prev" href="#demo" data-slide="prev">
-                                    <span class="carousel-control-prev-icon"></span>
-                                </a>
-                                <a class="carousel-control-next" href="#demo" data-slide="next">
-                                    <span class="carousel-control-next-icon"></span>
-                                </a>
-                            </div>
+                <!-- Scanner 2 -->
+                <div class="col py-3">
+                    <div class="sbpi-scanner-card">
+                        <h4 class="sbpi-scanner-title">OptimScan 5M Plus</h4>
+                        <div class="sbpi-scanner-img-wrapper">
+                            <img src="assets/images/scan-based-pmi-inspection/scanner-2.png" alt="OptimScan 5M Plus" class="sbpi-scanner-img">
                         </div>
-                        <!-- image tabs end-->
-                        <!-- video tabs -->
-                        <div class="mt-5" id="videogallery">
-                            <h4>VIDEO</h4>
-                            <div id="demo1" class="carousel slide" data-ride="carousel">
-
-                                <!-- Indicators -->
-                                <ul class="carousel-indicators">
-                                    <li data-target="#demo1" data-slide-to="0" class="active"></li>
-                                    <li data-target="#demo1" data-slide-to="1"></li>
-                                    <li data-target="#demo1" data-slide-to="2"></li>
-                                </ul>
-
-                                <!-- The slideshow -->
-                                <div class="carousel-inner">
-                                    <div class="carousel-item active">
-                                        <iframe width="100%" height="345" src="https://www.youtube.com/embed/NbseNpAxAVI" allow="autoplay" id="einscan_h_vdo">
-                                        </iframe>
-                                        <div class="text-center py-4 bg-white">
-                                            <p>PMI Based Inspection</p>
-                                        </div>
-                                    </div>
-                                    <!--<div class="carousel-item">-->
-                                    <!--    <iframe width="100%" height="345" src="https://www.youtube.com/embed/E5VhABS2rPY" allow="autoplay" id="einscan_h_vdo">-->
-                                    <!--    </iframe>-->
-                                    <!--    <div class="text-center py-4 bg-white">-->
-                                    <!--        <p>PMI Based Inspection</p>-->
-                                    <!--    </div>-->
-                                    <!--</div>-->
-                                    <!--<div class="carousel-item">-->
-                                    <!--    <iframe width="100%" height="345" src="https://www.youtube.com/embed/E5VhABS2rPY" allow="autoplay" id="einscan_h_vdo">-->
-                                    <!--    </iframe>-->
-                                    <!--    <div class="text-center py-4 bg-white">-->
-                                    <!--        <p>PMI Based Inspection</p>-->
-                                    <!--    </div>-->
-                                    <!--</div>-->
-                                </div>
-                                <!-- Left and right controls -->
-                                <a class="carousel-control-prev" href="#demo1" data-slide="prev">
-                                    <span class="carousel-control-prev-icon"></span>
-                                </a>
-                                <a class="carousel-control-next" href="#demo1" data-slide="next">
-                                    <span class="carousel-control-next-icon"></span>
-                                </a>
-                            </div>
+                        <div class="sbpi-scanner-list-wrapper">
+                            <ul class="sbpi-scanner-list">
+                                <li>Up to 200 mm</li>
+                                <li>High Accuracy</li>
+                                <li>Small Parts</li>
+                            </ul>
                         </div>
-                        <!-- video tabs end-->
-                        <div class="mt-5" id="cadindustry">
-                            <h4>INDUSTRIES WE SERVE</h4>
-                            <!--industry serve section start -->
-                            <div class="container indus-bg">
-                                <div class="row ">
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-1.svg" class="img-fluid" alt="PMI-safety-inspection-Automative"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Automotive</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-2.svg" class="img-fluid" alt="PMI-safety-inspection-Aerospace"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Aerospace</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-3.svg" class="img-fluid" alt="PMI-safety-inspection-Education"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Education</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-4.svg" class="img-fluid" alt="PMI-safety-inspection-Die-Casting"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Die Casting</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-5.svg" class="img-fluid" alt="PMI-safety-inspection"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">EV</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-6.svg" class="img-fluid" alt="PMI-safety-inspection-Mining"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Mining</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-7.svg" class="img-fluid" alt="PMI-safety-inspection-Die-Moulds"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Die and molds</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-8.svg" class="img-fluid" alt="PMI-safety-inspection-Plastic-Components"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Plastic Components</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--row end-->
-                                <!--row start-->
-                                <div class="row ">
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-9.svg" class="img-fluid" alt="PMI-safety-inspection-Pumps-Valves"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Pumps and Valves</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-10.svg" class="img-fluid" alt="PMI-safety-inspection-Consumer-Products"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Consumer Products</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-11.svg" class="img-fluid" alt="PMI-safety-inspection-Heavy-Engineering"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Heavy Engineering</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-12.svg" class="img-fluid" alt="PMI-safety-inspection-Textile-Industry"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Textile Industry</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-13.svg" class="img-fluid" alt="PMI-safety-inspection-Constrution-Machienry"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Construction Machinery</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-15.svg" class="img-fluid" alt="PMI-safety-inspection-Press-Tools"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Press Tools and Sheet Metals</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-16.svg" class="img-fluid" alt="PMI-safety-inspection-Power-Energy"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Power and Energy</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-17.svg" class="img-fluid" alt="PMI-safety-inspection-Defence"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Defence</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--row end-->
-                                <!--row start-->
-                                <div class="row ">
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-18.svg" class="img-fluid" alt="PMI-safety-inspection-Jewellery"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Jewellery</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-19.svg" class="img-fluid" alt="PMI-safety-inspection-Enginering-Service"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Enginering Service</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-20.svg" class="img-fluid" alt="PMI-safety-inspection-Archeology-Heritage-Preservation"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Archeology</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-21.svg" class="img-fluid" alt="PMI-safety-inspection-Agricultural-Machinery"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Agricultural Machinery</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-22.svg" class="img-fluid" alt="PMI-safety-inspection-Tire-Industry"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Tire Industry</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-23.svg" class="img-fluid" alt="PMI-safety-inspection-Foundry"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Foundry</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--row end-->
-                            </div>
-                            <!--industry serve section end -->
-                        </div>
-                        <div class="mt-5" id="whatsnext">
-                            <h4>WHAT'S NEXT?</h4>
-                            <div class="overview-cont">
-                                <div class="row">
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/cx.jpeg" alt="PMI-safety-inspection">
-                                        <a href="https://precise3dm.com/geomagic-control-x-3d-inspection-software.php">Buy dedicated Reverse Engineering software</a>
-                                    </div>
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/upload.png" alt="PMI-safety-inspection">
-                                        <a href="scan-to-cad-service.php" >Upload your 3D Scan for converting into PMI Based Inspection</a>
-                                    </div>
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/Quote.png" alt="PMI-safety-inspection">
-                                        <a href="javascript:" data-toggle="modal" data-target=".bd-example-modal-sm">Submit your Request for Quote</a>
-                                    </div>
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/system.png" alt="PMI-safety-inspection">
-                                        <a href="javascript:" data-toggle="modal" data-target=".related-services-modal-sm">Related services</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Small modal -->
-                        <div class="modal fade bd-example-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
-                          <div class="modal-dialog modal-sm modal-dialog-centered">
-                            <div class="modal-content">
-                                <h5 class="mt-4 text-dark text-center">Get Quote</h5>
-                                 <?php
-                                    if (isset($_SESSION['status'])) {
-                                        if ($_SESSION['status'] == "success") {
-                                            echo "<div class='row status-div'>
-                                                    <p class='status-message'>Thanks for your interest in our 3d scanning cad service. You will receive the call and the quote from our business executives.</p>
-                                                    <div style='width: 100%'><a href='https://www.precise3dm.com/reverse-engineering-geomagic-design-x.php'><button class='step-form-btn'>Back</button></a></div></div>";
-                                        } else {
-                                            echo "<div class='row status-div'>
-                                                    <p class='status-message'>Oops...Something went wrong, please try again
-                                                </p><div style='width: 100%'><a href='javascript:void(0);'><button class='step-form-btn'>Back</button></a></div></div>";
-                                        }
-                                        unset($_SESSION['status']);
-                                    }else { ?>
-                                <form method="POST" action="webinar_submit.php" id="web_form" autocomplete="off">
-                                <div class="form-group cad-input-fields">
-                                    <input type="text" name="cadName" id="cadName" class="form-control" placeholder="Name*">
-                                    <input type="email" name="cadEmail" id="cadEmail" class="form-control" placeholder="Email*">
-                                    <input type="text" name="cadContnum" id="cadContnum" class="form-control" placeholder="Contact number*" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');" maxlength="10">
-                                    <input type="text" name="cadLocation" id="cadLocation" placeholder="Location" class="form-control">
-                                    <input type="text" name="cadCompanyname" id="cadCompanyname" placeholder="Company name" class="form-control">
-                                </div>
-                                <div class="text-center mb-4">
-                                    <button type="submit" class="btn" id="cadsubmit">Submit</button>
-                                </div>
-                            </form>
-                            <?php } ?>
-                            </div>
-                          </div>
-                        </div>
-                        <!-- Small modal -->
-                        <!-- Related services Small modal -->
-                         <div class="modal fade related-services-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
-                          <div class="modal-dialog modal-sm modal-dialog-centered">
-                            <div class="modal-content" style="padding:25px;">
-                            <a class="btn pre-btn my-2" href="https://precise3dm.com/3d-scanning-services-in-india.php" target="_blank">3D scanning Service</a>
-                            <a class="btn pre-btn my-2" href="https://precise3dm.com/3d-scanners-in-india.php" target="_blank">3D Scanner</a>
-                            <a class="btn pre-btn my-2" href="https://precise3dm.com/3d-software-provider-in-india.php" target="_blank">3D Software</a>
-                                     
-                            </div>
-                          </div>
-                        </div>
-                        <!-- Small modal -->
-                        <!--related blogs-->
-                        <div class="mt-5" id="rel_blog">
-                            <div class="row">
-                                <div class="col-12 mt-4">
-                                    <h4 class="">RELATED BLOGS</h4>
-                                </div>
-                                <div class="col-sm-6 mt-4 blog-cont">
-                                    <img src="assets/images/Scanto_parametric_CAD/1 import 3D mesh file.PNG" alt="PMI-safety-inspection" class="img-fluid">
-                                    <h5>Scan To Parametric CAD</h5>
-                                    <p>Parametric cad consists of a history-based feature
-                                        modeling tree that can be edited to make design
-                                    </p>
-                                    <a href="#">Read more</a>
-                                </div>
-                                <div class="col-sm-6 mt-4 blog-cont">
-                                    <img src="assets/images/Scanto_parametric_CAD/1 import 3D mesh file.PNG" alt="PMI-safety-inspection" class="img-fluid">
-                                    <h5>Scan To Parametric CAD</h5>
-                                    <p>Parametric cad consists of a history-based feature
-                                        modeling tree that can be edited to make design
-                                    </p>
-                                    <a href="#">Read more</a>
-                                </div>
-                                <div class="col-sm-6 mt-4 blog-cont">
-                                    <img src="assets/images/Scanto_parametric_CAD/1 import 3D mesh file.PNG" alt="PMI-safety-inspection" class="img-fluid">
-                                    <h5>Scan To Parametric CAD</h5>
-                                    <p>Parametric cad consists of a history-based feature
-                                        modeling tree that can be edited to make design
-                                    </p>
-                                    <a href="#">Read more</a>
-                                </div>
-                            </div>
-                        </div>
+                        <a href="OptimScan5M-Plus.php" class="sbpi-scanner-btn">Know More</a>
                     </div>
-                    
+                </div>
+
+                <!-- Scanner 3 -->
+                <div class="col py-3">
+                    <div class="sbpi-scanner-card">
+                        <h4 class="sbpi-scanner-title">FreeScan Combo</h4>
+                        <div class="sbpi-scanner-img-wrapper">
+                            <img src="assets/images/scan-based-pmi-inspection/scanner-3.png" alt="FreeScan Combo" class="sbpi-scanner-img">
+                        </div>
+                        <div class="sbpi-scanner-list-wrapper">
+                            <ul class="sbpi-scanner-list">
+                                <li>Up to 200 mm</li>
+                                <li>High Accuracy</li>
+                                <li>Small Parts</li>
+                            </ul>
+                        </div>
+                        <a href="FreeScan-Combo.php" class="sbpi-scanner-btn">Know More</a>
+                    </div>
+                </div>
+
+                <!-- Scanner 4 -->
+                <div class="col py-3">
+                    <div class="sbpi-scanner-card">
+                        <h4 class="sbpi-scanner-title">FreeScan Trio</h4>
+                        <div class="sbpi-scanner-img-wrapper">
+                            <img src="assets/images/scan-based-pmi-inspection/scanner-4.png" alt="FreeScan Trio" class="sbpi-scanner-img">
+                        </div>
+                        <div class="sbpi-scanner-list-wrapper">
+                            <ul class="sbpi-scanner-list">
+                                <li>Up to 200 mm</li>
+                                <li>High Accuracy</li>
+                                <li>Small Parts</li>
+                            </ul>
+                        </div>
+                        <a href="freescan-trio-triple-camera-handheld-laser-3D-scanner.php" class="sbpi-scanner-btn">Know More</a>
+                    </div>
+                </div>
+
+                <!-- Scanner 5 -->
+                <div class="col py-3">
+                    <div class="sbpi-scanner-card">
+                        <h4 class="sbpi-scanner-title">FreeScan Omni</h4>
+                        <div class="sbpi-scanner-img-wrapper">
+                            <img src="assets/images/scan-based-pmi-inspection/scanner-5.png" alt="FreeScan Omni" class="sbpi-scanner-img">
+                        </div>
+                        <div class="sbpi-scanner-list-wrapper">
+                            <ul class="sbpi-scanner-list">
+                                <li>Up to 200 mm</li>
+                                <li>High Accuracy</li>
+                                <li>Small Parts</li>
+                            </ul>
+                        </div>
+                        <a href="freescan-omni.php" class="sbpi-scanner-btn">Know More</a>
+                    </div>
                 </div>
             </div>
         </div>
-        <!-- Who we are division start -->
     </section>
-    <!-- Workflow Section Starts Here -->
-    <hr class="separator">
+    <!-- Recommended Scanners Section Ends -->
+
+    <!-- Deliverables Section Starts -->
+    <section class="sbpi-deliverables-section">
+        <div class="sbpi-container container-fluid">
+            <h2 class="sbpi-deliverables-main-title">Deliverables</h2>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-6 g-4 mt-2">
+                <!-- Card 1 -->
+                <div class="col py-3">
+                    <div class="sbpi-deliverables-card">
+                        <h4 class="sbpi-deliverables-title">Complete 3D<br>Scan Data</h4>
+                        <div class="sbpi-deliverables-img-wrapper">
+                            <img src="assets/images/scan-based-pmi-inspection/deliverables-1.png" alt="Complete 3D Scan Data" class="sbpi-deliverables-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col py-3">
+                    <div class="sbpi-deliverables-card">
+                        <h4 class="sbpi-deliverables-title">PMI Inspection<br>Report</h4>
+                        <div class="sbpi-deliverables-img-wrapper">
+                            <img src="assets/images/scan-based-pmi-inspection/deliverables-2.png" alt="PMI Inspection Report" class="sbpi-deliverables-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col py-3">
+                    <div class="sbpi-deliverables-card">
+                        <h4 class="sbpi-deliverables-title">Dimensional<br>Deviation<br>(PASS / FAIL)<br>Report</h4>
+                        <div class="sbpi-deliverables-img-wrapper">
+                            <img src="assets/images/scan-based-pmi-inspection/deliverables-3.png" alt="Dimensional Deviation Report" class="sbpi-deliverables-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col py-3">
+                    <div class="sbpi-deliverables-card">
+                        <h4 class="sbpi-deliverables-title">Report<br>(PDF Format)</h4>
+                        <div class="sbpi-deliverables-img-wrapper">
+                            <img src="assets/images/scan-based-pmi-inspection/deliverables-4.png" alt="Report (PDF Format)" class="sbpi-deliverables-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col py-3">
+                    <div class="sbpi-deliverables-card">
+                        <h4 class="sbpi-deliverables-title">Report<br>(PPT Format)</h4>
+                        <div class="sbpi-deliverables-img-wrapper">
+                            <img src="assets/images/scan-based-pmi-inspection/deliverables-5.png" alt="Report (PPT Format)" class="sbpi-deliverables-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col py-3">
+                    <div class="sbpi-deliverables-card">
+                        <h4 class="sbpi-deliverables-title">Report<br>(Excel Format)</h4>
+                        <div class="sbpi-deliverables-img-wrapper">
+                            <img src="assets/images/scan-based-pmi-inspection/deliverables-6.png" alt="Report (Excel Format)" class="sbpi-deliverables-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Deliverables Section Ends -->
+
+    <!-- CAPEX / OPEX Section Starts -->
+    <section class="sbpi-capex-opex-section">
+        <div class="sbpi-container container-fluid">
+            <div class="row g-4">
+                <!-- Option 1: CAPEX -->
+                <div class="col-lg-6">
+                    <div class="sbpi-co-card sbpi-capex-card">
+                        <h3 class="sbpi-co-title">OPTION 1: CAPEX</h3>
+                        <h4 class="sbpi-co-subtitle">BUILD YOUR OWN INSPECTION<br>CAPABILITY</h4>
+
+                        <ul class="sbpi-co-list">
+                            <li><span class="sbpi-capex-tick">&#10004;</span> Industrial 3D Scanner</li>
+                            <li><span class="sbpi-capex-tick">&#10004;</span> Geomagic Control X Software</li>
+                            <li><span class="sbpi-capex-tick">&#10004;</span> Training & Implementation</li>
+                            <li><span class="sbpi-capex-tick">&#10004;</span> Technical Support</li>
+                            <li><span class="sbpi-capex-tick">&#10004;</span> Long Term ROI</li>
+                        </ul>
+
+                        <a href="contact-us.php" class="sbpi-co-btn">Talk to Product Expert</a>
+                    </div>
+                </div>
+
+                <!-- Option 2: OPEX -->
+                <div class="col-lg-6">
+                    <div class="sbpi-co-card sbpi-opex-card">
+                        <h3 class="sbpi-co-title">OPTION 2: OPEX</h3>
+                        <h4 class="sbpi-co-subtitle">OUTSOURCE PMI INSPECTION AS A<br>SERVICE</h4>
+
+                        <ul class="sbpi-co-list">
+                            <li><span class="sbpi-capex-tick">&#10004;</span> Send Your Parts</li>
+                            <li><span class="sbpi-capex-tick">&#10004;</span> Onsite or In-House Scanning</li>
+                            <li><span class="sbpi-capex-tick">&#10004;</span> Expert PMI Inspection</li>
+                            <li><span class="sbpi-capex-tick">&#10004;</span> Fast Turnaround Time</li>
+                            <li><span class="sbpi-capex-tick">&#10004;</span> No Software Investment</li>
+                        </ul>
+
+                        <a href="Get-3d-scan-service-quote.php" class="sbpi-co-btn">Request Inspection Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- CAPEX / OPEX Section Ends -->
+
+    <!-- Testimonial Section Starts -->
+    <section class="sbpi-testimonial-section">
+        <div class="sbpi-container container-fluid">
+            <div class="sbpi-testimonial-container">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-5 justify-content-center">
+
+                    <!-- Item 1 -->
+                    <div class="col">
+                        <div class="sbpi-testimonial-item">
+                            <img src="assets/images/scan-based-pmi-inspection/Testimonial-1.svg" alt="50+ Industrial 3D Scanners" class="sbpi-testimonial-icon">
+                            <div class="sbpi-testimonial-title">50+</div>
+                            <div class="sbpi-testimonial-subtitle">INDUSTRIAL 3D<br>SCANNERS</div>
+                            <div class="sbpi-testimonial-text">Installed<br>Across India</div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="col">
+                        <div class="sbpi-testimonial-item">
+                            <img src="assets/images/scan-based-pmi-inspection/testimonial-2.svg" alt="5000+ Components Inspected" class="sbpi-testimonial-icon">
+                            <div class="sbpi-testimonial-title">5000+</div>
+                            <div class="sbpi-testimonial-subtitle">COMPONENTS<br>INSPECTED</div>
+                            <div class="sbpi-testimonial-text">Across<br>Multiple<br>Industries</div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="col">
+                        <div class="sbpi-testimonial-item">
+                            <img src="assets/images/scan-based-pmi-inspection/testimonial-3.svg" alt="100+ Manufacturing Customers" class="sbpi-testimonial-icon">
+                            <div class="sbpi-testimonial-title">100+</div>
+                            <div class="sbpi-testimonial-subtitle">MANUFACTURING<br>CUSTOMERS</div>
+                            <div class="sbpi-testimonial-text">Trusted by<br>OEMs &<br>Suppliers</div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="col">
+                        <div class="sbpi-testimonial-item">
+                            <img src="assets/images/scan-based-pmi-inspection/testimonial-4.svg" alt="Pan India Support" class="sbpi-testimonial-icon">
+                            <!-- No title for this one -->
+                            <div class="sbpi-testimonial-subtitle" style="margin-top: 10px;">PAN INDIA<br>SUPPORT</div>
+                            <div class="sbpi-testimonial-text">Sales, service<br>& Training<br>Network</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonial Section Ends -->
+
+    <!-- Contact Section Starts -->
+    <section class="sbpi-contact-section">
+        <div class="sbpi-container container-fluid">
+            <div class="row">
+                <!-- Left Side -->
+                <div class="col-lg-7">
+                    <h2 class="sbpi-contact-title">Ready to Convert Complex 3D Shapes into Accurate 2D Cutting Patterns?</h2>
+                    <p class="sbpi-contact-text">
+                        Whether you need outsourced pattern development services or want to establish a complete in-house scan-to-pattern workflow using ExactFlat and professional 3D scanners, Precise3DM can help.
+                    </p>
+
+                    <div class="sbpi-contact-info-block">
+                        <img src="assets/images/scan-based-pmi-inspection/phone-icon.png" alt="Phone" class="sbpi-contact-icon">
+                        <div class="sbpi-contact-details">
+                            <span class="sbpi-contact-label">Call us now</span>
+                            <span><a href="tel:+919840478347" style="color:inherit; text-decoration:none;">+91 98404 78347</a> <span style="color:#ff931e; margin:0 5px;">|</span> <a href="tel:+916374406179" style="color:inherit; text-decoration:none;">+91 63744 06179</a></span>
+                        </div>
+                    </div>
+
+                    <div class="sbpi-contact-info-block">
+                        <img src="assets/images/scan-based-pmi-inspection/mail-logo.png" alt="Mail" class="sbpi-contact-icon">
+                        <div class="sbpi-contact-details">
+                            <span class="sbpi-contact-label">Email us</span>
+                            <span><a href="mailto:sm@precise3dm.com" style="color:inherit; text-decoration:none;">sm@precise3dm.com</a> <span style="color:#ff931e; margin:0 5px;">|</span> <a href="mailto:sales@precise3dm.com" style="color:inherit; text-decoration:none;">sales@precise3dm.com</a></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side -->
+                <div class="col-lg-5">
+                    <div class="sbpi-contact-buttons-wrapper">
+                        <a href="#" class="sbpi-contact-btn sbpi-contact-btn-solid">Upload Scan Data</a>
+                        <a href="Book-demo-get-quote-for-3D-scanner.php" class="sbpi-contact-btn sbpi-contact-btn-outline">Schedule Live Demo</a>
+                        <a href="Book-demo-get-quote-for-3D-scanner.php" class="sbpi-contact-btn sbpi-contact-btn-solid">Request Technical Consultation</a>
+                        <a href="https://us02web.zoom.us/j/5903189768?pwd=T3VucDArMUY1NGxNRU1NMnJMYnVuQT09" class="sbpi-contact-btn sbpi-contact-btn-outline">Speak to a Pattern Development Expert Today</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section Ends -->
+
+    <!-- FAQ Section Starts -->
+    <section class="sbpi-faq-section">
+        <div class="sbpi-container container-fluid">
+            <h2 class="sbpi-faq-title">FREQUENTLY ASKED QUESTIONS</h2>
+            <div class="accordion sbpi-faq-accordion" id="sbpiFaqAccordion">
+
+                <!-- FAQ 1 -->
+                <div class="accordion-item sbpi-faq-item">
+                    <h2 class="accordion-header" id="faqHeading1">
+                        <button class="accordion-button collapsed sbpi-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
+                            What is the cost of handheld colour 3D scanning services?
+                        </button>
+                    </h2>
+                    <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#sbpiFaqAccordion">
+                        <div class="accordion-body sbpi-faq-body">
+                            Please contact us for a customized quote based on the size and complexity of your project.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="accordion-item sbpi-faq-item">
+                    <h2 class="accordion-header" id="faqHeading2">
+                        <button class="accordion-button collapsed sbpi-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                            What is colour 3D Scanning, and how does it differ from industrial 3D Scanning?
+                        </button>
+                    </h2>
+                    <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#sbpiFaqAccordion">
+                        <div class="accordion-body sbpi-faq-body">
+                            Colour 3D scanning captures both the geometry and the colour/texture of the object, while industrial 3D Scanning only captures the shape.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="accordion-item sbpi-faq-item">
+                    <h2 class="accordion-header" id="faqHeading3">
+                        <button class="accordion-button collapsed sbpi-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                            How long does it take when you do a 3D Scan with colour?
+                        </button>
+                    </h2>
+                    <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#sbpiFaqAccordion">
+                        <div class="accordion-body sbpi-faq-body">
+                            The time required depends on the size and complexity of the object. Simple objects take a few minutes, while complex ones may take hours.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="accordion-item sbpi-faq-item">
+                    <h2 class="accordion-header" id="faqHeading4">
+                        <button class="accordion-button collapsed sbpi-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                            Who benefits from Precise3DM's Handheld Color 3D Scanning Services?
+                        </button>
+                    </h2>
+                    <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#sbpiFaqAccordion">
+                        <div class="accordion-body sbpi-faq-body">
+                            Various industries including manufacturing, architecture, healthcare, and heritage preservation can benefit from our high-quality scanning services.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="accordion-item sbpi-faq-item">
+                    <h2 class="accordion-header" id="faqHeading5">
+                        <button class="accordion-button collapsed sbpi-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+                            Is your Colour 3D scanning service available for outdoor or indoor objects?
+                        </button>
+                    </h2>
+                    <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#sbpiFaqAccordion">
+                        <div class="accordion-body sbpi-faq-body">
+                            Yes, our services are highly flexible and available for both indoor and outdoor objects, depending on environmental conditions like lighting.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- FAQ Section Ends -->
+
+    <!-- Main Content Ends Here -->
+
     <?php include('includes/footer.php'); ?>
-    <!-- bootstrap links-->
-    <script src="assets/js/owl.carousel.min.js"></script>
-    <script src="assets/js/app.js"></script>
-    <script src="assets/js/highlight.js"></script>
-    <script src="assets/js/counter.js"></script>
-    <script src="assets/js/parametric-cad.js"></script>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="assets/js/bootstrap.bundle.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+        crossorigin="anonymous"></script>
+
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <!-- Slick Carousel JS -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
 </body>
 
 </html>

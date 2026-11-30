@@ -1634,6 +1634,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <li><a class="dropdown-item text-left py-2" href="automatic-desktop-3d-scanner.php">AutoScan Inspec 2</a></li>
                               </ul>
                             </li>
+                            <li class="dropdown-submenu">
+                              <a class="dropdown-item text-left py-2" href="automated-3d-scanning-inspection-solutions-for-smart-manufacturing.php">RobotScan</a>
+                            </li>
                           </ul>
                         </li>
                         <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
@@ -1653,7 +1656,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
                             href="entry-level-3d-scanners.php">Entry Level 3D Scanners</a>
                           <ul class="dropdown-menu">
-                            
+                            <li class="dropdown-submenu">
+                              <a class="dropdown-item text-left py-2" href="einstar-ez-go.php">Einstar EZ Go</a>
+                            </li>
                             <li class="dropdown-submenu">
                               <a class="dropdown-item text-left py-2" href="einstar-2.php">Einstar 2</a>
                             </li>
@@ -2373,6 +2378,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                       </li>
                     </ul>
                   </li>
+                  <li class="nav-item">
+                    <div class="mob-down-list sub-down-list">
+                      <a class="nav-link" href="automated-3d-scanning-inspection-solutions-for-smart-manufacturing.php">RobotScan</a>
+                    </div>
+                  </li>
                 </ul>
               </li>
               <li class="nav-item">
@@ -2408,6 +2418,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   </div>
                 </div>
                 <ul class="sub-menu">
+                  <li class="nav-item">
+                    <div class="mob-down-list sub-down-list">
+                      <a class="nav-link" href="einstar-ez-go.php">Einstar EZ Go</a>
+                    </div>
+                  </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
                       <a class="nav-link" href="einstar-2.php">Einstar 2</a>

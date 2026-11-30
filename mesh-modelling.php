@@ -1,717 +1,1061 @@
-<!DOCTYPE html>
+<?php
+session_start();
+ini_set('upload_max_filesize', '40000M');
+ini_set('post_max_size', '40000M');
+ini_set('max_input_time', 300000);
+ini_set('max_execution_time', '-1');
+?>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name text-white="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mesh Modelling | Reverse Engineering Service</title>
-    <meta name="description" content="Discover mesh modelling services by Precise3DM for accurate 3D model creation, reverse engineering, product design, and manufacturing workflows.">
-    <meta name="keywords" content="">
     <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>3D Laser & LiDAR Scan to Mesh Model | Precise3DM</title>
+    <meta name="description" content="Convert Point Clouds into Production-Ready Mesh Models for VFX, Color 3D Printing, Architecture, AR/VR, Digital Twins and Engineering Applications.">
+    <meta name="keywords" content="3D Laser, LiDAR, Scan to Mesh, Mesh Model, Precise3DM">
     <meta name="robots" content="index, follow" />
     <meta name="googlebot" content="index, follow" />
     <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="revisit-after" content="7 days" />
-    <meta name="twitter:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
-    <meta name="twitter:card" content="Precise3dm" />
-    <meta name="twitter:site" content="@precise3d_m" />
-    <meta property="twitter:title" content="Mesh Modelling | Reverse Engineering Service"/> 
-    <meta name="twitter:description" content="Discover mesh modelling services by Precise3DM for accurate 3D model creation, reverse engineering, product design, and manufacturing workflows." />
-    <meta property="og:type" content="3D Scanning" />
-    <meta property="og:title" content="Mesh Modelling | Reverse Engineering Service" />
-    <meta property="og:url" content="https://www.precise3dm.com/mesh-modelling.php" />
-    <meta property="twitter:url" content="https://www.precise3dm.com/mesh-modelling.php" />
-    <meta property="og:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
-    <meta property="og:description" content="Discover mesh modelling services by Precise3DM for accurate 3D model creation, reverse engineering, product design, and manufacturing workflows." />
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
-    <link rel="canonical" href="https://www.precise3dm.com/mesh-modelling.php" />
-    <!--bootstrap css-->
+
+    <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
-    <!-- custom css-->
+
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <!-- Slick Carousel CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Site-Wide CSS -->
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="stylesheet" href="assets/css/optical-blue-light.css">
+    <link rel="stylesheet" href="assets/css/index.css">
 
-    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
-    <link rel="stylesheet" href="assets/css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="assets/css/parametric-cad.css">
-    
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-96527116-1"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
+    <!-- Page Specific Styles -->
+    <link rel="stylesheet" href="assets/css/3d-scan-to-mesh-model.css">
 
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-        gtag('js', new Date());
-
-        gtag('config', 'UA-96527116-1');
-    </script>
-    <!-- Facebook Pixel Code -->
-    <script>
-        ! function(f, b, e, v, n, t, s) {
-            if (f.fbq) return;
-            n = f.fbq = function() {
-                n.callMethod ?
-                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
-            };
-            if (!f._fbq) f._fbq = n;
-            n.push = n;
-            n.loaded = !0;
-            n.version = '2.0';
-            n.queue = [];
-            t = b.createElement(e);
-            t.async = !0;
-            t.src = v;
-            s = b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t, s)
-        }(window, document, 'script',
-            'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '2980089008869976');
-        fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2980089008869976&ev=PageView&noscript=1" /></noscript>
-    <!-- End Facebook Pixel Code -->
-    <script type="text/javascript">
-        _linkedin_partner_id = "2283548";
-        window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
-        window._linkedin_data_partner_ids.push(_linkedin_partner_id);
-    </script>
-    <script type="text/javascript">
-        (function() {
-            var s = document.getElementsByTagName("script")[0];
-            var b = document.createElement("script");
-            b.type = "text/javascript";
-            b.async = true;
-            b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
-            s.parentNode.insertBefore(b, s);
-        })();
-    </script>
-    
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org/", 
-      "@type": "BreadcrumbList", 
-      "itemListElement": [{
-        "@type": "ListItem", 
-        "position": 1, 
-        "name": "Precise3DM",
-        "item": "https://www.precise3dm.com/"  
-      },{
-        "@type": "ListItem", 
-        "position": 2, 
-        "name": "Mesh Modelling",
-        "item": "https://www.precise3dm.com/mesh-modelling.php"  
-      }]
-    }
-    </script>
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.precise3dm.com/mesh-modelling.php"
-      },
-      "headline": "Mesh Modelling | Reverse Engineering Service",
-      "description": "mesh modelling service in india, geomagic design x software, 3d software, cad modelling",
-      "image": "https://www.precise3dm.com/assets/images/about-logo.png",  
-      "author": {
-        "@type": "Organization",
-        "name": "Precise3DM",
-        "url": "https://www.precise3dm.com/"
-      },  
-      "publisher": {
-        "@type": "Organization",
-        "name": "Precise3DM",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.precise3dm.com/assets/images/Precise%20Logos-08.png"
-        }
-      },
-      "datePublished": "2025-04-20",
-      "dateModified": "2025-05-01"
-    }
-    </script>
-
-    
-    <noscript>
-        <img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=2283548&fmt=gif" />
-    </noscript>
-    
-    <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5FX95R9');</script>
-<!-- End Google Tag Manager -->
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
 </head>
-<style>
-    .need-to-fixtop{
-        position:fixed;
-        top:115px;
-    }
-    #myTabnew li a i{
-        float:right;
-        padding-top:4px;
-    }
-</style>
+
 <body>
-     <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FX95R9"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-    <!-- header start -->
+
     <?php include('includes/header.php'); ?>
-    <!-- header end -->
 
-    <!--about us banner section start-->
-    <section id="mesh_modelling_banner" class="pt-4">
-        <div class="container">
-            <div class="row h-300">
-            </div>
-        </div>
-        <div class="heading m-320">
-            <div class="container">
-                <div class="row ">
-                    <div class="col-md-6 aboutus-herohead pl-0">
-                        <h1>Mesh Modeling</h1>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- about us banner section end-->
+    <!-- Main Content Starts Here -->
+    <main>
 
-    <!-- about us section starts-->
-    <section id="aboutus-bg" class="pb-3">
-        <div class="aboutus-sec2">
+        <!-- Hero Section Starts -->
+        <section class="stm-hero-section">
+            <div class="container-fluid stm-hero-container">
+                <div class="row">
 
-        </div>
-        <div class="container mt-4">
-            <div class="row">
-                <div class="col-md-4 cad-left-pills">
-                    <div class="w-100">
-                        <div class="my-stick-nav">
-                            <ul class="nav" id="myTabnew">
-                                <li class="nav-item">
-                                    <a class="nav-link active" id="overview-tab" href="#overview">OVERVIEW <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="workflow-tab" href="#workflow">WORKFLOW <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="imagegallery-tab" href="#imagegallery">IMAGE GALLERY <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="videogallery-tab" href="#videogallery">VIDEO GALLERY <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                
-                                <li class="nav-item">
-                                    <a class="nav-link" id="cadindustry-tab" href="#cadindustry">INDUSTRY <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="whatsnext-tab" href="#whatsnext">WHAT'S NEXT <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="cadblog-tab" href="#rel_blog">BLOGS<i class="fas fa-angle-right"></i></a>
-                                </li>
-                            </ul>
+                    <!-- Left Column -->
+                    <div class="col-lg-5 d-flex flex-column">
+                        <h1 class="stm-hero-title">
+                            <span class="stm-hero-title-black">3D Laser & LiDAR</span><br>
+                            <span class="stm-hero-title-orange">Scan to Mesh</span>
+                            <span class="stm-hero-title-black">Model</span>
+                        </h1>
+                        <p class="stm-hero-desc">
+                            Convert Point Clouds into Production-Ready Mesh Models for VFX, Color 3D Printing, Architecture, AR/VR, Digital Twins and Engineering Applications.
+                        </p>
+                        <div class="stm-btn-group">
+                            <a href="contact-us.php" class="stm-btn">Talk to 3D Experts</a>
+                            <a href="Book-demo-get-quote-for-3D-scanner.php" class="stm-btn">Schedule Live Demo</a>
                         </div>
-                    </div>
-                    
-                </div>
-                <div class="col-md-8 mt-3">
-                    <div class="" id="myTabContentnew">
-                        <div class="" id="overview">
-                            <h4>Overview</h4>
-                            <div class="overview-cont">
-                                <h6>Mesh Modeling</h6>
-                                <p>Mesh modeling is a vector representation of an irregular or organically shaped object. We can convert point-clouds or images into a mesh. As a result, from the mesh we can generate a surface created by triangles. Mesh modeling is a time-saving alternative compared to creating traditional CAD models. Stl files are usually meshes that can be changed, but the tools and processes are different. Any physically existing objects can be scanned with the help of a 3D scanner and the scan data is imported in 3D reverse engineering software like Geomagic Design X. Initially, the coordinates are aligned using Auto-segmentation features in all regions. The reference planes are defined and a mesh setup feature is selected. We can use surface and solid tools to define the mesh feature by extruding the model. Finally, using simple sketch features like chamfer or fillet, we can complete the CAD model and give it to the customer in the desired format.</p>
+
+                        <!-- Email Contact (Bottom Left) -->
+                        <div class="stm-hero-contact-bottom mt-auto pt-4">
+                            <img src="assets/images/3d-scan-to-mesh-model/mail-logo.png" alt="Email Us" class="stm-mail-icon">
+                            <div class="stm-contact-text-wrap">
+                                <span class="stm-contact-label" style="font-size:1.25rem;">Email us</span>
+                                <div>
+                                    <a href="mailto:sm@precise3dm.com" class="stm-emails">sm@precise3dm.com</a>
+                                    <span class="stm-email-sep">|</span>
+                                    <a href="mailto:sales@precise3dm.com" class="stm-emails">sales@precise3dm.com</a>
+                                </div>
                             </div>
                         </div>
-                        <!-- workflow tabs -->
-                        <div class="mt-5" id="workflow">
-                            <h4>WORKFLOW</h4>
-                            <div class="owl-carousel owl-theme chennai-carousel-box owl-prev-set">
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/mesh-modelling/1) import scan data.png" alt="mesh-modelling" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>1</span>
-                                        </div>
-                                        <p>import scan data</p>
+                    </div>
+
+                    <!-- Middle Column (Optional Center Images) -->
+                    <div class="col-lg-4 d-none d-lg-block">
+                        <div class="stm-center-images">
+                            <!-- Visual representation space for Point Cloud to Mesh Model -->
+                            <div class="stm-center-img-block mb-4">
+                                <div class="row text-center mb-2">
+                                    <div class="col-6"><span class="stm-center-img-title">LiDAR Point Cloud</span></div>
+                                    <div class="col-6"><span class="stm-center-img-title">Mesh Model</span></div>
+                                </div>
+                                <div class="row align-items-center text-center">
+                                    <div class="col-6">
+                                        <img src="assets/images/3d-scan-to-mesh-model/lidar-point-cloud.png" alt="Lidar Point Cloud" class="img-fluid">
+                                    </div>
+                                    <div class="col-6">
+                                        <img src="assets/images/3d-scan-to-mesh-model/mesh-model-hero-1.png" alt="Mesh Model" class="img-fluid">
                                     </div>
                                 </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/mesh-modelling/2) Fill Holes.png" alt="mesh-modelling" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>2</span>
-                                        </div>
-                                        <p>Fill Holes</p>
-                                    </div>
+                            </div>
+
+                            <!-- Visual representation space for 3D Laser Scan to Mesh Model -->
+                            <div class="stm-center-img-block mt-4">
+                                <div class="row text-center mb-2">
+                                    <div class="col-6"><span class="stm-center-img-title">3D Laser Scan</span></div>
+                                    <div class="col-6"><span class="stm-center-img-title">Mesh Model</span></div>
                                 </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/mesh-modelling/3) Processing mesh file into watertight.png" alt="mesh-modelling" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>3</span>
-                                        </div>
-                                        <p>Processing mesh file into watertight</p>
+                                <div class="row align-items-center text-center">
+                                    <div class="col-6">
+                                        <img src="assets/images/3d-scan-to-mesh-model/3d-laser-scan.png" alt="Laser Scan to Mesh" class="img-fluid" style="max-height: 250px;">
                                     </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/mesh-modelling/4) Trim with Plane.png" alt="mesh-modelling" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>4</span>
-                                        </div>
-                                        <p>Trim with Plane</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/mesh-modelling/5) Closing bottom face.png" alt="mesh-modelling" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>5</span>
-                                        </div>
-                                        <p>Closing bottom face</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/mesh-modelling/6) Aligning the mesh data.png" alt="mesh-modelling" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>6</span>
-                                        </div>
-                                        <p>Aligning the mesh data</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/mesh-modelling/7) Mesh modelling output.png" alt="mesh-modelling" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>7</span>
-                                        </div>
-                                        <p>Mesh modelling output</p>
+                                    <div class="col-6">
+                                        <img src="assets/images/3d-scan-to-mesh-model/mesh-model-hero-2.png" alt="Mesh Model" class="img-fluid" style="max-height: 250px;">
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        <!-- workflow tabs end-->
-                        <!-- image tabs -->
-                        <div class="mt-5" id="imagegallery">
-                            <h4>IMAGE</h4>
-                            <div id="demo" class="carousel slide" data-ride="carousel">
+                    </div>
 
-                                <!-- Indicators -->
-                                <ul class="carousel-indicators">
-                                    <li data-target="#demo" data-slide-to="0" class="active"></li>
-                                    <li data-target="#demo" data-slide-to="1"></li>
-                                    <li data-target="#demo" data-slide-to="2"></li>
+                    <!-- Right Column -->
+                    <div class="col-lg-3">
+                        <div class="stm-apps-wrapper">
+
+                            <!-- Phone Contact (Top Right) -->
+                            <div class="stm-hero-contact-top w-100 mb-5">
+                                <img src="assets/images/3d-scan-to-mesh-model/phone-icon.png" alt="Call Us" class="stm-phone-icon">
+                                <div class="stm-contact-text-wrap">
+                                    <span class="stm-contact-label">Call us now</span>
+                                    <span class="stm-contact-numbers"><a href="tel:+919840478347" class="stm-contact-link">+91 98404 78347</a> | <a href="tel:+916374406179" class="stm-contact-link">+91 63744 06179</a></span>
+                                </div>
+                            </div>
+
+                            <div class="w-100 text-end pe-4">
+                                <div class="stm-apps-tag">Applications</div>
+                            </div>
+
+                            <div class="stm-apps-list-container">
+
+                                <div class="stm-app-item">
+                                    <img src="assets/images/3d-scan-to-mesh-model/application-1.svg" alt="VFX & Animation" class="stm-app-icon">
+                                    <h4 class="stm-app-name">VFX & Animation</h4>
+                                </div>
+
+                                <div class="stm-app-item">
+                                    <img src="assets/images/3d-scan-to-mesh-model/application-2.svg" alt="3D Printing" class="stm-app-icon">
+                                    <h4 class="stm-app-name">3D Printing</h4>
+                                </div>
+
+                                <div class="stm-app-item">
+                                    <img src="assets/images/3d-scan-to-mesh-model/application-3.svg" alt="Architecture" class="stm-app-icon">
+                                    <h4 class="stm-app-name">Architecture</h4>
+                                </div>
+
+                                <div class="stm-app-item">
+                                    <img src="assets/images/3d-scan-to-mesh-model/application-4.svg" alt="AR/VR" class="stm-app-icon">
+                                    <h4 class="stm-app-name">AR/VR</h4>
+                                </div>
+
+                                <div class="stm-app-item">
+                                    <img src="assets/images/3d-scan-to-mesh-model/application-5.svg" alt="Digital Twins" class="stm-app-icon">
+                                    <h4 class="stm-app-name">Digital Twins</h4>
+                                </div>
+
+                                <div class="stm-app-item">
+                                    <img src="assets/images/3d-scan-to-mesh-model/application-6.svg" alt="Reverse Engineering" class="stm-app-icon">
+                                    <h4 class="stm-app-name">Reverse Engineering</h4>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Hero Section Ends -->
+
+        <!-- What Is Scan To Mesh Section Starts -->
+        <section class="stm-what-section">
+            <div class="container-fluid" style="padding: 0 2%;">
+                <div class="row align-items-center">
+
+                    <!-- Left Column (5 cols) -->
+                    <div class="col-lg-5 mb-4 mb-lg-0">
+                        <h2 class="stm-what-title">WHAT IS SCAN TO MESH?</h2>
+                        <p class="stm-what-desc">
+                            3D scanning technologies capture millions of measurement points from real-world objects and environments. To make this data usable for modern applications, the point cloud is converted into a clean, optimized mesh model.
+                        </p>
+                    </div>
+
+                    <!-- Middle Column (4 cols) -->
+                    <div class="col-lg-5 mb-4 mb-lg-0">
+                        <div class="stm-what-middle">
+                            <div class="stm-what-img-box">
+                                <h3 class="stm-what-img-title">RAW POINT CLOUD</h3>
+                                <div class="stm-what-img-wrapper">
+                                    <img src="assets/images/3d-scan-to-mesh-model/what-1.png" alt="Raw Point Cloud" class="stm-what-img">
+                                </div>
+                            </div>
+
+                            <div class="stm-what-arrow">
+                                &rarr;
+                            </div>
+
+                            <div class="stm-what-img-box">
+                                <h3 class="stm-what-img-title">MESH MODEL</h3>
+                                <div class="stm-what-img-wrapper">
+                                    <img src="assets/images/3d-scan-to-mesh-model/what-2.png" alt="Mesh Model" class="stm-what-img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column (3 cols) -->
+                    <div class="col-lg-2">
+                        <div class="stm-what-steps">
+
+                            <!-- Step 1 -->
+                            <div class="stm-what-step">
+                                <div class="stm-what-step-num">1</div>
+                                <div class="stm-what-step-content">
+                                    <h4 class="stm-what-step-title">Reality Capture</h4>
+                                    <p class="stm-what-step-text">Capture real-world data using LiDAR / 3D scanners.</p>
+                                </div>
+                            </div>
+
+                            <!-- Step 2 -->
+                            <div class="stm-what-step">
+                                <div class="stm-what-step-num">2</div>
+                                <div class="stm-what-step-content">
+                                    <h4 class="stm-what-step-title">Point Cloud</h4>
+                                    <p class="stm-what-step-text">Raw point cloud data (millions to billions of points).</p>
+                                </div>
+                            </div>
+
+                            <!-- Step 3 -->
+                            <div class="stm-what-step">
+                                <div class="stm-what-step-num">3</div>
+                                <div class="stm-what-step-content">
+                                    <h4 class="stm-what-step-title">Mesh Generation</h4>
+                                    <p class="stm-what-step-text">Convert points into connected polygon surfaces.</p>
+                                </div>
+                            </div>
+
+                            <!-- Step 4 -->
+                            <div class="stm-what-step">
+                                <div class="stm-what-step-num">4</div>
+                                <div class="stm-what-step-content">
+                                    <h4 class="stm-what-step-title">Optimization</h4>
+                                    <p class="stm-what-step-text">Clean, optimize and prepare the mesh for downstream applications.</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- What Is Scan To Mesh Section Ends -->
+
+        <!-- Workflow Section Starts -->
+        <section class="stm-workflow-section">
+            <div class="container-fluid" style="padding: 0 5%;">
+                <h2 class="stm-workflow-main-title">Understanding 3D Scan-to-Mesh Workflow</h2>
+                <div class="stm-5-cols">
+
+                    <!-- Workflow 1 -->
+                    <div class="stm-workflow-col">
+                        <div class="stm-workflow-card">
+                            <div class="stm-workflow-num">1</div>
+                            <div class="stm-workflow-img-wrapper">
+                                <img src="assets/images/3d-scan-to-mesh-model/workflow-1.png" alt="Reality Capture" class="stm-workflow-img">
+                            </div>
+                            <h3 class="stm-workflow-title">Reality Capture</h3>
+                            <p class="stm-workflow-desc">Capture physical objects or environments using LiDAR / 3D scanners</p>
+                        </div>
+                    </div>
+
+                    <!-- Workflow 2 -->
+                    <div class="stm-workflow-col">
+                        <div class="stm-workflow-card">
+                            <div class="stm-workflow-num">2</div>
+                            <div class="stm-workflow-img-wrapper">
+                                <img src="assets/images/3d-scan-to-mesh-model/workflow-2.png" alt="Point Cloud Processing" class="stm-workflow-img">
+                            </div>
+                            <h3 class="stm-workflow-title">Point Cloud Processing</h3>
+                            <p class="stm-workflow-desc">Filter noise, remove unwanted data and prepare raw scans</p>
+                        </div>
+                    </div>
+
+                    <!-- Workflow 3 -->
+                    <div class="stm-workflow-col">
+                        <div class="stm-workflow-card">
+                            <div class="stm-workflow-num">3</div>
+                            <div class="stm-workflow-img-wrapper">
+                                <img src="assets/images/3d-scan-to-mesh-model/workflow-3.png" alt="Registration & Cleanup" class="stm-workflow-img">
+                            </div>
+                            <h3 class="stm-workflow-title">Registration & Cleanup</h3>
+                            <p class="stm-workflow-desc">Align multiple scans and remove outliers for accuracy</p>
+                        </div>
+                    </div>
+
+                    <!-- Workflow 4 -->
+                    <div class="stm-workflow-col">
+                        <div class="stm-workflow-card">
+                            <div class="stm-workflow-num">4</div>
+                            <div class="stm-workflow-img-wrapper">
+                                <img src="assets/images/3d-scan-to-mesh-model/workflow-4.png" alt="Mesh Generation" class="stm-workflow-img">
+                            </div>
+                            <h3 class="stm-workflow-title">Mesh Generation</h3>
+                            <p class="stm-workflow-desc">Convert point cloud into polygon mesh surfaces</p>
+                        </div>
+                    </div>
+
+                    <!-- Workflow 5 -->
+                    <div class="stm-workflow-col">
+                        <div class="stm-workflow-card">
+                            <div class="stm-workflow-num">5</div>
+                            <div class="stm-workflow-img-wrapper">
+                                <img src="assets/images/3d-scan-to-mesh-model/workflow-5.png" alt="Final Deliverables" class="stm-workflow-img">
+                            </div>
+                            <h3 class="stm-workflow-title">Final Deliverables</h3>
+                            <p class="stm-workflow-desc">Export in multiple formats for various applications</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Workflow Section Ends -->
+
+        <!-- Where Are Mesh Models Used Section Starts -->
+        <section class="stm-where-section">
+            <div class="container-fluid" style="padding: 0 2%;">
+                <h2 class="stm-where-main-title">Where Are Mesh Models Used?</h2>
+                <div class="stm-8-cols">
+
+                    <!-- Card 1 -->
+                    <div class="stm-where-col">
+                        <div class="stm-where-card">
+                            <div class="stm-where-img-wrapper">
+                                <img src="assets/images/3d-scan-to-mesh-model/where-1.png" alt="VFX & Animation" class="stm-where-img">
+                            </div>
+                            <div class="stm-where-card-body">
+                                <h3 class="stm-where-title">VFX &<br>Animation</h3>
+                                <p class="stm-where-desc">Create physical assets for movies, games, and visual effects.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="stm-where-col">
+                        <div class="stm-where-card">
+                            <div class="stm-where-img-wrapper">
+                                <img src="assets/images/3d-scan-to-mesh-model/where-2.png" alt="Color 3D Printing" class="stm-where-img">
+                            </div>
+                            <div class="stm-where-card-body">
+                                <h3 class="stm-where-title">Color 3D<br>Printing</h3>
+                                <p class="stm-where-desc">Full-color 3D models for figurines, replicas, and prototypes.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="stm-where-col">
+                        <div class="stm-where-card">
+                            <div class="stm-where-img-wrapper has-bg">
+                                <img src="assets/images/3d-scan-to-mesh-model/where-3.png" alt="Architectural 3D Printing" class="stm-where-img">
+                            </div>
+                            <div class="stm-where-card-body">
+                                <h3 class="stm-where-title">Architectural<br>3D Printing</h3>
+                                <p class="stm-where-desc">Physical models for presentations, urban planning, and design.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="stm-where-col">
+                        <div class="stm-where-card">
+                            <div class="stm-where-img-wrapper has-bg">
+                                <img src="assets/images/3d-scan-to-mesh-model/where-4.png" alt="AR / VR" class="stm-where-img">
+                            </div>
+                            <div class="stm-where-card-body">
+                                <h3 class="stm-where-title">AR / VR</h3>
+                                <p class="stm-where-desc">Optimized 3D models for immersive AR and VR experiences.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="stm-where-col">
+                        <div class="stm-where-card">
+                            <div class="stm-where-img-wrapper has-bg">
+                                <img src="assets/images/3d-scan-to-mesh-model/where-5.png" alt="Human 3D Scanning" class="stm-where-img">
+                            </div>
+                            <div class="stm-where-card-body">
+                                <h3 class="stm-where-title">Human 3D<br>Scanning</h3>
+                                <p class="stm-where-desc">3D Model creation for Human Miniature 3D Printing and Medical Modeling</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="stm-where-col">
+                        <div class="stm-where-card">
+                            <div class="stm-where-img-wrapper">
+                                <img src="assets/images/3d-scan-to-mesh-model/where-6.png" alt="Heritage Preservation" class="stm-where-img">
+                            </div>
+                            <div class="stm-where-card-body">
+                                <h3 class="stm-where-title">Heritage<br>Preservation</h3>
+                                <p class="stm-where-desc">Digitize and preserve cultural heritage for future generations.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7 -->
+                    <div class="stm-where-col">
+                        <div class="stm-where-card">
+                            <div class="stm-where-img-wrapper has-bg">
+                                <img src="assets/images/3d-scan-to-mesh-model/where-7.png" alt="Product Visualization" class="stm-where-img">
+                            </div>
+                            <div class="stm-where-card-body">
+                                <h3 class="stm-where-title">Product<br>Visualization</h3>
+                                <p class="stm-where-desc">High-quality 3D models for marketing and visualization.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 8 -->
+                    <div class="stm-where-col">
+                        <div class="stm-where-card">
+                            <div class="stm-where-img-wrapper">
+                                <img src="assets/images/3d-scan-to-mesh-model/where-8.png" alt="Digital Twins" class="stm-where-img">
+                            </div>
+                            <div class="stm-where-card-body">
+                                <h3 class="stm-where-title">Digital Twins</h3>
+                                <p class="stm-where-desc">Real-world assets for monitoring and simulation.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Where Are Mesh Models Used Section Ends -->
+
+        <!-- Point Cloud vs Mesh Model Section Starts -->
+        <section class="stm-vs-section">
+            <div class="container-fluid" style="padding: 0 2%;">
+                <div class="row align-items-center">
+
+                    <!-- Left Part -->
+                    <div class="col-lg-6 mb-5 mb-lg-0">
+                        <h2 class="stm-vs-main-title">Point Cloud <span>vs</span> Mesh Model</h2>
+
+                        <div class="stm-vs-graphics">
+                            <div class="stm-vs-item">
+                                <h3 class="stm-vs-item-title">RAW POINT CLOUD</h3>
+                                <img src="assets/images/3d-scan-to-mesh-model/point-cloud.png" alt="Raw Point Cloud" class="stm-vs-img">
+                                <p class="stm-vs-item-desc">Unorganized<br>Difficult to edit<br>Not suitable for most applications</p>
+                            </div>
+
+                            <div class="stm-vs-arrow">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ff931e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14" />
+                                    <path d="m12 5 7 7-7 7" />
+                                </svg>
+                            </div>
+
+                            <div class="stm-vs-item">
+                                <h3 class="stm-vs-item-title">MESH MODEL</h3>
+                                <img src="assets/images/3d-scan-to-mesh-model/mesh-model.png" alt="Mesh Model" class="stm-vs-img">
+                                <p class="stm-vs-item-desc">Organized geometry<br>Editable and optimized<br>Ready for multiple applications</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Part -->
+                    <div class="col-lg-6">
+                        <div class="stm-vs-table-wrapper">
+                            <table class="stm-vs-table">
+                                <thead>
+                                    <tr>
+                                        <th class="stm-th-black">Feature</th>
+                                        <th class="stm-th-orange">Point Cloud</th>
+                                        <th class="stm-th-orange">Mesh Model</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Data Type</td>
+                                        <td>Millions / Billions<br>of Points</td>
+                                        <td>Polygons / Surfaces</td>
+                                    </tr>
+                                    <tr>
+                                        <td>File Size</td>
+                                        <td>Very Large</td>
+                                        <td>Optimized</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Visual Quality</td>
+                                        <td>Raw &amp; Unstructured</td>
+                                        <td>Clean &amp; Structured</td>
+                                    </tr>
+                                    <tr>
+                                        <td>3D Printing Ready</td>
+                                        <td>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
+                                                <path fill="#FE1111" fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.536 12.122a1 1 0 0 1-1.414 1.414L12 13.414l-2.122 2.122a1 1 0 0 1-1.414-1.414L10.586 12 8.464 9.878a1 1 0 0 1 1.414-1.414L12 10.586l2.122-2.122a1 1 0 0 1 1.414 1.414L13.414 12l2.122 2.122z" />
+                                            </svg>
+                                        </td>
+                                        <td>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
+                                                <path fill="#16A34A" fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm-1.293 14.707a1 1 0 0 1-1.414 0l-3.536-3.535a1 1 0 1 1 1.415-1.414L10 14.586l6.828-6.828a1 1 0 1 1 1.415 1.414l-7.536 7.535z" />
+                                            </svg>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Animation Ready</td>
+                                        <td>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
+                                                <path fill="#FE1111" fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.536 12.122a1 1 0 0 1-1.414 1.414L12 13.414l-2.122 2.122a1 1 0 0 1-1.414-1.414L10.586 12 8.464 9.878a1 1 0 0 1 1.414-1.414L12 10.586l2.122-2.122a1 1 0 0 1 1.414 1.414L13.414 12l2.122 2.122z" />
+                                            </svg>
+                                        </td>
+                                        <td>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
+                                                <path fill="#16A34A" fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm-1.293 14.707a1 1 0 0 1-1.414 0l-3.536-3.535a1 1 0 1 1 1.415-1.414L10 14.586l6.828-6.828a1 1 0 1 1 1.415 1.414l-7.536 7.535z" />
+                                            </svg>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>CAD Ready</td>
+                                        <td>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
+                                                <path fill="#FE1111" fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.536 12.122a1 1 0 0 1-1.414 1.414L12 13.414l-2.122 2.122a1 1 0 0 1-1.414-1.414L10.586 12 8.464 9.878a1 1 0 0 1 1.414-1.414L12 10.586l2.122-2.122a1 1 0 0 1 1.414 1.414L13.414 12l2.122 2.122z" />
+                                            </svg>
+                                        </td>
+                                        <td>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
+                                                <path fill="#16A34A" fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm-1.293 14.707a1 1 0 0 1-1.414 0l-3.536-3.535a1 1 0 1 1 1.415-1.414L10 14.586l6.828-6.828a1 1 0 1 1 1.415 1.414l-7.536 7.535z" />
+                                            </svg>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Point Cloud vs Mesh Model Section Ends -->
+
+        <!-- Convert Section Starts -->
+        <section class="stm-convert-section">
+            <div class="container-fluid" style="padding: 0 2%;">
+                <h2 class="stm-convert-title">Convert Non-Coloured 3D Scan Mesh into a Full-Colour 3D Printable Model</h2>
+
+                <div class="stm-convert-row">
+                    <div class="stm-convert-step">
+                        <div class="stm-convert-img-wrapper">
+                            <img src="assets/images/3d-scan-to-mesh-model/model-1.png" alt="3D Scan">
+                        </div>
+                        <p class="stm-convert-desc">3D Scan</p>
+                    </div>
+
+                    <div class="stm-convert-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ff931e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+
+                    <div class="stm-convert-step">
+                        <div class="stm-convert-img-wrapper">
+                            <img src="assets/images/3d-scan-to-mesh-model/model-2.png" alt="Add texture feature for image projection">
+                        </div>
+                        <p class="stm-convert-desc">Add texture Feature for<br>image projection</p>
+                    </div>
+
+                    <div class="stm-convert-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ff931e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+
+                    <div class="stm-convert-step">
+                        <div class="stm-convert-img-wrapper">
+                            <img src="assets/images/3d-scan-to-mesh-model/model-3.png" alt="Bring the image for projection">
+                        </div>
+                        <p class="stm-convert-desc">Bring the image for projection</p>
+                    </div>
+
+                    <div class="stm-convert-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ff931e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+
+                    <div class="stm-convert-step">
+                        <div class="stm-convert-img-wrapper">
+                            <img src="assets/images/3d-scan-to-mesh-model/model-4.png" alt="Project Image and export for 3D Printing">
+                        </div>
+                        <p class="stm-convert-desc">Project Image and<br>export for 3D Printing</p>
+                    </div>
+
+                    <div class="stm-convert-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ff931e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+
+                    <div class="stm-convert-step">
+                        <div class="stm-convert-img-wrapper">
+                            <img src="assets/images/3d-scan-to-mesh-model/model-5.png" alt="Engineering Outputs">
+                        </div>
+                        <p class="stm-convert-desc">Engineering Outputs</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Convert Section Ends -->
+
+        <!-- Software Commonly Used Section Starts -->
+        <section class="stm-software-section">
+            <div class="container-fluid" style="padding: 0 5%;">
+                <div class="stm-software-container">
+
+                    <!-- Top Info Box -->
+                    <div class="stm-software-info-box">
+                        <div class="stm-software-logo">
+                            <img src="assets/images/3d-scan-to-mesh-model/geomagic-warp-logo.png" alt="Geomagic Wrap">
+                        </div>
+                        <h2 class="stm-software-title">Software Commonly Used for Scan-to-Mesh Conversion</h2>
+                        <p class="stm-software-desc">Several professional software solutions are used in this workflow. Geomagic Wrap is one of the most widely used tools for point cloud processing, mesh generation, optimization, and NURBS creation.</p>
+                    </div>
+
+                    <!-- Bottom Content (Workflow + List) -->
+                    <div class="stm-software-content row align-items-center">
+
+                        <!-- Left: Workflow -->
+                        <div class="col-xl-9 col-lg-8 mb-5 mb-lg-0">
+                            <div class="stm-software-workflow">
+                                <!-- Step 1 -->
+                                <div class="stm-sw-step">
+                                    <div class="stm-sw-img-wrapper">
+                                        <img src="assets/images/3d-scan-to-mesh-model/conversion-1.png" alt="Scan">
+                                    </div>
+                                    <div class="stm-sw-pill">Scan</div>
+                                </div>
+                                <!-- Arrow -->
+                                <div class="stm-sw-arrow">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff931e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M5 12h14" />
+                                        <path d="m12 5 7 7-7 7" />
+                                    </svg>
+                                </div>
+                                <!-- Step 2 -->
+                                <div class="stm-sw-step">
+                                    <div class="stm-sw-img-wrapper">
+                                        <img src="assets/images/3d-scan-to-mesh-model/conversion-2.png" alt="Mesh">
+                                    </div>
+                                    <div class="stm-sw-pill">Mesh</div>
+                                </div>
+                                <!-- Arrow -->
+                                <div class="stm-sw-arrow">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff931e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M5 12h14" />
+                                        <path d="m12 5 7 7-7 7" />
+                                    </svg>
+                                </div>
+                                <!-- Step 3 -->
+                                <div class="stm-sw-step">
+                                    <div class="stm-sw-img-wrapper">
+                                        <img src="assets/images/3d-scan-to-mesh-model/conversion-3.png" alt="Repair">
+                                    </div>
+                                    <div class="stm-sw-pill">Repair</div>
+                                </div>
+                                <!-- Arrow -->
+                                <div class="stm-sw-arrow">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff931e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M5 12h14" />
+                                        <path d="m12 5 7 7-7 7" />
+                                    </svg>
+                                </div>
+                                <!-- Step 4 -->
+                                <div class="stm-sw-step">
+                                    <div class="stm-sw-img-wrapper">
+                                        <img src="assets/images/3d-scan-to-mesh-model/conversion-4.png" alt="Nurbs Surface">
+                                    </div>
+                                    <div class="stm-sw-pill">Nurbs Surface</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right: List -->
+                        <div class="col-xl-3 col-lg-4">
+                            <div class="stm-software-list">
+                                <div class="stm-sl-item">
+                                    <img src="assets/images/3d-scan-to-mesh-model/tool-1.png" alt="CAD">
+                                    <span>CAD/Engineering</span>
+                                </div>
+                                <div class="stm-sl-item">
+                                    <img src="assets/images/3d-scan-to-mesh-model/tool-2.png" alt="3D printing">
+                                    <span>3D printing</span>
+                                </div>
+                                <div class="stm-sl-item">
+                                    <img src="assets/images/3d-scan-to-mesh-model/tool-3.png" alt="VFX">
+                                    <span>VFX/Animations</span>
+                                </div>
+                                <div class="stm-sl-item">
+                                    <img src="assets/images/3d-scan-to-mesh-model/tool-4.png" alt="AR/VR">
+                                    <span>AR/VR/Digital Twin</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Button -->
+                    <div class="stm-software-btn-wrapper">
+                        <a href="geomagic-wrap-3d-scanning-software.php" class="stm-btn-know-more">
+                            Know More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 12h14" />
+                                <path d="m12 5 7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Software Commonly Used Section Ends -->
+
+        <!-- Support Section Starts -->
+        <section class="stm-support-section">
+            <div class="container-fluid" style="padding: 0 2%;">
+                <h2 class="stm-support-title">How Precise3DM Supports This Application</h2>
+
+                <div class="row">
+                    <!-- Capex Card -->
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <div class="stm-sup-card stm-sup-capex">
+                            <div class="stm-sup-content">
+                                <h3 class="stm-sup-card-title">INVEST IN YOUR OWN SOLUTION (CAPEX)</h3>
+                                <p class="stm-sup-card-desc">Purchase a Complete 3D Scanner and Mesh Modeling Software Package for In-House Use as a CAPEX Investment</p>
+                                <ul class="stm-sup-list">
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="#16A34A">
+                                            <path fill-rule="evenodd" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-1.177-4.477l5.657-6.084-1.414-1.414-4.243 4.67-2.121-2.121-1.414 1.414 3.535 3.535z" clip-rule="evenodd" />
+                                        </svg>
+                                        3D LiDAR and Laser Scanner
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="#16A34A">
+                                            <path fill-rule="evenodd" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-1.177-4.477l5.657-6.084-1.414-1.414-4.243 4.67-2.121-2.121-1.414 1.414 3.535 3.535z" clip-rule="evenodd" />
+                                        </svg>
+                                        3D Mesh Modeling Software
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="#16A34A">
+                                            <path fill-rule="evenodd" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-1.177-4.477l5.657-6.084-1.414-1.414-4.243 4.67-2.121-2.121-1.414 1.414 3.535 3.535z" clip-rule="evenodd" />
+                                        </svg>
+                                        Training and Installation
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="#16A34A">
+                                            <path fill-rule="evenodd" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-1.177-4.477l5.657-6.084-1.414-1.414-4.243 4.67-2.121-2.121-1.414 1.414 3.535 3.535z" clip-rule="evenodd" />
+                                        </svg>
+                                        Technical Support
+                                    </li>
                                 </ul>
-
-                                <!-- The slideshow -->
-                                <div class="carousel-inner">
-                                    <div class="carousel-item active">
-                                        <img src="assets/images/mesh-modelling/1.png" alt="mesh-modelling">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>Mesh Modeling</p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <img src="assets/images/mesh-modelling/2.png" alt="mesh-modelling">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>Mesh Modeling</p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <img src="assets/images/mesh-modelling/3.png" alt="mesh-modelling">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>Mesh Modeling</p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <img src="assets/images/mesh-modelling/4.png" alt="mesh-modelling">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>Mesh Modeling</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Left and right controls -->
-                                <a class="carousel-control-prev" href="#demo" data-slide="prev">
-                                    <span class="carousel-control-prev-icon"></span>
-                                </a>
-                                <a class="carousel-control-next" href="#demo" data-slide="next">
-                                    <span class="carousel-control-next-icon"></span>
-                                </a>
                             </div>
-                        </div>
-                        <!-- image tabs end-->
-                        <!-- video tabs -->
-                        <div class="mt-5" id="videogallery">
-                            <h4>VIDEO</h4>
-                            <div id="demo1" class="carousel slide" data-ride="carousel">
 
-                                <!-- Indicators -->
-                                <ul class="carousel-indicators">
-                                    <li data-target="#demo1" data-slide-to="0" class="active"></li>
-                                    <li data-target="#demo1" data-slide-to="1"></li>
-                                    <li data-target="#demo1" data-slide-to="2"></li>
+                            <div class="stm-sup-bg-wrapper">
+                                <img src="assets/images/3d-scan-to-mesh-model/geomagic-warp-logo.png" alt="Geomagic" class="stm-sup-capex-logo">
+                                <img src="assets/images/3d-scan-to-mesh-model/capex-bg.png" alt="Capex" class="stm-sup-capex-img">
+                            </div>
+
+                            <a href="Book-demo-get-quote-for-3D-scanner.php" class="stm-sup-btn">Book Live Scanner & Software Demo</a>
+                        </div>
+                    </div>
+
+                    <!-- Opex Card -->
+                    <div class="col-lg-6">
+                        <div class="stm-sup-card stm-sup-opex">
+                            <div class="stm-sup-content">
+                                <h3 class="stm-sup-card-title">OUTSOURCE AS A SERVICE (OPEX)</h3>
+                                <p class="stm-sup-card-desc">Professional 3D LiDAR and Laser Scanning Services</p>
+                                <ul class="stm-sup-list">
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="#16A34A">
+                                            <path fill-rule="evenodd" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-1.177-4.477l5.657-6.084-1.414-1.414-4.243 4.67-2.121-2.121-1.414 1.414 3.535 3.535z" clip-rule="evenodd" />
+                                        </svg>
+                                        3D Mesh Modeling & Data Processing
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="#16A34A">
+                                            <path fill-rule="evenodd" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-1.177-4.477l5.657-6.084-1.414-1.414-4.243 4.67-2.121-2.121-1.414 1.414 3.535 3.535z" clip-rule="evenodd" />
+                                        </svg>
+                                        Fast Turnaround & Project-Based Execution
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="#16A34A">
+                                            <path fill-rule="evenodd" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-1.177-4.477l5.657-6.084-1.414-1.414-4.243 4.67-2.121-2.121-1.414 1.414 3.535 3.535z" clip-rule="evenodd" />
+                                        </svg>
+                                        No Equipment Investment Required
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="#16A34A">
+                                            <path fill-rule="evenodd" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-1.177-4.477l5.657-6.084-1.414-1.414-4.243 4.67-2.121-2.121-1.414 1.414 3.535 3.535z" clip-rule="evenodd" />
+                                        </svg>
+                                        Onsite or Offsite Scanning Services
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="#16A34A">
+                                            <path fill-rule="evenodd" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-1.177-4.477l5.657-6.084-1.414-1.414-4.243 4.67-2.121-2.121-1.414 1.414 3.535 3.535z" clip-rule="evenodd" />
+                                        </svg>
+                                        Technical Consultation & Project Support
+                                    </li>
                                 </ul>
+                            </div>
 
-                                <!-- The slideshow -->
-                                <div class="carousel-inner">
-                                    <div class="carousel-item active">
-                                        <iframe width="100%" height="345" src="https://www.youtube.com/embed/0Fe822MrC0Y" allow="autoplay" id="einscan_h_vdo">
-                                        </iframe>
-                                        <div class="text-center py-4 bg-white">
-                                            <p>Mesh Modeling</p>
-                                        </div>
-                                    </div>
-                                    <!--<div class="carousel-item">-->
-                                    <!--    <iframe width="100%" height="345" src="https://www.youtube.com/embed/E5VhABS2rPY" allow="autoplay" id="einscan_h_vdo">-->
-                                    <!--    </iframe>-->
-                                    <!--    <div class="text-center py-4 bg-white">-->
-                                    <!--        <p>Mesh Modeling</p>-->
-                                    <!--    </div>-->
-                                    <!--</div>-->
-                                    <!--<div class="carousel-item">-->
-                                    <!--    <iframe width="100%" height="345" src="https://www.youtube.com/embed/E5VhABS2rPY" allow="autoplay" id="einscan_h_vdo">-->
-                                    <!--    </iframe>-->
-                                    <!--    <div class="text-center py-4 bg-white">-->
-                                    <!--        <p>Mesh Modeling</p>-->
-                                    <!--    </div>-->
-                                    <!--</div>-->
-                                </div>
-                                <!-- Left and right controls -->
-                                <a class="carousel-control-prev" href="#demo1" data-slide="prev">
-                                    <span class="carousel-control-prev-icon"></span>
-                                </a>
-                                <a class="carousel-control-next" href="#demo1" data-slide="next">
-                                    <span class="carousel-control-next-icon"></span>
-                                </a>
+                            <div class="stm-sup-bg-wrapper">
+                                <img src="assets/images/3d-scan-to-mesh-model/opex-bg.png" alt="Opex" class="stm-sup-opex-img">
                             </div>
+
+                            <a href="Book-demo-get-quote-for-3D-scanner.php" class="stm-sup-btn">Request a quote</a>
                         </div>
-                        <!-- video tabs end-->
-                        <div class="mt-5" id="cadindustry">
-                            <h4>INDUSTRIES WE SERVE</h4>
-                            <!--industry serve section start -->
-                            <div class="container indus-bg">
-                                <div class="row ">
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-1.svg" class="img-fluid" alt="mesh-modelling-Automative"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Automotive</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-2.svg" class="img-fluid" alt="mesh-modelling-Aerospace"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Aerospace</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-3.svg" class="img-fluid" alt="mesh-modelling-Education"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Education</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-4.svg" class="img-fluid" alt="mesh-modelling-Die-Casting"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Die Casting</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-5.svg" class="img-fluid" alt="mesh-modelling-EV"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">EV</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-6.svg" class="img-fluid" alt="mesh-modelling-Mining"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Mining</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-7.svg" class="img-fluid" alt="mesh-modelling-Die-Moulds"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Die and molds</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-8.svg" class="img-fluid" alt="mesh-modelling-Plastic-Components"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Plastic Components</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--row end-->
-                                <!--row start-->
-                                <div class="row ">
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-9.svg" class="img-fluid" alt="mesh-modelling-Pumps-Valves"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Pumps and Valves</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-10.svg" class="img-fluid" alt="mesh-modelling-Consumer-Products"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Consumer Products</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-11.svg" class="img-fluid" alt="mesh-modelling-Heavy-Engineering"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Heavy Engineering</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-13.svg" class="img-fluid" alt="mesh-modelling-Constrution-Machienry"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Construction Machinery</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-15.svg" class="img-fluid" alt="mesh-modelling-Press-Tools"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Press Tools and Sheet Metals</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-16.svg" class="img-fluid" alt="mesh-modelling-Power-Energy"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Power and Energy</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-17.svg" class="img-fluid" alt="mesh-modelling-Defence"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Defence</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-19.svg" class="img-fluid" alt="mesh-modelling-Enginering-Service"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Enginering Service</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--row end-->
-                                <!--row start-->
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-20.svg" class="img-fluid" alt="mesh-modelling-Archeology"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Archeology</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-21.svg" class="img-fluid" alt="mesh-modelling-Agricultural-Machinery"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Agricultural Machinery</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-22.svg" class="img-fluid" alt="mesh-modelling-Tire-Industry"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Tire Industry</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-23.svg" class="img-fluid" alt="mesh-modelling-Foundry"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Foundry</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            <!--industry serve section end -->
-                        </div>
-                        <div class="mt-5" id="whatsnext">
-                            <h4>WHAT'S NEXT?</h4>
-                            <div class="overview-cont">
-                                <div class="row">
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/Sw.png" alt="mesh-modelling">
-                                        <a href="https://precise3dm.com/geomagic-control-x-3d-inspection-software.php">Buy dedicated Reverse Engineering inspection software</a>
-                                    </div>
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/upload.png" alt="mesh-modelling">
-                                        <a href="scan-to-cad-service.php" >Upload your 3D scan data for mesh modeling</a>
-                                    </div>
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/Quote.png" alt="mesh-modelling">
-                                        <a href="javascript:" data-toggle="modal" data-target=".bd-example-modal-sm">Submit your Request for Quote</a>
-                                    </div>
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/system.png" alt="mesh-modelling">
-                                        <a href="javascript:" data-toggle="modal" data-target=".related-services-modal-sm">Related services</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Small modal -->
-                        <div class="modal fade bd-example-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
-                          <div class="modal-dialog modal-sm modal-dialog-centered">
-                            <div class="modal-content">
-                                <h5 class="mt-4 text-dark text-center">Get Quote</h5>
-                                 <?php
-                                    if (isset($_SESSION['status'])) {
-                                        if ($_SESSION['status'] == "success") {
-                                            echo "<div class='row status-div'>
-                                                    <p class='status-message'>Thanks for your interest in our 3d scanning cad service. You will receive the call and the quote from our business executives.</p>
-                                                    <div style='width: 100%'><a href='https://www.precise3dm.com/reverse-engineering-geomagic-design-x.php'><button class='step-form-btn'>Back</button></a></div></div>";
-                                        } else {
-                                            echo "<div class='row status-div'>
-                                                    <p class='status-message'>Oops...Something went wrong, please try again
-                                                </p><div style='width: 100%'><a href='javascript:void(0);'><button class='step-form-btn'>Back</button></a></div></div>";
-                                        }
-                                        unset($_SESSION['status']);
-                                    }else { ?>
-                                <form method="POST" action="webinar_submit.php" id="web_form" autocomplete="off">
-                                <div class="form-group cad-input-fields">
-                                    <input type="text" name="cadName" id="cadName" class="form-control" placeholder="Name*">
-                                    <input type="email" name="cadEmail" id="cadEmail" class="form-control" placeholder="Email*">
-                                    <input type="text" name="cadContnum" id="cadContnum" class="form-control" placeholder="Contact number*" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');" maxlength="10">
-                                    <input type="text" name="cadLocation" id="cadLocation" placeholder="Location" class="form-control">
-                                    <input type="text" name="cadCompanyname" id="cadCompanyname" placeholder="Company name" class="form-control">
-                                </div>
-                                <div class="text-center mb-4">
-                                    <button type="submit" class="btn" id="cadsubmit">Submit</button>
-                                </div>
-                            </form>
-                            <?php } ?>
-                            </div>
-                          </div>
-                        </div>
-                        <!-- Small modal -->
-                        <!-- Related services Small modal -->
-                         <div class="modal fade related-services-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
-                          <div class="modal-dialog modal-sm modal-dialog-centered">
-                            <div class="modal-content" style="padding:25px;">
-                            <a class="btn pre-btn my-2" href="https://precise3dm.com/3d-scanning-services-in-india.php" target="_blank">3D scanning Service</a>
-                            <a class="btn pre-btn my-2" href="https://precise3dm.com/3d-scanners-in-india.php" target="_blank">3D Scanner</a>
-                            <a class="btn pre-btn my-2" href="https://precise3dm.com/3d-software-provider-in-india.php" target="_blank">3D Software</a>
-                                     
-                            </div>
-                          </div>
-                        </div>
-                        <!-- Related services Small modal -->
-                        <!--related blogs-->
-                        <div class="mt-5" id="rel_blog">
-                            <div class="row">
-                                <div class="col-12 mt-4">
-                                    <h4 class="">RELATED BLOGS</h4>
-                                </div>
-                                <div class="col-sm-6 mt-4 blog-cont">
-                                    <img src="assets/images/Scanto_parametric_CAD/1 import 3D mesh file.PNG" alt="mesh-modelling" class="img-fluid">
-                                    <h5>Scan To Parametric CAD</h5>
-                                    <p>Parametric cad consists of a history-based feature
-                                        modeling tree that can be edited to make design
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Support Section Ends -->
+
+        <!-- Contact Section Starts -->
+        <section class="stm-contact-section">
+            <div class="container-fluid" style="padding: 0 5%;">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <h2 class="stm-contact-title">Looking To Implement A<br>Scan-To-Mesh Workflow?</h2>
+
+                        <div class="stm-contact-info-wrap">
+                            <!-- Phone -->
+                            <div class="stm-contact-item">
+                                <img src="assets/images/3d-scan-to-mesh-model/phone-icon.png" alt="Phone" class="stm-contact-icon">
+                                <div class="stm-contact-text-box">
+                                    <h4 class="stm-contact-lbl">Call us now</h4>
+                                    <p class="stm-contact-val">
+                                        <a href="tel:+919840478347" class="stm-contact-link">+91 98404 78347</a>
+                                        <span class="stm-contact-sep">|</span>
+                                        <a href="tel:+916374406179" class="stm-contact-link">+91 63744 06179</a>
                                     </p>
-                                    <a href="#">Read more</a>
                                 </div>
-                                <div class="col-sm-6 mt-4 blog-cont">
-                                    <img src="assets/images/Scanto_parametric_CAD/1 import 3D mesh file.PNG" alt="mesh-modelling" class="img-fluid">
-                                    <h5>Scan To Parametric CAD</h5>
-                                    <p>Parametric cad consists of a history-based feature
-                                        modeling tree that can be edited to make design
+                            </div>
+
+                            <!-- Email -->
+                            <div class="stm-contact-item">
+                                <img src="assets/images/3d-scan-to-mesh-model/mail-logo.png" alt="Email" class="stm-contact-icon">
+                                <div class="stm-contact-text-box">
+                                    <h4 class="stm-contact-lbl">Email us</h4>
+                                    <p class="stm-contact-val">
+                                        <a href="mailto:sm@precise3dm.com" class="stm-contact-link">sm@precise3dm.com</a>
+                                        <span class="stm-contact-sep">|</span>
+                                        <a href="mailto:sales@precise3dm.com" class="stm-contact-link">sales@precise3dm.com</a>
                                     </p>
-                                    <a href="#">Read more</a>
-                                </div>
-                                <div class="col-sm-6 mt-4 blog-cont">
-                                    <img src="assets/images/Scanto_parametric_CAD/1 import 3D mesh file.PNG" alt="mesh-modelling" class="img-fluid">
-                                    <h5>Scan To Parametric CAD</h5>
-                                    <p>Parametric cad consists of a history-based feature
-                                        modeling tree that can be edited to make design
-                                    </p>
-                                    <a href="#">Read more</a>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    
+
+                    <div class="col-lg-5">
+                        <div class="stm-contact-actions">
+                            <a href="Book-demo-get-quote-for-3D-scanner.php" class="stm-contact-btn stm-btn-solid">Request Consultation</a>
+                            <a href="contact-us.php" class="stm-contact-btn stm-btn-outline">Talk to an Expert</a>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-        <!-- Who we are division start -->
-    </section>
-    <!-- Workflow Section Starts Here -->
-    <hr class="separator">
+        </section>
+        <!-- Contact Section Ends -->
+
+        <!-- FAQ Section Starts -->
+        <section class="stm-faq-section">
+            <div class="container-fluid py-4" style="padding: 0 5%;">
+                <h2 class="stm-faq-title mb-5">FREQUENTLY ASKED QUESTIONS</h2>
+                <div class="row">
+                    <!-- Left Column -->
+                    <div class="col-lg-6">
+                        <div class="accordion stm-faq-accordion" id="stmFaqAccordionLeft">
+
+                            <!-- FAQ 1 -->
+                            <div class="accordion-item stm-faq-item">
+                                <h2 class="accordion-header" id="faqHeading1">
+                                    <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
+                                        What is the difference between a point cloud and a mesh model?
+                                    </button>
+                                </h2>
+                                <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#stmFaqAccordionLeft">
+                                    <div class="accordion-body stm-faq-body">
+                                        A point cloud consists of individual measured points, while a mesh model connects those points into surfaces that can be visualized, edited, printed, or engineered.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 2 -->
+                            <div class="accordion-item stm-faq-item">
+                                <h2 class="accordion-header" id="faqHeading2">
+                                    <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                                        Can LiDAR scan data be used for 3D printing?
+                                    </button>
+                                </h2>
+                                <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#stmFaqAccordionLeft">
+                                    <div class="accordion-body stm-faq-body">
+                                        Not directly. The point cloud must first be converted into a mesh model and optimized for additive manufacturing.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 3 -->
+                            <div class="accordion-item stm-faq-item">
+                                <h2 class="accordion-header" id="faqHeading3">
+                                    <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                                        Can mesh models contain color information?
+                                    </button>
+                                </h2>
+                                <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#stmFaqAccordionLeft">
+                                    <div class="accordion-body stm-faq-body">
+                                        Yes. Textured mesh models can preserve RGB color information captured during scanning.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 4 -->
+                            <div class="accordion-item stm-faq-item">
+                                <h2 class="accordion-header" id="faqHeading4">
+                                    <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                                        What software is used to convert point clouds into mesh models?
+                                    </button>
+                                </h2>
+                                <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#stmFaqAccordionLeft">
+                                    <div class="accordion-body stm-faq-body">
+                                        Professional software such as Geomagic Wrap is commonly used for scan processing, mesh generation, optimization, and NURBS creation.
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="col-lg-6">
+                        <div class="accordion stm-faq-accordion" id="stmFaqAccordionRight">
+
+                            <!-- FAQ 5 -->
+                            <div class="accordion-item stm-faq-item">
+                                <h2 class="accordion-header" id="faqHeading5">
+                                    <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+                                        Can mesh models be converted into CAD models?
+                                    </button>
+                                </h2>
+                                <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#stmFaqAccordionRight">
+                                    <div class="accordion-body stm-faq-body">
+                                        Yes. Mesh models can be reconstructed into NURBS surfaces and CAD geometry suitable for engineering applications.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 6 -->
+                            <div class="accordion-item stm-faq-item">
+                                <h2 class="accordion-header" id="faqHeading6">
+                                    <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse6" aria-expanded="false" aria-controls="faqCollapse6">
+                                        What file formats are commonly used?
+                                    </button>
+                                </h2>
+                                <div id="faqCollapse6" class="accordion-collapse collapse" aria-labelledby="faqHeading6" data-bs-parent="#stmFaqAccordionRight">
+                                    <div class="accordion-body stm-faq-body">
+                                        Common formats include STL, OBJ, PLY, FBX, STEP, and IGES.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 7 -->
+                            <div class="accordion-item stm-faq-item">
+                                <h2 class="accordion-header" id="faqHeading7">
+                                    <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
+                                        How accurate are mesh models generated from scans?
+                                    </button>
+                                </h2>
+                                <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7" data-bs-parent="#stmFaqAccordionRight">
+                                    <div class="accordion-body stm-faq-body">
+                                        Accuracy depends on scanner accuracy, scan quality, point density, and processing methodology.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- FAQ 8 -->
+                            <div class="accordion-item stm-faq-item">
+                                <h2 class="accordion-header" id="faqHeading8">
+                                    <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse8" aria-expanded="false" aria-controls="faqCollapse8">
+                                        Do I need expensive hardware to process scan data?
+                                    </button>
+                                </h2>
+                                <div id="faqCollapse8" class="accordion-collapse collapse" aria-labelledby="faqHeading8" data-bs-parent="#stmFaqAccordionRight">
+                                    <div class="accordion-body stm-faq-body">
+                                        Not always. Organizations can either build in-house capabilities or outsource scan-to-mesh workflows depending on project requirements.
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- FAQ Section Ends -->
+
+    </main>
+    <!-- Main Content Ends Here -->
+
     <?php include('includes/footer.php'); ?>
-    <!-- bootstrap links-->
-    <script src="assets/js/owl.carousel.min.js"></script>
-    <script src="assets/js/app.js"></script>
-    <script src="assets/js/highlight.js"></script>
-    <script src="assets/js/counter.js"></script>
-    <script src="assets/js/parametric-cad.js"></script>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+        crossorigin="anonymous"></script>
+
+    <!-- Slick Carousel JS -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <script src="assets/js/main.js"></script>
+
 </body>
 
 </html>

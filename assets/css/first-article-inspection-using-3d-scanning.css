@@ -743,7 +743,7 @@ body.fai-page {
   border-radius: 24px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
 }
 
 .fai-capabilities-section .fai-section-heading {
@@ -756,14 +756,16 @@ body.fai-page {
   color: #ff931e;
   font-weight: 600;
   font-size: 1.125rem;
-  margin-bottom: 24px;
+  margin-bottom: 28px;
 }
 
 .fai-cap-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 24px 28px;
-  margin: auto 0;
+  gap: 28px;
+  flex: 1;
+  align-content: space-between;
+  margin: 0;
 }
 
 .fai-cap-item {
@@ -1336,6 +1338,10 @@ body.fai-page {
   .fai-two-col-panels,
   .fai-co-grid {
     grid-template-columns: 1fr;
+  }
+  .fai-cap-grid {
+    flex: initial;
+    align-content: start;
   }
   .fai-how-track {
     grid-template-columns: repeat(3, 1fr);

@@ -1,762 +1,653 @@
+<?php
+$page_title = "2D Drawing Based Inspection Using 3D Scan | Precise3DM";
+$meta_description = "Compare Manufactured Parts Directly Against Engineering Drawings Without CAD Models.";
+?>
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name text-white="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Precise3DM uses Freeform reverse engineering software to convert 3D sculpted mesh into the NURBS-based CAD format. The output format is STEP, IGES, and Parasolid files">
-    <meta name="keywords" content="NURBS modeling in Geomagic software, 3D mesh to NURBS modeling service, NURBS surface reference model services, Geomagic Freeform software, NURBS solids & surfaces, 3D modeling NURBS surfaces ">
-    <meta property="og:url" content="https://www.precise3dm.com/3d-scan-to-2d-drawing-inspection.php" />
-    <meta property="og:title" content="3D Scan to 2D Drawing Inspection | Scan Engineering Drawings | Precise3DM" />
-    <meta property="og:description" content="Precise3DM uses Freeform reverse engineering software to convert 3D sculpted mesh into the NURBS-based CAD format. The output format is STEP, IGES, and Parasolid files" />
-    <meta property="og:image" content="https://www.precise3dm.com/assets/images/d-scan-to-2d-drawing-inspection/3d%20to%202d.png" />
-    <meta property="twitter:url" content="https://www.precise3dm.com/3d-scan-to-2d-drawing-inspection.php" />
-    <meta property="twitter:title" content="3D Scan to 2D Drawing Inspection | Scan Engineering Drawings | Precise3DM" />
-    <meta property="twitter:description" content="Precise3DM uses Freeform reverse engineering software to convert 3D sculpted mesh into the NURBS-based CAD format. The output format is STEP, IGES, and Parasolid files" />
-    <meta property="twitter:image" content="https://www.precise3dm.com/assets/images/d-scan-to-2d-drawing-inspection/3d%20to%202d.png"/>
-    <link rel="canonical" href="https://www.precise3dm.com/3d-scan-to-2d-drawing-inspection.php"/>
+    <title><?php echo $page_title; ?></title>
+    <meta name="title" content="<?php echo $page_title; ?>"/>
+    <meta name="description" content="<?php echo $meta_description; ?>"/>
+    
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
-    <!-- custom css-->
+    
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+       integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+       crossorigin="anonymous" referrerpolicy="no-referrer" />
+       
+    <!--custom css-->
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="stylesheet" href="assets/css/optical-blue-light.css">
-
-    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
-    <link rel="stylesheet" href="assets/css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="assets/css/parametric-cad.css">
-    <title>3D Scan to 2D Drawing Inspection | Scan Engineering Drawings | Precise3DM</title>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-96527116-1"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-        gtag('js', new Date());
-
-        gtag('config', 'UA-96527116-1');
-    </script>
-    <!-- Facebook Pixel Code -->
-    <script>
-        ! function(f, b, e, v, n, t, s) {
-            if (f.fbq) return;
-            n = f.fbq = function() {
-                n.callMethod ?
-                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
-            };
-            if (!f._fbq) f._fbq = n;
-            n.push = n;
-            n.loaded = !0;
-            n.version = '2.0';
-            n.queue = [];
-            t = b.createElement(e);
-            t.async = !0;
-            t.src = v;
-            s = b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t, s)
-        }(window, document, 'script',
-            'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '2980089008869976');
-        fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2980089008869976&ev=PageView&noscript=1" /></noscript>
-    <!-- End Facebook Pixel Code -->
-    <script type="text/javascript">
-        _linkedin_partner_id = "2283548";
-        window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
-        window._linkedin_data_partner_ids.push(_linkedin_partner_id);
-    </script>
-    <script type="text/javascript">
-        (function() {
-            var s = document.getElementsByTagName("script")[0];
-            var b = document.createElement("script");
-            b.type = "text/javascript";
-            b.async = true;
-            b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
-            s.parentNode.insertBefore(b, s);
-        })();
-    </script>
+    <link rel="stylesheet" href="assets/css/index.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
     
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org/", 
-      "@type": "BreadcrumbList", 
-      "itemListElement": [{
-        "@type": "ListItem", 
-        "position": 1, 
-        "name": "Precise3DM",
-        "item": "https://www.precise3dm.com/"  
-      },{
-        "@type": "ListItem", 
-        "position": 2, 
-        "name": "3D Scan to 2D Drawing Inspection",
-        "item": "https://www.precise3dm.com/3d-scan-to-2d-drawing-inspection.php"  
-      }]
-    }
-    </script>
-    
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.precise3dm.com/3d-scan-to-2d-drawing-inspection.php"
-      },
-      "headline": "3D Scan to 2D Drawing Inspection | Scan Engineering Drawings | Precise3DM",
-      "description": "Precise3DM uses Freeform reverse engineering software to convert 3D sculpted mesh into the NURBS-based CAD format. The output format is STEP, IGES, and Parasolid files",
-      "image": "https://www.precise3dm.com/assets/images/d-scan-to-2d-drawing-inspection/3d%20to%202d.png",  
-      "author": {
-        "@type": "Organization",
-        "name": "Precise3DM",
-        "url": "https://www.precise3dm.com/"
-      },  
-      "publisher": {
-        "@type": "Organization",
-        "name": "Precise3DM",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.precise3dm.com/assets/images/Precise%20Logos-08.png"
-        }
-      },
-      "datePublished": "2025-04-20",
-      "dateModified": "2025-05-01"
-    }
-    </script>
-
-
-
-    
-    <noscript>
-        <img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=2283548&fmt=gif" />
-    </noscript>
-    
-    <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5FX95R9');</script>
-<!-- End Google Tag Manager -->
-
+    <!-- page specific css -->
+    <link rel="stylesheet" href="assets/css/2d-drawing-based-inspection-using-3d-scan.css?v=1.0">
 </head>
-<style>
-    .need-to-fixtop{
-        position:fixed;
-        top:86px;
-    }
-    #myTabnew li a i{
-        float:right;
-        padding-top:4px;
-    }
-</style>
-<body>
-    
-    <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5FX95R9');</script>
-<!-- End Google Tag Manager -->
 
+<body>
     <!-- header start -->
     <?php include('includes/header.php'); ?>
-    <!-- header end -->
+    <!-- header End -->
 
-    <!--about us banner section start-->
-    <section id="d-scan-to-2d-drawing-inspection" class="pt-4">
-        <div class="container">
-            <div class="row h-300">
+    <!-- hero section -->
+    <section class="twod-hero-section">
+        <div class="twod-hero-container">
+            <div class="twod-hero-left">
+                <h1>2D Drawing Based<br>Inspection <span class="text-orange">Using</span><br><span class="text-orange">3D Scan</span></h1>
+                
+                <p class="hero-desc">Compare Manufactured Parts Directly Against Engineering Drawings Without CAD Models</p>
+                
+                <div class="hero-features-list">
+                    <div class="hero-feat-item">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/2ddbius-left-img1.png" alt="No CAD Model Required">
+                        <span>No CAD Model<br>Required</span>
+                    </div>
+                    <div class="hero-feat-item">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/2ddbius-left-img2.png" alt="No DXF / STEP Required">
+                        <span>No DXF / STEP<br>Required</span>
+                    </div>
+                    <div class="hero-feat-item">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/2ddbius-left-img3.png" alt="Only 2D Drawing Required">
+                        <span>Only 2D Drawing<br>Required</span>
+                    </div>
+                    <div class="hero-feat-item">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/2ddbius-left-img4.png" alt="Accurate Results">
+                        <span>Accurate<br>Results</span>
+                    </div>
+                    <div class="hero-feat-item">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/2ddbius-left-img5.png" alt="Automated Reports">
+                        <span>Automated<br>Reports</span>
+                    </div>
+                </div>
+
+                <!-- Buttons -->
+                <div class="d-flex flex-wrap gap-3 mb-5" style="gap: 12px;">
+                    <a href="3d-inspection-software-in-india.php" class="sca-hero-btn">3D Inspection software</a>
+                    <a href="Get-3d-scan-service-quote.php" class="sca-hero-btn">Request a Quote</a>
+                    <a href="Book-demo-get-quote-for-3D-scanner.php" class="sca-hero-btn">Book a Live Demo</a>
+                </div>
+
+                <div class="hero-contact-email">
+                    <div class="email-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div class="email-info">
+                        <span class="email-label">Email Us</span>
+                        <p class="text-black"><a href="mailto:sm@precise3dm.com" class="email-link">sm@precise3dm.com</a> | <a class="email-link" href="mailto: service@precise3dm.com"> service@precise3dm.com</a></p>
+                    </div>
+                </div>
             </div>
-        </div>
-        <div class="heading m-320">
-            <div class="container">
-                <div class="row ">
-                    <div class="col-md-6 aboutus-herohead pl-0">
-                        <h1>3D scan to 2D Drawing inspection </h1>
+
+            <div class="twod-hero-right">
+                <div class="top-call-contact">
+                    <div class="call-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="call-info">
+                        <span class="call-label">Call us now</span>
+                        <p class="text-white"><a href="tel:+919840478347" class="call-link">+91 98404 78347</a> | <a class="call-link" href="tel:+91 90257 00192">+91 90257 00192</a> | <a class="call-link" href="tel:+91 99403 52575">+91 99403 52575</a></p>
+                    </div>
+                </div>
+                
+                <div class="process-graphics-container">
+                    <div class="process-row">
+                        <div class="process-step">
+                            <span class="step-label">Physical Part</span>
+                            <div class="step-img-box">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/2ddbius-right-img1.png" alt="Physical Part">
+                            </div>
+                        </div>
+                        
+                        <div class="process-arrow">
+                            <div class="orange-circle-arrow">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="process-step">
+                            <span class="step-label">3D Scan Model</span>
+                            <div class="step-img-box">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/2ddbius-right-img2.png" alt="3D Scan Model">
+                            </div>
+                        </div>
+                        
+                        <div class="process-arrow">
+                            <div class="orange-circle-arrow">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="process-step">
+                            <span class="step-label">2D Reference<br>Drawing</span>
+                            <div class="step-img-box ref-drawing-box">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/2ddbius-right-img3.png" alt="2D Reference Drawing">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="report-graphics mt-4">
+                        <span class="step-label text-center d-block mb-3">Measurement Report</span>
+                        <div class="report-images-row">
+                            <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/2ddbius-right-img4.png" alt="Measurement Report CAD" class="report-cad-img">
+                            <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/2ddbius-right-img5.png" alt="Measurement Report Table" class="report-table-img">
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!-- about us banner section end-->
 
-    <!-- about us section starts-->
-    <section id="aboutus-bg" class="pb-3">
-        <div class="aboutus-sec2">
-
+    <!-- No CAD Model Section -->
+    <section class="nocad-section">
+        <div class="nocad-container">
+            <div class="nocad-left">
+                <h2>No CAD Model?<br>No Problem.</h2>
+                <p>Many manufacturers still rely on paper drawings, PDF files or legacy engineering drawings.</p>
+                <p>With 3D scanning, we extract all required dimensions from the drawing and compare them directly against the scanned component.</p>
+            </div>
+            
+            <div class="nocad-right">
+                <div class="nocad-step">
+                    <span class="nocad-label">2D Drawing</span>
+                    <div class="nocad-card">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/cad-img1.png" alt="2D Drawing">
+                    </div>
+                </div>
+                <div class="nocad-step">
+                    <span class="nocad-label">3D Scan</span>
+                    <div class="nocad-card">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/cad-img2.png" alt="3D Scan">
+                    </div>
+                </div>
+                <div class="nocad-step">
+                    <span class="nocad-label">Align & Extract</span>
+                    <div class="nocad-card">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/cad-img3.png" alt="Align & Extract">
+                    </div>
+                </div>
+                <div class="nocad-step">
+                    <span class="nocad-label">Compare</span>
+                    <div class="nocad-card">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/cad-img4.png" alt="Compare">
+                    </div>
+                </div>
+                <div class="nocad-step">
+                    <span class="nocad-label">Inspection Report</span>
+                    <div class="nocad-card">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/cad-img5.png" alt="Inspection Report">
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="container mt-4">
-            <div class="row">
-                <div class="col-md-4 cad-left-pills">
-                    <div class="w-100">
-                        <div class="my-stick-nav">
-                            <ul class="nav" id="myTabnew">
-                                <li class="nav-item">
-                                    <a class="nav-link active" id="overview-tab" href="#overview">OVERVIEW <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="workflow-tab" href="#workflow">WORKFLOW <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="imagegallery-tab" href="#imagegallery">IMAGE GALLERY <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="videogallery-tab" href="#videogallery">VIDEO GALLERY <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                
-                                <li class="nav-item">
-                                    <a class="nav-link" id="cadindustry-tab" href="#cadindustry">INDUSTRY <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="whatsnext-tab" href="#whatsnext">WHAT'S NEXT <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="cadblog-tab" href="#rel_blog">BLOGS<i class="fas fa-angle-right"></i></a>
-                                </li>
+    </section>
+
+    <!-- How the Process Works Section -->
+    <section class="htpw-section">
+        <div class="htpw-container">
+            <h2 class="htpw-title">How the Process <span class="text-orange">Works</span></h2>
+            
+            <div class="htpw-main-card">
+                <!-- Step 1 -->
+                <div class="htpw-col">
+                    <div class="htpw-header">
+                        <span class="htpw-num">1</span>
+                        <h4 class="htpw-heading">2D Drawing</h4>
+                    </div>
+                    <p class="htpw-desc">Import PDF, TIFF or Scanned drawing as reference</p>
+                    <div class="htpw-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/htpw-img1.png" alt="2D Drawing">
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="htpw-divider"></div>
+
+                <!-- Step 2 -->
+                <div class="htpw-col">
+                    <div class="htpw-header">
+                        <span class="htpw-num">2</span>
+                        <h4 class="htpw-heading">Scan Component</h4>
+                    </div>
+                    <p class="htpw-desc">Capture complete geometry using a metrology-grade 3D scanner.</p>
+                    <div class="htpw-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/htpw-img2.png" alt="Scan Component">
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="htpw-divider"></div>
+
+                <!-- Step 3 -->
+                <div class="htpw-col">
+                    <div class="htpw-header">
+                        <span class="htpw-num">3</span>
+                        <h4 class="htpw-heading">Align Coordinate<br>System</h4>
+                    </div>
+                    <p class="htpw-desc">Align part with drawing datums and coordinate system.</p>
+                    <div class="htpw-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/htpw-img3.png" alt="Align Coordinate System">
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="htpw-divider"></div>
+
+                <!-- Step 4 -->
+                <div class="htpw-col">
+                    <div class="htpw-header">
+                        <span class="htpw-num">4</span>
+                        <h4 class="htpw-heading">Extract<br>Dimensions</h4>
+                    </div>
+                    <div class="htpw-split-body">
+                        <p class="htpw-desc">Automatically extracts all dimensions as per drawing annotations</p>
+                        <div class="htpw-img-box htpw-img-split">
+                            <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/htpw-img4.png" alt="Extract Dimensions">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="htpw-divider"></div>
+
+                <!-- Step 5 -->
+                <div class="htpw-col">
+                    <div class="htpw-header">
+                        <span class="htpw-num">5</span>
+                        <h4 class="htpw-heading">Generate Report</h4>
+                    </div>
+                    <p class="htpw-desc">Normal vs Actual comparison with PASS / FAIL results and full traceability.</p>
+                    <div class="htpw-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/htpw-img5.png" alt="Generate Report">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What can be Inspected Section -->
+    <section class="wcbi-section">
+        <div class="wcbi-container">
+            <h2 class="wcbi-title">What can be <span class="text-orange">Inspected?</span></h2>
+            
+            <div class="wcbi-grid">
+                <!-- Card 1 -->
+                <div class="wcbi-card">
+                    <div class="wcbi-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/wcbi-card1-img.png" alt="Smart Dimension">
+                    </div>
+                    <h4>SMART<br>DIMENSION</h4>
+                </div>
+                <!-- Card 2 -->
+                <div class="wcbi-card">
+                    <div class="wcbi-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/wcbi-card2-img.png" alt="Linear Dimensions">
+                    </div>
+                    <h4>LINEAR<br>DIMENSIONS</h4>
+                </div>
+                <!-- Card 3 -->
+                <div class="wcbi-card">
+                    <div class="wcbi-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/wcbi-card3-img.png" alt="Angular Dimension">
+                    </div>
+                    <h4>ANGULAR<br>DIMENSION</h4>
+                </div>
+                <!-- Card 4 -->
+                <div class="wcbi-card">
+                    <div class="wcbi-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/wcbi-card4-img.png" alt="Radial Dimension">
+                    </div>
+                    <h4>RADIAL<br>DIMENSION</h4>
+                </div>
+                <!-- Card 5 -->
+                <div class="wcbi-card">
+                    <div class="wcbi-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/wcbi-card5-img.png" alt="Elliptical Dimension">
+                    </div>
+                    <h4>ELLIPTICAL<br>DIMENSION</h4>
+                </div>
+                <!-- Card 6 -->
+                <div class="wcbi-card">
+                    <div class="wcbi-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/wcbi-card6-img.png" alt="Datum">
+                    </div>
+                    <h4>DATUM</h4>
+                </div>
+                <!-- Card 7 -->
+                <div class="wcbi-card">
+                    <div class="wcbi-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/wcbi-card7-img.png" alt="Parallelism">
+                    </div>
+                    <h4>PARALLELISM</h4>
+                </div>
+                <!-- Card 8 -->
+                <div class="wcbi-card">
+                    <div class="wcbi-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/wcbi-card8-img.png" alt="Perpendicularity">
+                    </div>
+                    <h4>PERPENDICULARITY</h4>
+                </div>
+                <!-- Card 9 -->
+                <div class="wcbi-card">
+                    <div class="wcbi-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/wcbi-card9-img.png" alt="Position">
+                    </div>
+                    <h4>POSITION</h4>
+                </div>
+                <!-- Card 10 -->
+                <div class="wcbi-card">
+                    <div class="wcbi-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/wcbi-card10-img.png" alt="Concentricity">
+                    </div>
+                    <h4>CONCENTRICITY</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Inspection Reports Section -->
+    <section class="dir-section">
+        <div class="dir-container">
+            <div class="dir-grid">
+                <!-- Left Card -->
+                <div class="dir-card dir-left">
+                    <h2 class="dir-title">Detailed inspection <span class="text-orange">Reports</span></h2>
+                    <div class="dir-main-img">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/dir-left-card-img.png" alt="Detailed inspection Reports">
+                    </div>
+                </div>
+                
+                <!-- Right Card -->
+                <div class="dir-card dir-right">
+                    <h2 class="dir-title">Why use 3D Scanning for <span class="text-orange">Drawing<br>based Inspection?</span></h2>
+                    
+                    <div class="why-grid">
+                        <!-- Item 1 -->
+                        <div class="why-item">
+                            <div class="why-icon">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/dir-right-card-img1.png" alt="Faster than Manual Inspection">
+                            </div>
+                            <div class="why-text">
+                                <h4>Faster than<br>Manual<br>Inspection</h4>
+                                <p>Reduce inspection time by up to 70%</p>
+                            </div>
+                        </div>
+                        <!-- Item 2 -->
+                        <div class="why-item">
+                            <div class="why-icon">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/dir-right-card-img2.png" alt="Complete Digital Record">
+                            </div>
+                            <div class="why-text">
+                                <h4>Complete<br>Digital Record</h4>
+                                <p>Store reports, scans and measurements digitally</p>
+                            </div>
+                        </div>
+                        <!-- Item 3 -->
+                        <div class="why-item">
+                            <div class="why-icon">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/dir-right-card-img3.png" alt="Measure Complex Geometry">
+                            </div>
+                            <div class="why-text">
+                                <h4>Measure<br>Complex<br>Geometry</h4>
+                                <p>Capture any shape accurately</p>
+                            </div>
+                        </div>
+                        <!-- Item 4 -->
+                        <div class="why-item">
+                            <div class="why-icon">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/dir-right-card-img4.png" alt="Repeatable Results">
+                            </div>
+                            <div class="why-text">
+                                <h4>Repeatable<br>Results</h4>
+                                <p>Consistent, accurate and reliable</p>
+                            </div>
+                        </div>
+                        <!-- Item 5 -->
+                        <div class="why-item">
+                            <div class="why-icon">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/dir-right-card-img5.png" alt="Automated Reporting">
+                            </div>
+                            <div class="why-text">
+                                <h4>Automated<br>Reporting</h4>
+                                <p>Generate professional reports in minutes</p>
+                            </div>
+                        </div>
+                        <!-- Item 6 -->
+                        <div class="why-item">
+                            <div class="why-icon">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/dir-right-card-img6.png" alt="Higher Throughput Inspection">
+                            </div>
+                            <div class="why-text">
+                                <h4>Higher<br>Throughput<br>Inspection</h4>
+                                <p>Inspect more parts in less time</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Software and Scanners Section -->
+    <section class="software-scanners-section">
+        <div class="ss-container">
+            <div class="ss-grid">
+                <!-- Left Card: Software Used -->
+                <div class="ss-card ss-software">
+                    <h2 class="ss-title">Software <span class="text-orange">Used</span></h2>
+                    
+                    <div class="ss-sw-header">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/cu-left-card-img1.png" alt="Geomagic Control X Icon" class="ss-sw-icon">
+                        <div class="ss-sw-info">
+                            <h4>Geomagic Control X</h4>
+                            <p>Professional Inspection Platform</p>
+                        </div>
+                    </div>
+                    
+                    <div class="ss-sw-body">
+                        <ul class="ss-sw-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Drawing Based Inspection</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Nominal vs Actual Comparison</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Automated Reporting</li>
+                            <li><i class="fa-solid fa-circle-check"></i> First Article Inspection</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Supplier Quality Validation</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Production Inspection</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Batch Inspection</li>
+                        </ul>
+                        <div class="ss-sw-img">
+                            <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/cu-left-card-img2.png" alt="Software Preview">
+                        </div>
+                    </div>
+                    
+                    <a href="geomagic-control-x-3d-inspection-software.php" class="ss-btn">Know More</a>
+                </div>
+
+                <!-- Right Card: Recommended Scanners -->
+                <div class="ss-card ss-scanners">
+                    <h2 class="ss-title">Recommended <span class="text-orange">3D Scanners</span></h2>
+                    
+                    <div class="ss-scanner-grid">
+                        <!-- Scanner 1 -->
+                        <div class="ss-scanner-item">
+                            <div class="ss-scanner-img">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/cu-right-card-img1.png" alt="AutoScan Inspec 2">
+                            </div>
+                            <h4>AutoScan Inspec 2</h4>
+                            <p>Up to 200 mm<br>High Accuracy<br>Small Parts</p>
+                            <a href="automatic-desktop-3d-scanner.php" class="ss-btn-sm">Know More</a>
+                        </div>
+                        <!-- Scanner 2 -->
+                        <div class="ss-scanner-item">
+                            <div class="ss-scanner-img">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/cu-right-card-img2.png" alt="OptimScan Q12">
+                            </div>
+                            <h4>OptimScan Q12</h4>
+                            <p>Up to 500 mm<br>High Accuracy<br>Optical Inspection</p>
+                            <a href="optimscan-q12.php" class="ss-btn-sm">Know More</a>
+                        </div>
+                        <!-- Scanner 3 -->
+                        <div class="ss-scanner-item">
+                            <div class="ss-scanner-img">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/cu-right-card-img3.png" alt="FreeScan Combo">
+                            </div>
+                            <h4>FreeScan Combo</h4>
+                            <p>Up to 1000 mm<br>Versatile General<br>Inspection</p>
+                            <a href="FreeScan-Combo.php" class="ss-btn-sm">Know More</a>
+                        </div>
+                        <!-- Scanner 4 -->
+                        <div class="ss-scanner-item">
+                            <div class="ss-scanner-img">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/cu-right-card-img4.png" alt="FreeScan Trio">
+                            </div>
+                            <h4>FreeScan Trio</h4>
+                            <p>Up to 3000 mm<br>High Accuracy<br>Industrial Grade</p>
+                            <a href="freescan-trio-triple-camera-handheld-laser-3D-scanner.php" class="ss-btn-sm">Know More</a>
+                        </div>
+                        <!-- Scanner 5 -->
+                        <div class="ss-scanner-item">
+                            <div class="ss-scanner-img">
+                                <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/cu-right-card-img5.png" alt="FreeScan Omni">
+                            </div>
+                            <h4>FreeScan Omni</h4>
+                            <p>Up to 4000 mm<br>Large Parts &<br>Assemblies</p>
+                            <a href="freescan-omni.php" class="ss-btn-sm">Know More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deliverables Section -->
+    <section class="deliverables-section">
+        <div class="del-container">
+            <h2 class="del-title">Deliverables</h2>
+            
+            <div class="del-grid">
+                <!-- Card 1 -->
+                <div class="del-card">
+                    <h4>Complete 3D<br>Scan Data</h4>
+                    <div class="del-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/d-card1-img.png" alt="Complete 3D Scan Data">
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="del-card">
+                    <h4>Inspection<br>Report</h4>
+                    <div class="del-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/d-card2-img.png" alt="Inspection Report">
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="del-card">
+                    <h4>Dimensional<br>Deviation<br>(PASS / FAIL)<br>Report</h4>
+                    <div class="del-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/d-card3-img.png" alt="Dimensional Deviation Report">
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="del-card">
+                    <h4>Report<br>(PDF Format)</h4>
+                    <div class="del-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/d-card4-img.png" alt="Report PDF Format">
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="del-card">
+                    <h4>Report<br>(PPT Format)</h4>
+                    <div class="del-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/d-card5-img.png" alt="Report PPT Format">
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="del-card">
+                    <h4>Report<br>(Excel Format)</h4>
+                    <div class="del-img-box">
+                        <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/d-card6-img.png" alt="Report Excel Format">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Options Section -->
+    <section class="options-section">
+        <div class="opt-container">
+            <div class="opt-grid">
+                
+                <!-- Option 1: Capex -->
+                <div class="opt-card opt-capex">
+                    <div class="opt-header">
+                        <span class="opt-subtitle">OPTION 1: CAPEX</span>
+                        <h3 class="opt-title">BUILD YOUR OWN DIGITAL<br>INSPECTION DEPARTMENT</h3>
+                    </div>
+                    <div class="opt-body">
+                        <div class="opt-info">
+                            <ul class="opt-list">
+                                <li><i class="fa-solid fa-circle-check"></i> Industrial 3D Scanner</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Geomagic Control X Software</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Training & Implementation</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Technical Support</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Long-Term ROI</li>
                             </ul>
+                            <a href="contact-us.php" class="opt-btn">Talk to Product Expert</a>
+                        </div>
+                        <div class="opt-img-box">
+                            <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/option-card1-img.png" alt="CAPEX Option">
                         </div>
                     </div>
-                    
                 </div>
-                <div class="col-md-8 mt-3">
-                    <div class="" id="myTabContentnew">
-                        <div class="" id="overview">
-                            <h4>Overview</h4>
-                            <div class="overview-cont">
-                                <h6>3D scan to 2D drawing inspection</h6>
-                                <p>Measuring parts throughout the manufacturing process is critical and has to meet specified tolerances. Traditionally, hand measurements with a variety of tools including calipers, gauges and fixtures are used to measure the part which is time-consuming and leads to human error. Mould and die casting industries or CNC lathe manufacturers often have 2D drawing or physical components with them. With the help of 3D scanning technology, we can initially capture the 3D scan data and import in the 3D inspection software like Geomagic Control X, where the scan data is compared to the nominal CAD model to evaluate both form and dimensional manufacturing details. Here 2D drawing is taken as reference data and 3D scan data of the object is taken first to make digital alignment to understand the part tolerances. Using the feature 2D measurement, the colour map, deviations and dimension interpretation is done on selected features. Geomagic Control X implements Geometric Dimensioning and Tolerancing to define allowable variations between nominal 3D geometry of the model and the 2D data. The 3D CAD file inspection report can be customized and given to the customer in the desirable format.
-</p>
-                                
-                            </div>
-                        </div>
-                        <!-- workflow tabs -->
-                        <div class="mt-5" id="workflow">
-                            <h4>WORKFLOW</h4>
-                            <div class="owl-carousel owl-theme chennai-carousel-box owl-prev-set">
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/1) Import 3D scan file.png" alt="3d mesh" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>1</span>
-                                        </div>
-                                        <p> Import 3D scan file</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/2) creating plane for allignment.png" alt="3d mesh" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>2</span>
-                                        </div>
-                                        <p>Creating plane for allignment</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/3) creating point for allignment.png" alt="3d mesh" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>3</span>
-                                        </div>
-                                        <p> Creating point for allignment</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/4) creating vector for allignment.png" alt="3d mesh" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>4</span>
-                                        </div>
-                                        <p>Creating vector for allignment</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/5) alligning 3d scan file as per 2d drawing.png" alt="3d mesh" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>5</span>
-                                        </div>
-                                        <p>Alligning 3D scan file as per 2D drawing</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/6) now 3d scan file as per 2d drawing.png" alt="3d mesh" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>6</span>
-                                        </div>
-                                        <p>Now 3D scan file as per 2D drawing</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/7) taking cross section for measurements.png" alt="3d mesh" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>7</span>
-                                        </div>
-                                        <p>Taking cross section for measurements</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/8) change refernce as per 2d drawing.png" alt="3d mesh" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>8</span>
-                                        </div>
-                                        <p>Change refernce as per 2D drawings</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/9) Measuring dimensions as per 2d drawing.png" alt="3d mesh" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>9</span>
-                                        </div>
-                                        <p> Measuring dimensions as per 2D drawing</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/10) Final report comparison.png" alt="3d mesh" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>10</span>
-                                        </div>
-                                        <p> Final report comparison</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- workflow tabs end-->
-                        <!-- image tabs -->
-                        <div class="mt-5" id="imagegallery">
-                            <h4>IMAGE</h4>
-                            <div id="demo" class="carousel slide" data-ride="carousel">
 
-                                <!-- Indicators -->
-                                <ul class="carousel-indicators">
-                                    <li data-target="#demo" data-slide-to="0" class="active"></li>
-                                    <li data-target="#demo" data-slide-to="1"></li>
-                                    <li data-target="#demo" data-slide-to="2"></li>
-                                </ul>
-
-                                <!-- The slideshow -->
-                                <div class="carousel-inner">
-                                    <div class="carousel-item active">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/3d to 2d.png" alt="sw">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>3D scan to 2D Drawing inspection </p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/3d to 2d.png" alt="sw">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>3D scan to 2D Drawing inspection </p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <img src="assets/images/d-scan-to-2d-drawing-inspection/3d to 2d.png" alt="sw">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>3D scan to 2D Drawing inspection </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Left and right controls -->
-                                <a class="carousel-control-prev" href="#demo" data-slide="prev">
-                                    <span class="carousel-control-prev-icon"></span>
-                                </a>
-                                <a class="carousel-control-next" href="#demo" data-slide="next">
-                                    <span class="carousel-control-next-icon"></span>
-                                </a>
-                            </div>
+                <!-- Option 2: Opex -->
+                <div class="opt-card opt-opex">
+                    <div class="opt-header">
+                        <span class="opt-subtitle">OPTION 2: OPEX</span>
+                        <h3 class="opt-title">OUTSOURCE INSPECTION AS<br>A SERVICE</h3>
+                    </div>
+                    <div class="opt-body">
+                        <div class="opt-info">
+                            <ul class="opt-list">
+                                <li><i class="fa-solid fa-circle-check"></i> Send Your Parts</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Onsite or In-House Scanning</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Expert Drawing Based Inspection</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Fast Turnaround Time</li>
+                                <li><i class="fa-solid fa-circle-check"></i> No Software Investment</li>
+                            </ul>
+                            <a href="Get-3d-scan-service-quote.php" class="opt-btn">Request Inspection Quote</a>
                         </div>
-                        <!-- image tabs end-->
-                        <!-- video tabs -->
-                        <div class="mt-5" id="videogallery">
-                            <h4>VIDEO</h4>
-                            <div id="demo1" class="carousel slide" data-ride="carousel">
-
-                                <!-- Indicators -->
-                                <ul class="carousel-indicators">
-                                    <li data-target="#demo1" data-slide-to="0" class="active"></li>
-                                    <li data-target="#demo1" data-slide-to="1"></li>
-                                    <li data-target="#demo1" data-slide-to="2"></li>
-                                </ul>
-
-                                <!-- The slideshow -->
-                                <div class="carousel-inner">
-                                    <div class="carousel-item active">
-                                        <iframe width="100%" height="345" src="https://www.youtube.com/embed/E5VhABS2rPY" allow="autoplay" id="einscan_h_vdo">
-                                        </iframe>
-                                        <div class="text-center py-4 bg-white">
-                                            <p>3D scan to 2D Drawing inspection</p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <iframe width="100%" height="345" src="https://www.youtube.com/embed/E5VhABS2rPY" allow="autoplay" id="einscan_h_vdo">
-                                        </iframe>
-                                        <div class="text-center py-4 bg-white">
-                                            <p>3D scan to 2D Drawing inspection</p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <iframe width="100%" height="345" src="https://www.youtube.com/embed/E5VhABS2rPY" allow="autoplay" id="einscan_h_vdo">
-                                        </iframe>
-                                        <div class="text-center py-4 bg-white">
-                                            <p>3D scan to 2D Drawing inspection</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Left and right controls -->
-                                <a class="carousel-control-prev" href="#demo1" data-slide="prev">
-                                    <span class="carousel-control-prev-icon"></span>
-                                </a>
-                                <a class="carousel-control-next" href="#demo1" data-slide="next">
-                                    <span class="carousel-control-next-icon"></span>
-                                </a>
-                            </div>
-                        </div>
-                        <!-- video tabs end-->
-                        <div class="mt-5" id="cadindustry">
-                            <h4>INDUSTRIES WE SERVE</h4>
-                            <!--industry serve section start -->
-                            <div class="container indus-bg">
-                                <div class="row ">
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-1.svg" class="img-fluid" alt="Automative"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Automotive</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-2.svg" class="img-fluid" alt="Aerospace"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Aerospace</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-3.svg" class="img-fluid" alt="Education"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Education</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-4.svg" class="img-fluid" alt="Die Casting"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Die Casting</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-5.svg" class="img-fluid" alt="EV"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">EV</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-6.svg" class="img-fluid" alt="Mining"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Mining</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-7.svg" class="img-fluid" alt="Die and Moulds"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Die and molds</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-8.svg" class="img-fluid" alt="Plastic Components"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Plastic Components</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--row end-->
-                                <!--row start-->
-                                <div class="row ">
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-9.svg" class="img-fluid" alt="Pumps and Valves"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Pumps and Valves</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-10.svg" class="img-fluid" alt="Consumer Products"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Consumer Products</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-11.svg" class="img-fluid" alt="Heavy Engineering"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Heavy Engineering</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-12.svg" class="img-fluid" alt="Textile Industry"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Textile Industry</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-13.svg" class="img-fluid" alt="Constrution Machienry"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Construction Machinery</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-15.svg" class="img-fluid" alt="Press Tools and Sheet Metals"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Press Tools and Sheet Metals</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-16.svg" class="img-fluid" alt="Power and Energy"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Power and Energy</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-17.svg" class="img-fluid" alt="Defence"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Defence</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--row end-->
-                                <!--row start-->
-                                <div class="row ">
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-18.svg" class="img-fluid" alt="Jewellery"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Jewellery</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-19.svg" class="img-fluid" alt="Enginering Service"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Enginering Service</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-20.svg" class="img-fluid" alt="Archeology and Heritage Preservation"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Archeology</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-21.svg" class="img-fluid" alt="Agricultural Machinery"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Agricultural Machinery</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-22.svg" class="img-fluid" alt="Tire Industry"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Tire Industry</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-23.svg" class="img-fluid" alt="Foundry"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Foundry</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--row end-->
-                            </div>
-                            <!--industry serve section end -->
-                        </div>
-                        <div class="mt-5" id="whatsnext">
-                            <h4>WHAT'S NEXT?</h4>
-                            <div class="overview-cont">
-                                <div class="row">
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/cx.jpeg" alt="sw">
-                                        <a href="https://precise3dm.com/geomagic-control-x-3d-inspection-software.php">Buy dedicated Reverse Engineering software</a>
-                                    </div>
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/upload.png" alt="upload">
-                                        <a href="scan-to-cad-service.php" >Upload your 3D Scan for converting into 3D scan to 2D Drawing inspection </a>
-                                    </div>
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/Quote.png" alt="quote">
-                                        <a href="javascript:" data-toggle="modal" data-target=".bd-example-modal-sm">Submit your Request for Quote</a>
-                                    </div>
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/system.png" alt="system">
-                                        <a href="javascript:" data-toggle="modal" data-target=".related-services-modal-sm">Related services</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Small modal -->
-                        <div class="modal fade bd-example-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
-                          <div class="modal-dialog modal-sm modal-dialog-centered">
-                            <div class="modal-content">
-                                <h5 class="mt-4 text-dark text-center">Get Quote</h5>
-                                 <?php
-                                    if (isset($_SESSION['status'])) {
-                                        if ($_SESSION['status'] == "success") {
-                                            echo "<div class='row status-div'>
-                                                    <p class='status-message'>Thanks for your interest in our 3d scanning cad service. You will receive the call and the quote from our business executives.</p>
-                                                    <div style='width: 100%'><a href='https://www.precise3dm.com/reverse-engineering-geomagic-design-x.php'><button class='step-form-btn'>Back</button></a></div></div>";
-                                        } else {
-                                            echo "<div class='row status-div'>
-                                                    <p class='status-message'>Oops...Something went wrong, please try again
-                                                </p><div style='width: 100%'><a href='javascript:void(0);'><button class='step-form-btn'>Back</button></a></div></div>";
-                                        }
-                                        unset($_SESSION['status']);
-                                    }else { ?>
-                                <form method="POST" action="webinar_submit.php" id="web_form" autocomplete="off">
-                                <div class="form-group cad-input-fields">
-                                    <input type="text" name="cadName" id="cadName" class="form-control" placeholder="Name*">
-                                    <input type="email" name="cadEmail" id="cadEmail" class="form-control" placeholder="Email*">
-                                    <input type="text" name="cadContnum" id="cadContnum" class="form-control" placeholder="Contact number*" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');" maxlength="10">
-                                    <input type="text" name="cadLocation" id="cadLocation" placeholder="Location" class="form-control">
-                                    <input type="text" name="cadCompanyname" id="cadCompanyname" placeholder="Company name" class="form-control">
-                                </div>
-                                <div class="text-center mb-4">
-                                    <button type="submit" class="btn" id="cadsubmit">Submit</button>
-                                </div>
-                            </form>
-                            <?php } ?>
-                            </div>
-                          </div>
-                        </div>
-                        <!-- Small modal -->
-                        <!-- Related services Small modal -->
-                         <div class="modal fade related-services-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
-                          <div class="modal-dialog modal-sm modal-dialog-centered">
-                            <div class="modal-content" style="padding:25px;">
-                            <a class="btn pre-btn my-2" href="https://precise3dm.com/3d-scanning-services-in-india.php" target="_blank">3D scanning Service</a>
-                            <a class="btn pre-btn my-2" href="https://precise3dm.com/3d-scanners-in-india.php" target="_blank">3D Scanner</a>
-                            <a class="btn pre-btn my-2" href="https://precise3dm.com/3d-software-provider-in-india.php" target="_blank">3D Software</a>
-                                     
-                            </div>
-                          </div>
-                        </div>
-                        <!-- Small modal -->
-                        <!--related blogs-->
-                        <div class="mt-5" id="rel_blog">
-                            <div class="row">
-                                <div class="col-12 mt-4">
-                                    <h4 class="">RELATED BLOGS</h4>
-                                </div>
-                                <div class="col-sm-6 mt-4 blog-cont">
-                                    <img src="assets/images/Scanto_parametric_CAD/1 import 3D mesh file.PNG" alt="3d mesh" class="img-fluid">
-                                    <h5>Scan To Parametric CAD</h5>
-                                    <p>Parametric cad consists of a history-based feature
-                                        modeling tree that can be edited to make design
-                                    </p>
-                                    <a href="#">Read more</a>
-                                </div>
-                                <div class="col-sm-6 mt-4 blog-cont">
-                                    <img src="assets/images/Scanto_parametric_CAD/1 import 3D mesh file.PNG" alt="3d mesh" class="img-fluid">
-                                    <h5>Scan To Parametric CAD</h5>
-                                    <p>Parametric cad consists of a history-based feature
-                                        modeling tree that can be edited to make design
-                                    </p>
-                                    <a href="#">Read more</a>
-                                </div>
-                                <div class="col-sm-6 mt-4 blog-cont">
-                                    <img src="assets/images/Scanto_parametric_CAD/1 import 3D mesh file.PNG" alt="3d mesh" class="img-fluid">
-                                    <h5>Scan To Parametric CAD</h5>
-                                    <p>Parametric cad consists of a history-based feature
-                                        modeling tree that can be edited to make design
-                                    </p>
-                                    <a href="#">Read more</a>
-                                </div>
-                            </div>
+                        <div class="opt-img-box">
+                            <img src="assets/images/2d-drawing-based-inspection-using-3d-scan/option-card2-img.png" alt="OPEX Option">
                         </div>
                     </div>
-                    
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-box" style="background-image: url('assets/images/2d-drawing-based-inspection-using-3d-scan/cta-bg-img.png');">
+                <h2 class="cta-title">READY TO DIGITIZE YOUR<br>DRAWING-BASED INSPECTION PROCESS?</h2>
+                <p class="cta-desc">Whether you want to build an in-house quality inspection department<br>or outsource dimensional inspection services,<br>Precise3DM can help.</p>
+                <div class="cta-btn-group">
+                    <a href="Book-demo-get-quote-for-3D-scanner.php" class="cta-btn-primary">Schedule Live Demo</a>
+                    <a href="Get-3d-scan-service-quote.php" class="cta-btn-secondary">Request Inspection Service</a>
                 </div>
             </div>
         </div>
-        <!-- Who we are division start -->
     </section>
-    <!-- Workflow Section Starts Here -->
-    <hr class="separator">
-    <?php include('includes/footer.php'); ?>
-    <!-- bootstrap links-->
-    <script src="assets/js/owl.carousel.min.js"></script>
-    <script src="assets/js/app.js"></script>
-    <script src="assets/js/highlight.js"></script>
-    <script src="assets/js/counter.js"></script>
-    <script src="assets/js/parametric-cad.js"></script>
-</body>
 
+    <!-- footer start -->
+    <?php include('includes/footer.php'); ?>
+    <!-- footer end -->
+    
+    <!-- bootstrap js -->
+    <script src="assets/js/bootstrap.bundle.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
 </html>

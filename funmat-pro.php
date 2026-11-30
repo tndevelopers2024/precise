@@ -137,7 +137,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     
                     <div class="d-flex flex-wrap mt-2">
                         <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn btn-demo">Request a Demo</a>
-                        <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn btn-quote ml-3 mt-lg-0">Get a Quote</a>
+                        <a href="Get-3d-scan-service-quote.php" class="btn btn-quote ml-3 mt-lg-0">Get a Quote</a>
                     </div>
 
                     <div class="mail mt-5">

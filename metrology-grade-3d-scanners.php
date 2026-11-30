@@ -535,7 +535,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <div class="solu-icon-container">
                                     <img src="assets/images/metrology-3d-scanners/solu5.png" alt="Solution Icon" class="img-fluid solu-icon mb-4">
                                 </div>
-                                <a href="automatic-desktop-3d-scanner.php" class="btn-outline-orange w-100">Know More</a>
+                                <a href="automated-3d-scanning-inspection-solutions-for-smart-manufacturing.php" class="btn-outline-orange w-100">Know More</a>
                             </div>
                         </div>
                     </div>

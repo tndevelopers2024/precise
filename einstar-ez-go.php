@@ -1147,8 +1147,8 @@ $img = "assets/images/einstar-ez-go";
           
           <div class="cta-btn-group">
             <a href="Book-demo-get-quote-for-3D-scanner.php" class="ez-btn-cta">Request a Product Demo</a>
-            <a href="contact-us.php" class="ez-btn-cta">Request a Technical Consultation</a>
-            <a href="scanning-solution-form.php" class="ez-btn-cta">Enquire About EINSTAR EZ GO Price in India</a>
+            <a href="https://us02web.zoom.us/j/5903189768?pwd=T3VucDArMUY1NGxNRU1NMnJMYnVuQT09" class="ez-btn-cta">Request a Technical Consultation</a>
+            <a href="scanning-solution-form.php" class="ez-btn-cta">Get quote</a>
           </div>
         </div>
       </div>

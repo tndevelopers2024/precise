@@ -5,8 +5,9 @@
     <meta charset="UTF-8">
     <meta name text-white="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>Airfoil Twist analysis | 3D Inspection Service</title>
-    <meta name="description" content="Airfoil CAD model, 2D to 3D conversion of airfoil points, Airfoil validation inspection, airfoil twist design, 3d inspection software">
+    <title>Airfoil Twist analysis | 3D Inspection Service</title>
+    <meta name="description"
+        content="Airfoil CAD model, 2D to 3D conversion of airfoil points, Airfoil validation inspection, airfoil twist design, 3d inspection software">
     <meta name="keywords" content="">
     <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -17,25 +18,31 @@
     <meta name="twitter:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
     <meta name="twitter:card" content="Precise3dm" />
     <meta name="twitter:site" content="@precise3d_m" />
-    <meta property="twitter:title" content="Airfoil Twist analysis | 3D Inspection Service"/> 
-    <meta name="twitter:description" content="Airfoil CAD model, 2D to 3D conversion of airfoil points, Airfoil validation inspection, airfoil twist design, 3d inspection software" />
+    <meta property="twitter:title" content="Airfoil Twist analysis | 3D Inspection Service" />
+    <meta name="twitter:description"
+        content="Airfoil CAD model, 2D to 3D conversion of airfoil points, Airfoil validation inspection, airfoil twist design, 3d inspection software" />
     <meta property="og:type" content="3D Scanning" />
     <meta property="og:title" content="Airfoil Twist analysis | 3D Inspection Service" />
     <meta property="og:url" content="https://www.precise3dm.com/airfoil-twist-analysis.php" />
     <meta property="og:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
-    <meta property="og:description" content="Airfoil CAD model, 2D to 3D conversion of airfoil points, Airfoil validation inspection, airfoil twist design, 3d inspection software" />
+    <meta property="og:description"
+        content="Airfoil CAD model, 2D to 3D conversion of airfoil points, Airfoil validation inspection, airfoil twist design, 3d inspection software" />
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
     <link rel="canonical" href="https://www.precise3dm.com/airfoil-twist-analysis.php" />
     <meta property="twitter:url" content="https://www.precise3dm.com/airfoil-twist-analysis.php" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
-    <!-- custom css-->
+    
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+       
+    <!--custom css-->
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="stylesheet" href="assets/css/optical-blue-light.css">
-
-    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
-    <link rel="stylesheet" href="assets/css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="assets/css/parametric-cad.css">
+    <link rel="stylesheet" href="assets/css/index.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
+    
+    <!-- page specific css -->
+    <link rel="stylesheet" href="assets/css/airfoil-2d-and-3d-twist-study-analysis.css?v=1.0">
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-96527116-1"></script>
     <script>
@@ -50,9 +57,9 @@
     </script>
     <!-- Facebook Pixel Code -->
     <script>
-        ! function(f, b, e, v, n, t, s) {
+        ! function (f, b, e, v, n, t, s) {
             if (f.fbq) return;
-            n = f.fbq = function() {
+            n = f.fbq = function () {
                 n.callMethod ?
                     n.callMethod.apply(n, arguments) : n.queue.push(arguments)
             };
@@ -71,7 +78,8 @@
         fbq('init', '2980089008869976');
         fbq('track', 'PageView');
     </script>
-    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2980089008869976&ev=PageView&noscript=1" /></noscript>
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=2980089008869976&ev=PageView&noscript=1" /></noscript>
     <!-- End Facebook Pixel Code -->
     <script type="text/javascript">
         _linkedin_partner_id = "2283548";
@@ -79,7 +87,7 @@
         window._linkedin_data_partner_ids.push(_linkedin_partner_id);
     </script>
     <script type="text/javascript">
-        (function() {
+        (function () {
             var s = document.getElementsByTagName("script")[0];
             var b = document.createElement("script");
             b.type = "text/javascript";
@@ -89,9 +97,10 @@
         })();
     </script>
     <noscript>
-        <img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=2283548&fmt=gif" />
+        <img height="1" width="1" style="display:none;" alt=""
+            src="https://px.ads.linkedin.com/collect/?pid=2283548&fmt=gif" />
     </noscript>
-    
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org/", 
@@ -109,7 +118,7 @@
       }]
     }
     </script>
-    
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -140,420 +149,731 @@
     </script>
 
     <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5FX95R9');</script>
-<!-- End Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-5FX95R9');</script>
+    <!-- End Google Tag Manager -->
 
 </head>
-<style>
-  html{
-            scroll-padding-top:150px;
-        }
-    .need-to-fixtop{
-        position:fixed;
-        top:195px;
-    }
-    #myTabnew li a i{
-        float:right;
-        padding-top:4px;
-    }
-</style>
-<body>
-    <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FX95R9"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 
+<body>
     <!-- header start -->
     <?php include('includes/header.php'); ?>
-    <!-- header end -->
+    <!-- header End -->
 
-    <!--about us banner section start-->
-    <section id="airfoil-twist-analysis" class="pt-4">
-        <div class="container">
-            <div class="row h-300">
+    <!-- hero section -->
+    <section class="ats-hero-section">
+        <div class="background-grid"></div>
+        <div class="ats-hero-container">
+
+            <!-- Left Info -->
+            <div class="ats-hero-left">
+                <h1><span class="text-orange">AIRFOIL 2D & 3D</span><br><span class="text-white">ANALYSIS</span></h1>
+
+                <h3 class="hero-top-text">VALIDATE BLADE GEOMETRY, TWIST DISTRIBUTION AND<br>AERODYNAMIC PERFORMANCE
+                    WITH ENGINEERING ACCURACY</h3>
+
+                <div class="hero-desc">
+                    <p>Measure blade twist, pitch variation, airfoil geometry and<br>deformation using industrial 3D
+                        scanning and digital<br>engineering workflows.</p>
+                </div>
+
+                <div class="hero-cta-buttons">
+                    <a href="3d-inspection-software-in-india.php" class="btn-ats-orange">3D Inspection software</a>
+                    <a href="Get-3d-scan-service-quote.php" class="btn-ats-orange">Request a Quote</a>
+                    <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn-ats-orange">Book a Live Demo</a>
+                </div>
+
+                <div class="hero-features-icons">
+                    <div class="ats-feature">
+                        <div class="ats-feature-icon-wrapper">
+                            <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ats-hero-left-img1.png"
+                                alt="Up to 0.02mm Accuracy">
+                        </div>
+                        <span>Up to 0.02mm<br>Accuracy</span>
+                    </div>
+                    <div class="ats-feature">
+                        <div class="ats-feature-icon-wrapper">
+                            <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ats-hero-left-img2.png"
+                                alt="Full Surface Inspection">
+                        </div>
+                        <span>Full Surface<br>Inspection</span>
+                    </div>
+                    <div class="ats-feature">
+                        <div class="ats-feature-icon-wrapper">
+                            <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ats-hero-left-img3.png"
+                                alt="GD&T Validation">
+                        </div>
+                        <span>GD&T<br>Validation</span>
+                    </div>
+                    <div class="ats-feature">
+                        <div class="ats-feature-icon-wrapper">
+                            <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ats-hero-left-img4.png"
+                                alt="Professional PDF Reports">
+                        </div>
+                        <span>Professional<br>PDF Reports</span>
+                    </div>
+                </div>
             </div>
+
+            <!-- Right Info -->
+            <div class="ats-hero-right">
+                <div class="top-call-contact">
+                    <div class="call-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="call-info">
+                        <span class="call-label">Call us now</span>
+                        <div class="contact-links-group">
+                            <a href="tel:+919840478347" class="call-link">+91 98404 78347</a>
+                            <span class="divider">|</span>
+                            <a href="tel:+916374406179" class="call-link">+91 63744 06179</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ats-hero-image">
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ats-hero-right-img.png"
+                        alt="Airfoil 2D & 3D Analysis">
+                </div>
+
+                <div class="bottom-email-contact">
+                    <div class="email-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div class="email-info">
+                        <span class="email-label">Email Us</span>
+                        <div class="contact-links-group">
+                            <a href="mailto:sm@precise3dm.com" class="email-link">sm@precise3dm.com</a>
+                            <span class="divider">|</span>
+                            <a href="mailto:sales@precise3dm.com" class="email-link">sales@precise3dm.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
-        <div class="heading m-320">
-            <div class="container">
-                <div class="row ">
-                    <div class="col-md-6 aboutus-herohead pl-0">
-                        <h1>Airfoil Twist Analysis</h1>
+    </section>
+
+    <!-- Why Airfoil Twist Analysis Section -->
+    <section class="wata-section section-padding" style="background-color: #f6f8fb;">
+        <div class="ats-container">
+            <div class="wata-main-box">
+                <h2 class="wata-title text-center">WHY AIRFOIL TWIST ANALYSIS?</h2>
+                <div class="wata-content-layout">
+                    <!-- Left Image -->
+                    <div class="wata-left-image">
+                        <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/wata-left-img.png"
+                            alt="Airfoil Twist Analysis">
+                    </div>
+                    <!-- Right Grid -->
+                    <div class="wata-right-grid">
+                        <div class="wata-feature-card">
+                            <div class="wata-icon-circle">
+                                <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/wata-right-img1.png"
+                                    alt="Lift Distribution">
+                            </div>
+                            <span>Lift<br>Distribution</span>
+                        </div>
+                        <div class="wata-feature-card">
+                            <div class="wata-icon-circle">
+                                <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/wata-right-img2.png"
+                                    alt="Energy Efficiency">
+                            </div>
+                            <span>Energy<br>Efficiency</span>
+                        </div>
+                        <div class="wata-feature-card">
+                            <div class="wata-icon-circle">
+                                <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/wata-right-img3.png"
+                                    alt="Flow Optimization">
+                            </div>
+                            <span>Flow<br>Optimization</span>
+                        </div>
+                        <div class="wata-feature-card">
+                            <div class="wata-icon-circle">
+                                <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/wata-right-img4.png"
+                                    alt="Load Management">
+                            </div>
+                            <span>Load<br>Management</span>
+                        </div>
+                        <div class="wata-feature-card">
+                            <div class="wata-icon-circle">
+                                <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/wata-right-img5.png"
+                                    alt="Fuel Efficiency">
+                            </div>
+                            <span>Fuel<br>Efficiency</span>
+                        </div>
+                        <div class="wata-feature-card">
+                            <div class="wata-icon-circle">
+                                <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/wata-right-img6.png"
+                                    alt="Operational Safety">
+                            </div>
+                            <span>Operational<br>Safety</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!-- about us banner section end-->
 
-    <!-- about us section starts-->
-    <section id="aboutus-bg" class="pb-3">
-        <div class="aboutus-sec2">
+    <!-- Airfoil Twist Analysis Workflow Section -->
+    <section class="ataw-section section-padding">
+        <div class="ats-container">
+            <h2 class="ataw-title text-center">AIRFOIL TWIST ANALYSIS WORKFLOW</h2>
 
-        </div>
-        <div class="container mt-4">
-            <div class="row">
-                <div class="col-md-4 cad-left-pills">
-                    <div class="w-100">
-                        <div class="my-stick-nav">
-                            <ul class="nav" id="myTabnew">
-                                <li class="nav-item">
-                                    <a class="nav-link active" id="overview-tab" href="#overview">OVERVIEW <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="workflow-tab" href="#workflow">WORKFLOW <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="imagegallery-tab" href="#imagegallery">IMAGE GALLERY <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="videogallery-tab" href="#videogallery">VIDEO GALLERY <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                
-                                <li class="nav-item">
-                                    <a class="nav-link" id="cadindustry-tab" href="#cadindustry">INDUSTRY <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="whatsnext-tab" href="#whatsnext">WHAT'S NEXT <i class="fas fa-angle-right"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" id="cadblog-tab" href="#rel_blog">BLOGS<i class="fas fa-angle-right"></i></a>
-                                </li>
-                            </ul>
-                        </div>
+            <div class="ataw-workflow-layout">
+                <!-- Top Row (Steps 1 to 4) -->
+                <div class="ataw-row">
+                    <!-- Step 1 -->
+                    <div class="ataw-card">
+                        <div class="ataw-step-num">1</div>
+                        <div class="ataw-card-img"><img
+                                src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ataw-img1.png"
+                                alt="Import CAD"></div>
+                        <span class="ataw-card-title">Import CAD</span>
                     </div>
-                    
+
+                    <div class="ataw-arrow"><i class="fa-solid fa-angles-right"></i></div>
+
+                    <!-- Step 2 -->
+                    <div class="ataw-card">
+                        <div class="ataw-step-num">2</div>
+                        <div class="ataw-card-img"><img
+                                src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ataw-img2.png"
+                                alt="Import Scan Data"></div>
+                        <span class="ataw-card-title">Import Scan Data<br>of the blade</span>
+                    </div>
+
+                    <div class="ataw-arrow"><i class="fa-solid fa-angles-right"></i></div>
+
+                    <!-- Step 3 -->
+                    <div class="ataw-card">
+                        <div class="ataw-step-num">3</div>
+                        <div class="ataw-card-img"><img
+                                src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ataw-img3.png"
+                                alt="Align Both Cad and Scan Data"></div>
+                        <span class="ataw-card-title">Align Both Cad<br>and Scan Data</span>
+                    </div>
+
+                    <div class="ataw-arrow"><i class="fa-solid fa-angles-right"></i></div>
+
+                    <!-- Step 4 -->
+                    <div class="ataw-card">
+                        <div class="ataw-step-num">4</div>
+                        <div class="ataw-card-img"><img
+                                src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ataw-img4.png"
+                                alt="Create Cross-section plane"></div>
+                        <span class="ataw-card-title">Create Cross-<br>section plane</span>
+                    </div>
                 </div>
-                <div class="col-md-8 mt-3">
-                    <div class="" id="myTabContentnew">
-                        <div class="" id="overview">
-                            <h4>Overview</h4>
-                            <div class="overview-cont">
-                                <h6>Airfoil Twist Analysis </h6>
-                                <p>Turbine engines have hundreds of airfoils, consisting of complex arrays, and are inspected at an average of one airfoil an hour using a conventional Coordinate Measuring Machine (CMM).Utilizing a Handheld 3D scanner and a 3D inspection software creates an associated mesh that can be compared to nominal CAD for critical feature deviation and reported within minutes. A simple surface deviation color map can indicate quick imperfections from the trailing edge of an airfoil. Initially, 3D scan data and CAD data are imported into 3D inspection software. Alignment is made and choose the 3D compare feature for base plane and uses Airfoil feature for adjusting color map and coordinate system. Again we need to select the 2D twist feature for analyzing the blade portion with primary and secondary constraints. A custom report can be created to provide an automated reporting workflow with desired CAD output.</p>
-                                
-                            </div>
-                        </div>
-                        <!-- workflow tabs -->
-                        <div class="mt-5" id="workflow">
-                            <h4>WORKFLOW</h4>
-                            <div class="owl-carousel owl-theme chennai-carousel-box owl-prev-set">
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/airfoil-twist-analysis/1) Import Cad file (5).png" alt="airfoil-twist-analysis" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>1</span>
-                                        </div>
-                                        <p>Import CAD file</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/airfoil-twist-analysis/2) Import 3D Scan File (6).png" alt="airfoil-twist-analysis" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>2</span>
-                                        </div>
-                                        <p>Import 3D Scan File</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/airfoil-twist-analysis/3) Doing initial Allignment for alligning cad wit Scan data (1).png" alt="airfoil-twist-analysis" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>3</span>
-                                        </div>
-                                        <p>Doing initial Allignment for alligning CAD with Scan data</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/airfoil-twist-analysis/4) Doing Best Fit Allignment for precise allignment (1).png" alt="airfoil-twist-analysis" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>4</span>
-                                        </div>
-                                        <p>Doing Best Fit Allignment for precise allignment</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/airfoil-twist-analysis/5) Taking Cross Section for Airfoil Twist Analysis.png" alt="airfoil-twist-analysis" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>5</span>
-                                        </div>
-                                        <p>Taking Cross Section for Airfoil Twist Analysis</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/airfoil-twist-analysis/6) Applying tollerance.png" alt="airfoil-twist-analysis" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>6</span>
-                                        </div>
-                                        <p>Applying tollerance</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/airfoil-twist-analysis/7) Airfoil Twist Analysis.png" alt="airfoil-twist-analysis" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>7</span>
-                                        </div>
-                                        <p>Airfoil Twist Analysis</p>
-                                    </div>
-                                </div>
-                                <div class="item chennai-car-item">
-                                    <div class="wf-cadcont">
-                                        <img src="assets/images/airfoil-twist-analysis/8) Airfoil Twist Analysis measurement.png" alt="airfoil-twist-analysis" class="img-fluid">
-                                        <div class="text-center mt-2">
-                                            <span>8</span>
-                                        </div>
-                                        <p> Airfoil Twist Analysis measurement</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- workflow tabs end-->
-                        <!-- image tabs -->
-                        <div class="mt-5" id="imagegallery">
-                            <h4>IMAGE</h4>
-                            <div id="demo" class="carousel slide" data-ride="carousel">
 
-                                <!-- Indicators -->
-                                <ul class="carousel-indicators">
-                                    <li data-target="#demo" data-slide-to="0" class="active"></li>
-                                    <li data-target="#demo" data-slide-to="1"></li>
-                                    <li data-target="#demo" data-slide-to="2"></li>
-                                </ul>
+                <div class="ataw-arrow ataw-mobile-arrow"><i class="fa-solid fa-angles-right"></i></div>
 
-                                <!-- The slideshow -->
-                                <div class="carousel-inner">
-                                    <div class="carousel-item active">
-                                        <img src="assets/images/airfoil-twist-analysis/Airfoil twist Analysis.png" alt="airfoil-twist-analysis">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>Airfoil Twist analysis</p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <img src="assets/images/airfoil-twist-analysis/o.png" alt="airfoil-twist-analysis">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>Airfoil Twist analysis</p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <img src="assets/images/airfoil-twist-analysis/3.png" alt="airfoil-twist-analysis">
-                                        <div class="text-center py-4 bg-white">
-                                            <p>Airfoil Twist analysis</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Left and right controls -->
-                                <a class="carousel-control-prev" href="#demo" data-slide="prev">
-                                    <span class="carousel-control-prev-icon"></span>
-                                </a>
-                                <a class="carousel-control-next" href="#demo" data-slide="next">
-                                    <span class="carousel-control-next-icon"></span>
-                                </a>
-                            </div>
-                        </div>
-                        <!-- image tabs end-->
-                        <!-- video tabs -->
-                        <div class="mt-5" id="videogallery">
-                            <h4>VIDEO</h4>
-                            <div id="demo1" class="carousel slide" data-ride="carousel">
-
-                                <!-- Indicators -->
-                                <ul class="carousel-indicators">
-                                    <li data-target="#demo1" data-slide-to="0" class="active"></li>
-                                    <li data-target="#demo1" data-slide-to="1"></li>
-                                    <li data-target="#demo1" data-slide-to="2"></li>
-                                </ul>
-
-                                <!-- The slideshow -->
-                                <div class="carousel-inner">
-                                    <div class="carousel-item active">
-                                        <iframe width="100%" height="345" src="https://www.youtube.com/embed/Whe9R1v2ysI" allow="autoplay" id="einscan_h_vdo">
-                                        </iframe>
-                                        <div class="text-center py-4 bg-white">
-                                            <p>Airfoil Twist analysis</p>
-                                        </div>
-                                    </div>
-                                    <!--<div class="carousel-item">-->
-                                    <!--    <iframe width="100%" height="345" src="https://www.youtube.com/embed/E5VhABS2rPY" allow="autoplay" id="einscan_h_vdo">-->
-                                    <!--    </iframe>-->
-                                    <!--    <div class="text-center py-4 bg-white">-->
-                                    <!--        <p>Airfoil Twist analysis</p>-->
-                                    <!--    </div>-->
-                                    <!--</div>-->
-                                    <!--<div class="carousel-item">-->
-                                    <!--    <iframe width="100%" height="345" src="https://www.youtube.com/embed/E5VhABS2rPY" allow="autoplay" id="einscan_h_vdo">-->
-                                    <!--    </iframe>-->
-                                    <!--    <div class="text-center py-4 bg-white">-->
-                                    <!--        <p>Airfoil Twist analysis</p>-->
-                                    <!--    </div>-->
-                                    <!--</div>-->
-                                </div>
-                                <!-- Left and right controls -->
-                                <a class="carousel-control-prev" href="#demo1" data-slide="prev">
-                                    <span class="carousel-control-prev-icon"></span>
-                                </a>
-                                <a class="carousel-control-next" href="#demo1" data-slide="next">
-                                    <span class="carousel-control-next-icon"></span>
-                                </a>
-                            </div>
-                        </div>
-                        <!-- video tabs end-->
-                        <div class="mt-5" id="cadindustry">
-                            <h4>INDUSTRIES WE SERVE</h4>
-                            <!--industry serve section start -->
-                            <div class="container indus-bg">
-                            <div class="row ">
-                                    <div class="col-md-6">
-                                        <div class="row">
-                                            
-                                            <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-2.svg" class="img-fluid" alt="airfoil-twist-analysis-Aerospace"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Aerospace</p>
-                                                    </a>
-                                                </div>
-                                           </div> 
-                                           <div class="col-lg-3 col-md-3 col-6 text-center px-2 ind-icon">
-                                                <div class=" my-2">
-                                                    <a href=""><img src="assets/images/icons/ind-16.svg" class="img-fluid" alt="airfoil-twist-analysis-Power-Energy"></a>
-                                                    <a href="">
-                                                        <p class="name text-white">Power and Energy</p>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                           </div> 
-                                           </div> 
-                                </div>
-                                <!--row end-->
-                            </div>
-                            <!--industry serve section end -->
-                        </div>
-                        <div class="mt-5" id="whatsnext">
-                            <h4>WHAT'S NEXT?</h4>
-                            <div class="overview-cont">
-                                <div class="row">
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/cx.jpeg" alt="airfoil-twist-analysis">
-                                        <a href="https://precise3dm.com/geomagic-control-x-3d-inspection-software.php">Buy dedicated Reverse Engineering software</a>
-                                    </div>
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/upload.png" alt="airfoil-twist-analysis">
-                                        <a href="scan-to-cad-service.php" >Upload your 3D Scan for converting into Airfoil Twist analysis</a>
-                                    </div>
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/Quote.png" alt="airfoil-twist-analysis">
-                                        <a href="javascript:" data-toggle="modal" data-target=".bd-example-modal-sm">Submit your Request for Quote</a>
-                                    </div>
-                                    <div class="col-sm-12 whatnext-cont">
-                                        <img src="assets/images/Scanto_parametric_CAD/system.png" alt="airfoil-twist-analysis">
-                                        <a href="javascript:" data-toggle="modal" data-target=".related-services-modal-sm">Related services</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Small modal -->
-                        <div class="modal fade bd-example-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
-                          <div class="modal-dialog modal-sm modal-dialog-centered">
-                            <div class="modal-content">
-                                <h5 class="mt-4 text-dark text-center">Get Quote</h5>
-                                 <?php
-                                    if (isset($_SESSION['status'])) {
-                                        if ($_SESSION['status'] == "success") {
-                                            echo "<div class='row status-div'>
-                                                    <p class='status-message'>Thanks for your interest in our 3d scanning cad service. You will receive the call and the quote from our business executives.</p>
-                                                    <div style='width: 100%'><a href='https://www.precise3dm.com/reverse-engineering-geomagic-design-x.php'><button class='step-form-btn'>Back</button></a></div></div>";
-                                        } else {
-                                            echo "<div class='row status-div'>
-                                                    <p class='status-message'>Oops...Something went wrong, please try again
-                                                </p><div style='width: 100%'><a href='javascript:void(0);'><button class='step-form-btn'>Back</button></a></div></div>";
-                                        }
-                                        unset($_SESSION['status']);
-                                    }else { ?>
-                                <form method="POST" action="webinar_submit.php" id="web_form" autocomplete="off">
-                                <div class="form-group cad-input-fields">
-                                    <input type="text" name="cadName" id="cadName" class="form-control" placeholder="Name*">
-                                    <input type="email" name="cadEmail" id="cadEmail" class="form-control" placeholder="Email*">
-                                    <input type="text" name="cadContnum" id="cadContnum" class="form-control" placeholder="Contact number*" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');" maxlength="10">
-                                    <input type="text" name="cadLocation" id="cadLocation" placeholder="Location" class="form-control">
-                                    <input type="text" name="cadCompanyname" id="cadCompanyname" placeholder="Company name" class="form-control">
-                                </div>
-                                <div class="text-center mb-4">
-                                    <button type="submit" class="btn" id="cadsubmit">Submit</button>
-                                </div>
-                            </form>
-                            <?php } ?>
-                            </div>
-                          </div>
-                        </div>
-                        <!-- Small modal -->
-                        <!-- Related services Small modal -->
-                         <div class="modal fade related-services-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
-                          <div class="modal-dialog modal-sm modal-dialog-centered">
-                            <div class="modal-content" style="padding:25px;">
-                            <a class="btn pre-btn my-2" href="https://precise3dm.com/3d-scanning-services-in-india.php" target="_blank">3D scanning Service</a>
-                            <a class="btn pre-btn my-2" href="https://precise3dm.com/3d-scanners-in-india.php" target="_blank">3D Scanner</a>
-                            <a class="btn pre-btn my-2" href="https://precise3dm.com/3d-software-provider-in-india.php" target="_blank">3D Software</a>
-                                     
-                            </div>
-                          </div>
-                        </div>
-                        <!-- Small modal -->
-                        <!--related blogs-->
-                        <div class="mt-5" id="rel_blog">
-                            <div class="row">
-                                <div class="col-12 mt-4">
-                                    <h4 class="">RELATED BLOGS</h4>
-                                </div>
-                                <div class="col-sm-6 mt-4 blog-cont">
-                                    <img src="assets/images/Scanto_parametric_CAD/1 import 3D mesh file.PNG" alt="airfoil-twist-analysis" class="img-fluid">
-                                    <h5>Scan To Parametric CAD</h5>
-                                    <p>Parametric cad consists of a history-based feature
-                                        modeling tree that can be edited to make design
-                                    </p>
-                                    <a href="#">Read more</a>
-                                </div>
-                                <div class="col-sm-6 mt-4 blog-cont">
-                                    <img src="assets/images/Scanto_parametric_CAD/1 import 3D mesh file.PNG" alt="airfoil-twist-analysis" class="img-fluid">
-                                    <h5>Scan To Parametric CAD</h5>
-                                    <p>Parametric cad consists of a history-based feature
-                                        modeling tree that can be edited to make design
-                                    </p>
-                                    <a href="#">Read more</a>
-                                </div>
-                                <div class="col-sm-6 mt-4 blog-cont">
-                                    <img src="assets/images/Scanto_parametric_CAD/1 import 3D mesh file.PNG" alt="airfoil-twist-analysis" class="img-fluid">
-                                    <h5>Scan To Parametric CAD</h5>
-                                    <p>Parametric cad consists of a history-based feature
-                                        modeling tree that can be edited to make design
-                                    </p>
-                                    <a href="#">Read more</a>
-                                </div>
-                            </div>
-                        </div>
+                <!-- Bottom Row (Steps 5 to 7) -->
+                <div class="ataw-row ataw-row-bottom">
+                    <!-- Step 5 -->
+                    <div class="ataw-card">
+                        <div class="ataw-step-num">5</div>
+                        <div class="ataw-card-img"><img
+                                src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ataw-img5.png"
+                                alt="Display the Curve 2D comparison"></div>
+                        <span class="ataw-card-title">Display the Curve<br>2D comparison</span>
                     </div>
-                    
+
+                    <div class="ataw-arrow"><i class="fa-solid fa-angles-right"></i></div>
+
+                    <!-- Step 6 -->
+                    <div class="ataw-card">
+                        <div class="ataw-step-num">6</div>
+                        <div class="ataw-card-img"><img
+                                src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ataw-img6.png"
+                                alt="Calculate All Airfoil twist deviation"></div>
+                        <span class="ataw-card-title">Calculate All Airfoil<br>twist deviation</span>
+                    </div>
+
+                    <div class="ataw-arrow"><i class="fa-solid fa-angles-right"></i></div>
+
+                    <!-- Step 7 -->
+                    <div class="ataw-card">
+                        <div class="ataw-step-num">7</div>
+                        <div class="ataw-card-img"><img
+                                src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ataw-img7.png"
+                                alt="Generate Report"></div>
+                        <span class="ataw-card-title">Generate Report</span>
+                    </div>
                 </div>
             </div>
         </div>
-        <!-- Who we are division start -->
     </section>
-    <!-- Workflow Section Starts Here -->
-    <hr class="separator">
+
+    <!-- Airfoil 3D Analysis Workflow Section -->
+    <section class="a3daw-section section-padding">
+        <div class="ats-container">
+            <div class="a3daw-main-box">
+                <h2 class="ataw-title text-center">AIRFOIL 3D ANALYSIS WORKFLOW</h2>
+
+                <div class="a3daw-row">
+                    <!-- Step 1 -->
+                    <div class="ataw-card a3daw-card-compact">
+                        <div class="ataw-step-num">1</div>
+                        <div class="ataw-card-img"><img
+                                src="assets/images/airfoil-2d-and-3d-twist-study-analysis/a3daw-img1.png"
+                                alt="Import CAD"></div>
+                        <span class="ataw-card-title">Import CAD</span>
+                    </div>
+
+                    <div class="ataw-arrow"><i class="fa-solid fa-angles-right"></i></div>
+
+                    <!-- Step 2 -->
+                    <div class="ataw-card a3daw-card-compact">
+                        <div class="ataw-step-num">2</div>
+                        <div class="ataw-card-img"><img
+                                src="assets/images/airfoil-2d-and-3d-twist-study-analysis/a3daw-img2.png"
+                                alt="Import Scan Data"></div>
+                        <span class="ataw-card-title">Import Scan Data<br>of the blade</span>
+                    </div>
+
+                    <div class="ataw-arrow"><i class="fa-solid fa-angles-right"></i></div>
+
+                    <!-- Step 3 -->
+                    <div class="ataw-card a3daw-card-compact">
+                        <div class="ataw-step-num">3</div>
+                        <div class="ataw-card-img"><img
+                                src="assets/images/airfoil-2d-and-3d-twist-study-analysis/a3daw-img3.png"
+                                alt="Aligned with inspection software"></div>
+                        <span class="ataw-card-title">Aligned with<br>inspection software</span>
+                    </div>
+
+                    <div class="ataw-arrow"><i class="fa-solid fa-angles-right"></i></div>
+
+                    <!-- Step 4 -->
+                    <div class="ataw-card a3daw-card-compact">
+                        <div class="ataw-step-num">4</div>
+                        <div class="ataw-card-img"><img
+                                src="assets/images/airfoil-2d-and-3d-twist-study-analysis/a3daw-img4.png"
+                                alt="Perform Airfoil Inspection"></div>
+                        <span class="ataw-card-title">Perform Airfoil<br>Inspection</span>
+                    </div>
+
+                    <div class="ataw-arrow"><i class="fa-solid fa-angles-right"></i></div>
+
+                    <!-- Step 5 -->
+                    <div class="ataw-card a3daw-card-compact">
+                        <div class="ataw-step-num">5</div>
+                        <div class="ataw-card-img"><img
+                                src="assets/images/airfoil-2d-and-3d-twist-study-analysis/a3daw-img5.png"
+                                alt="Generate the Inspection Report"></div>
+                        <span class="ataw-card-title">Generate the<br>Inspection Report</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What can be measured Section -->
+    <section class="maa-section section-padding">
+        <div class="ats-container">
+            <div class="wata-main-box h-auto">
+                <div class="maa-layout">
+                    <!-- Left Side -->
+                    <div class="maa-left">
+                        <h2 class="maa-title">What can be measured in<br>Airfoil Analyze?</h2>
+                        <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/maa-left-img.png"
+                            alt="Airfoil Analyze Measurements">
+                    </div>
+
+                    <!-- Right Side Table -->
+                    <div class="maa-right">
+                        <div class="maa-grid">
+                            <!-- Row 1 -->
+                            <div class="maa-badge-box">
+                                <div class="maa-badge">A</div>
+                            </div>
+                            <div class="maa-text-box">
+                                <p><span class="text-blue">AX_C (Axial Chord)</span> - The chord length along the
+                                    Trailing Axis (U Axis).</p>
+                            </div>
+                            <div class="maa-badge-box">
+                                <div class="maa-badge">E</div>
+                            </div>
+                            <div class="maa-text-box">
+                                <p><span class="text-blue">TE_THK (Trailing Edge Thickness)</span> - The diameter of an
+                                    inscribed circle measured at the Trailing Edge.</p>
+                            </div>
+
+                            <!-- Row 2 -->
+                            <div class="maa-badge-box">
+                                <div class="maa-badge">B</div>
+                            </div>
+                            <div class="maa-text-box">
+                                <p><span class="text-blue">MAX_CHD (Max Chord)</span> - The distance between the two
+                                    sample points which touch the minimal circumscribed circle.</p>
+                            </div>
+                            <div class="maa-badge-box">
+                                <div class="maa-badge">F</div>
+                            </div>
+                            <div class="maa-text-box">
+                                <p><span class="text-blue">MAX_THK (Max Thickness)</span> - The maximum diameter of an
+                                    inscribed circle measured in an airfoil profile.</p>
+                            </div>
+
+                            <!-- Row 3 -->
+                            <div class="maa-badge-box">
+                                <div class="maa-badge">C</div>
+                            </div>
+                            <div class="maa-text-box">
+                                <p><span class="text-blue">BA_ANG (BA Angle)</span> - The angle between the Trailing
+                                    Axis (U axis) and the Chord Line.</p>
+                            </div>
+                            <div class="maa-badge-box">
+                                <div class="maa-badge">G</div>
+                            </div>
+                            <div class="maa-text-box">
+                                <p><span class="text-blue">CHD_LEN (Chord Length)</span> - The length between the
+                                    trailing edge point and the leading edge point.</p>
+                            </div>
+
+                            <!-- Row 4 -->
+                            <div class="maa-badge-box">
+                                <div class="maa-badge">D</div>
+                            </div>
+                            <div class="maa-text-box">
+                                <p><span class="text-blue">LE_THK (Leading Edge Thickness)</span> - The diameter of an
+                                    inscribed circle measured at the Leading Edge.</p>
+                            </div>
+                            <div class="maa-badge-box">
+                                <div class="maa-badge">H</div>
+                            </div>
+                            <div class="maa-text-box">
+                                <p><span class="text-blue">LE_POS (Leading Edge Position)</span> - The distance between
+                                    the Stacking Point and the farthest point of an airfoil profile along the Trailing
+                                    Axis (U Axis).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Common Engineering Challenges Solved Section -->
+    <section class="cecs-section section-padding">
+        <div class="ats-container">
+            <h2 class="cecs-title text-center">COMMON ENGINEERING CHALLENGES SOLVED</h2>
+
+            <div class="cecs-grid">
+                <!-- Card 1 -->
+                <div class="cecs-card">
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/cecs-img1.png"
+                        alt="Manufacturing Validation">
+                    <span>Manufacturing<br>Validation</span>
+                </div>
+                <!-- Card 2 -->
+                <div class="cecs-card">
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/cecs-img2.png"
+                        alt="Blade Repair Validation">
+                    <span>Blade Repair<br>Validation</span>
+                </div>
+                <!-- Card 3 -->
+                <div class="cecs-card">
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/cecs-img3.png"
+                        alt="Turbine Maintenance">
+                    <span>Turbine<br>Maintenance</span>
+                </div>
+                <!-- Card 4 -->
+                <div class="cecs-card">
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/cecs-img4.png"
+                        alt="Wind Turbine Performance">
+                    <span>Wind Turbine<br>Performance</span>
+                </div>
+                <!-- Card 5 -->
+                <div class="cecs-card">
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/cecs-img5.png"
+                        alt="Aerospace MRO Inspection">
+                    <span>Aerospace MRO<br>Inspection</span>
+                </div>
+                <!-- Card 6 -->
+                <div class="cecs-card">
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/cecs-img6.png"
+                        alt="Marine Propeller Validation">
+                    <span>Marine Propeller<br>Validation</span>
+                </div>
+                <!-- Card 7 -->
+                <div class="cecs-card">
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/cecs-img7.png"
+                        alt="Reverse Engineering & Benchmarking">
+                    <span>Reverse<br>Engineering &<br>Benchmarking</span>
+                </div>
+                <!-- Card 8 -->
+                <div class="cecs-card">
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/cecs-img8.png" alt="Investigation">
+                    <span>Investigation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D Scanner Technology Section -->
+    <section class="scan-tech-section section-padding">
+        <div class="ats-container">
+            <h2 class="scan-tech-title text-center">3D Scanner Technology used for Airfoil</h2>
+
+            <div class="scan-tech-grid">
+                <!-- Card 1 -->
+                <div class="scan-tech-card">
+                    <div class="scan-tech-img-box">
+                        <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/3dstua-card1-img.png"
+                            alt="FreeScan Trio">
+                    </div>
+                    <div class="scan-tech-info">
+                        <h4 class="scan-tech-name">FreeScan Trio</h4>
+                        <ul class="scan-tech-list">
+                            <li>Marker-Free Scanning</li>
+                            <li>Fine Detail Capture</li>
+                            <li>Complex Geometry</li>
+                        </ul>
+                        <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn-request-demo">Know More</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="scan-tech-card">
+                    <div class="scan-tech-img-box">
+                        <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/3dstua-card2-img.png"
+                            alt="OptimScan Q12">
+                    </div>
+                    <div class="scan-tech-info">
+                        <h4 class="scan-tech-name">OptimScan Q12</h4>
+                        <ul class="scan-tech-list">
+                            <li>Metrology Grade</li>
+                            <li>High Precision</li>
+                            <li>Airfoil Inspection</li>
+                        </ul>
+                        <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn-request-demo">Know More</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="scan-tech-card">
+                    <div class="scan-tech-img-box">
+                        <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/3dstua-card3-img.png"
+                            alt="FreeScan Omni">
+                    </div>
+                    <div class="scan-tech-info">
+                        <h4 class="scan-tech-name">FreeScan Omni</h4>
+                        <ul class="scan-tech-list">
+                            <li>Wireless Scanning</li>
+                            <li>Large Area Capture</li>
+                            <li>High Productivity</li>
+                        </ul>
+                        <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn-request-demo">Know More</a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="scan-tech-card">
+                    <div class="scan-tech-img-box">
+                        <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/3dstua-card4-img.png"
+                            alt="FreeScan Trak Nova">
+                    </div>
+                    <div class="scan-tech-info">
+                        <h4 class="scan-tech-name">FreeScan Trak Nova</h4>
+                        <ul class="scan-tech-list">
+                            <li>Large Volume</li>
+                            <li>Dynamic Tracking</li>
+                            <li>High Efficiency</li>
+                        </ul>
+                        <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn-request-demo">Know More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engineering Software Section -->
+    <section class="ef-section section-padding">
+        <div class="ats-container">
+            <h2 class="ef-title text-center">ENGINEERING SOFTWARE</h2>
+
+            <div class="ef-main-box">
+                <div class="ef-row">
+                    <!-- Column 1 -->
+                    <div class="ef-col">
+                        <div class="ef-img-box">
+                            <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ef-card1-img.png"
+                                alt="Geomagic Control X">
+                        </div>
+                        <div class="ef-logo-box">
+                            <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ef-card1-logo.png"
+                                alt="Geomagic Control X Logo">
+                        </div>
+                        <ul class="ef-list">
+                            <li>Section Extraction</li>
+                            <li>Twist Measurement</li>
+                            <li>Deviation Analysis</li>
+                            <li>Automated Reporting</li>
+                        </ul>
+                        <a href="Book-demo-get-quote-for-3D-scanner.php" class="ef-btn ef-btn-green">Know More</a>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div class="ef-col">
+                        <div class="ef-img-box">
+                            <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ef-card2-img.png"
+                                alt="TrueProp Software">
+                        </div>
+                        <div class="ef-logo-box">
+                            <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ef-card2-logo.png"
+                                alt="TrueProp Logo">
+                        </div>
+                        <ul class="ef-list">
+                            <li>The only independent and widely compatible software available for marine propeller
+                                inspection and repair.</li>
+                        </ul>
+                        <a href="Book-demo-get-quote-for-3D-scanner.php" class="ef-btn ef-btn-black">Know More</a>
+                    </div>
+
+                    <!-- Column 3 -->
+                    <div class="ef-col">
+                        <div class="ef-img-box">
+                            <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ef-card3-img.png"
+                                alt="Shining 3D Inspect">
+                        </div>
+                        <div class="ef-logo-box">
+                            <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/ef-card3-logo.png"
+                                alt="Shining 3D Inspect Logo">
+                        </div>
+                        <ul class="ef-list">
+                            <li>PTB-certified capability</li>
+                            <li>Streamlined inspection workflow</li>
+                            <li>Industry-specific modules</li>
+                            <li>Customizable, clear reports</li>
+                        </ul>
+                        <a href="Book-demo-get-quote-for-3D-scanner.php" class="ef-btn ef-btn-brown">Know More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deliverables Section -->
+    <section class="deliv-section section-padding">
+        <div class="ats-container">
+            <h2 class="deliv-title text-center">Deliverables</h2>
+
+            <div class="deliv-grid">
+                <!-- Card 1 -->
+                <div class="deliv-card">
+                    <h4 class="deliv-name">Complete 3D<br>Scan Data</h4>
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/deliverables-img1.png"
+                        alt="Complete 3D Scan Data">
+                </div>
+                <!-- Card 2 -->
+                <div class="deliv-card">
+                    <h4 class="deliv-name">Inspection<br>Report</h4>
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/deliverables-img2.png"
+                        alt="Inspection Report">
+                </div>
+                <!-- Card 3 -->
+                <div class="deliv-card">
+                    <h4 class="deliv-name">Airfoil Twist<br>Analysis (PASS<br>/ FAIL) Report</h4>
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/deliverables-img3.png"
+                        alt="Airfoil Twist Analysis">
+                </div>
+                <!-- Card 4 -->
+                <div class="deliv-card">
+                    <h4 class="deliv-name">Report<br>(PDF Format)</h4>
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/deliverables-img4.png"
+                        alt="PDF Report">
+                </div>
+                <!-- Card 5 -->
+                <div class="deliv-card">
+                    <h4 class="deliv-name">Report<br>(PPT Format)</h4>
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/deliverables-img5.png"
+                        alt="PPT Report">
+                </div>
+                <!-- Card 6 -->
+                <div class="deliv-card">
+                    <h4 class="deliv-name">Report<br>(Excel Format)</h4>
+                    <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/deliverables-img6.png"
+                        alt="Excel Report">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAPEX vs OPEX Section -->
+    <section class="opex-capex-section section-padding">
+        <div class="ats-container">
+            <div class="oc-layout">
+
+                <!-- CAPEX Box (Blue) -->
+                <div class="oc-box oc-blue-bg">
+                    <div class="oc-header">
+                        <h2>INVEST IN YOUR OWN<br>SOLUTION (CAPEX)</h2>
+                        <p>Purchase a complete Airfoil analysis solution for your in-house metrology requirements.</p>
+                    </div>
+
+                    <div class="oc-body">
+                        <ul class="oc-list">
+                            <li><i class="fa-solid fa-circle-check text-green"></i> Metrology Grade 3D Scanner</li>
+                            <li><i class="fa-solid fa-circle-check text-green"></i> Inspection Software</li>
+                            <li><i class="fa-solid fa-circle-check text-green"></i> Training & Installation</li>
+                            <li><i class="fa-solid fa-circle-check text-green"></i> Technical Support</li>
+                        </ul>
+                        <div class="oc-image">
+                            <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/capex.png"
+                                alt="CAPEX Solution">
+                        </div>
+                    </div>
+
+                    <a href="3d-products.php" class="btn-oc-full">Explore Solutions &nbsp;<i
+                            class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- OPEX Box (Green) -->
+                <div class="oc-box oc-green-bg">
+                    <div class="oc-header">
+                        <h2>OUTSOURCE AS A SERVICE<br>(OPEX)</h2>
+                        <p>Let our experts handle your scanning, Airfoil analysis, and reporting so your team can focus
+                            on engineering and manufacturing.</p>
+                    </div>
+
+                    <div class="oc-body">
+                        <ul class="oc-list">
+                            <li><i class="fa-solid fa-circle-check text-green"></i> 3D Scanning</li>
+                            <li><i class="fa-solid fa-circle-check text-green"></i> Scan-to-CAD Alignment</li>
+                            <li><i class="fa-solid fa-circle-check text-green"></i> Airfoil 2D Twist analysis</li>
+                            <li><i class="fa-solid fa-circle-check text-green"></i> Airfoil analysis</li>
+                            <li><i class="fa-solid fa-circle-check text-green"></i> Surface Flow Validation</li>
+                            <li><i class="fa-solid fa-circle-check text-green"></i> Inspection Reports</li>
+                        </ul>
+                        <div class="oc-image">
+                            <img src="assets/images/airfoil-2d-and-3d-twist-study-analysis/opex.png" alt="OPEX Service">
+                        </div>
+                    </div>
+
+                    <a href="3d-services.php" class="btn-oc-full">Explore Solutions &nbsp;<i
+                            class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- footer start -->
     <?php include('includes/footer.php'); ?>
-    <!-- bootstrap links-->
-    <script src="assets/js/owl.carousel.min.js"></script>
-    <script src="assets/js/app.js"></script>
-    <script src="assets/js/highlight.js"></script>
-    <script src="assets/js/counter.js"></script>
-    <script src="assets/js/parametric-cad.js"></script>
+    <!-- footer end -->
+
+    <!-- bootstrap js -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 
 </html>

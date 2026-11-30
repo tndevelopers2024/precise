@@ -1487,7 +1487,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <a class="navbar-brand dropdown-toggle buy" data-toggle="dropdown" href="#">Buy</a>
             <div class="dropdown-content">
               <a href="3d-scanners-in-india.php">3D Scanner</a>
-              <a href="https://www.precise3dm.com/3d-printing-service-in-india.php">3D Printer</a>
+              <a href="3d-printing-service-in-india.php">3D Printer</a>
             </div>
           </div>
 
@@ -1572,7 +1572,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="container-fluid paddo">
 
           <div class="col-6 col-sm-6 col-md-2 col-lg-2">
-            <a href="https://www.precise3dm.com/"><img src="assets/images/Precise Logos-08.png" class="img-fluid"
+            <a href="index.php"><img src="assets/images/Precise Logos-08.png" class="img-fluid"
                 width='250px' alt="logo"></a>
           </div>
           
@@ -1582,15 +1582,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="collapse navbar-collapse" id="collapsibleNavbar">
               <ul class="navbar-nav ol-list" style="margin-left: 40px;">
                 <li class="nav-item ">
-                  <a class="nav-link home-link" href="https://www.precise3dm.com/">Home</a>
+                  <a class="nav-link home-link" href="index.php">Home</a>
                 </li>
 
                 <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="https://www.precise3dm.com/3d-products.php">3D products</a>
+                  <a class="nav-link dropdown-toggle" href="3d-products.php">3D products</a>
 
                   <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
                     <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
-                        href="https://www.precise3dm.com/3d-scanners-in-india.php">3D Scanners</a>
+                        href="3d-scanners-in-india.php">3D Scanners</a>
                       <ul class="dropdown-menu">
                         <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
                             href="metrology-grade-3d-scanners.php">Metrology Grade 3D Scanners</a>
@@ -1670,35 +1670,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </li>
                         
                         <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
-                            href="https://www.precise3dm.com/3d-scanners-by-technology.php">3D Scanner by Technology</a>
+                            href="3d-scanners-by-technology.php">3D Scanner by Technology</a>
                             <ul class="dropdown-menu">
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item dropdown-toggle text-left py-2" href="https://www.precise3dm.com/structured-light-3d-scanner-in-india.php">Structured Light 3D Scanners</a>
+                              <a class="dropdown-item dropdown-toggle text-left py-2" href="structured-light-3d-scanner-in-india.php">Structured Light 3D Scanners</a>
                               <ul class="dropdown-menu">
-                                <li><a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/optimscan-q12.php">OptimScan Q12</a></li>
-                                <li><a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/OptimScan5M-Plus.php">OptimScan5M Plus</a></li>
-                                    <li><a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/automatic-desktop-3d-scanner.php">AutoScan Inspec2</a></li>
+                                <li><a class="dropdown-item text-left py-2" href="optimscan-q12.php">OptimScan Q12</a></li>
+                                <li><a class="dropdown-item text-left py-2" href="OptimScan5M-Plus.php">OptimScan5M Plus</a></li>
+                                    <li><a class="dropdown-item text-left py-2" href="automatic-desktop-3d-scanner.php">AutoScan Inspec2</a></li>
                                 <!-- <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/transcan-c.php">Transcan C</a></li> -->
+                                    href="transcan-c.php">Transcan C</a></li> -->
                               </ul>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item dropdown-toggle text-left py-2" href="https://www.precise3dm.com/3d-laser-scanners.php">3D Laser Scanners</a>
+                              <a class="dropdown-item dropdown-toggle text-left py-2" href="3d-laser-scanners.php">3D Laser Scanners</a>
                               <ul class="dropdown-menu">
                                 <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/FreeScan-Combo.php">Freescan Combo</a></li>
+                                    href="FreeScan-Combo.php">Freescan Combo</a></li>
                                 <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/freescan-ue-pro2.php">Freescan UE Pro 2</a></li>
+                                    href="freescan-ue-pro2.php">Freescan UE Pro 2</a></li>
                                 <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/freescan-trio-triple-camera-handheld-laser-3D-scanner.php">Freescan Trio</a></li>
+                                    href="freescan-trio-triple-camera-handheld-laser-3D-scanner.php">Freescan Trio</a></li>
                                 <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/freescan-ue-nova.php">Freescan UE Nova</a></li>
+                                    href="freescan-ue-nova.php">Freescan UE Nova</a></li>
                                 <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/einscan-rigil.php">EinScan Rigil</a></li>
+                                    href="einscan-rigil.php">EinScan Rigil</a></li>
                                 <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/einstar-2.php">Einstar 2</a></li>
+                                    href="einstar-2.php">Einstar 2</a></li>
                                 <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/freescan-omni.php">Freescan Omni</a></li>
+                                    href="freescan-omni.php">Freescan Omni</a></li>
                               </ul>
                             </li>
                             <li class="dropdown-submenu">
@@ -1716,166 +1716,166 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                               </ul>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item dropdown-toggle text-left py-2" href="https://www.precise3dm.com/laser-tracker-3d-scanner.php">Optical Dynamic Tracker 3D Scanners</a>
+                              <a class="dropdown-item dropdown-toggle text-left py-2" href="laser-tracker-3d-scanner.php">Optical Dynamic Tracker 3D Scanners</a>
                               <ul class="dropdown-menu">
                                 <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/freescan-track-pro2.php">Freescan Trak Pro</a></li>
+                                    href="freescan-track-pro2.php">Freescan Trak Pro</a></li>
                                 <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/freescan-track-nova.php">Freescan Trak Nova</a></li>
+                                    href="freescan-track-nova.php">Freescan Trak Nova</a></li>
                                 <li><a class="dropdown-item text-left py-2"
                                     href="upgrade-from-portable-cmm-arms-to-dynamic-racking-wireless-probing.php">Freeprobe 2 pro</a></li>
                               </ul>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item dropdown-toggle text-left py-2" href="https://www.precise3dm.com/hybird-technology-3d-scanners.php">Hybrid Technology 3D Scanners</a>
+                              <a class="dropdown-item dropdown-toggle text-left py-2" href="hybird-technology-3d-scanners.php">Hybrid Technology 3D Scanners</a>
                               <ul class="dropdown-menu">
                                 <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/FreeScan-Combo.php">Freescan Combo</a></li>
+                                    href="FreeScan-Combo.php">Freescan Combo</a></li>
                                 
                                 
                               </ul>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item dropdown-toggle text-left py-2" href="https://www.precise3dm.com/lidar-scanners.php">Lidar scanner</a>
+                              <a class="dropdown-item dropdown-toggle text-left py-2" href="lidar-scanners.php">Lidar scanner</a>
                               <ul class="dropdown-menu">
                                 <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/leica-rtc360.php">Lecia RTC360</a></li>
+                                    href="leica-rtc360.php">Lecia RTC360</a></li>
                                 <li><a class="dropdown-item text-left py-2"
-                                    href="https://www.precise3dm.com/leica-blk360.php">Lecia BLK360</a></li>
+                                    href="leica-blk360.php">Lecia BLK360</a></li>
                               </ul>
                             </li>
                           </ul>
                         </li>
                         <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
-                            href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php">3D Scanner by Component Size</a>
+                            href="3d-scanners-based-on-component-size.php">3D Scanner by Component Size</a>
                           <ul class="dropdown-menu">
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-one">1 mm to 100 mm</a>
+                              <a class="dropdown-item text-left py-2" href="3d-scanners-based-on-component-size.php#v-pills-one">1 mm to 100 mm</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-home">1 mm to 400 mm</a>
+                              <a class="dropdown-item text-left py-2" href="3d-scanners-based-on-component-size.php#v-pills-home">1 mm to 400 mm</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-profile">30 mm to 2 Meters</a>
+                              <a class="dropdown-item text-left py-2" href="3d-scanners-based-on-component-size.php#v-pills-profile">30 mm to 2 Meters</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-messages">20 mm to 5 Meters</a>
+                              <a class="dropdown-item text-left py-2" href="3d-scanners-based-on-component-size.php#v-pills-messages">20 mm to 5 Meters</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-settings">10 mm to 10 Meters</a>
+                              <a class="dropdown-item text-left py-2" href="3d-scanners-based-on-component-size.php#v-pills-settings">10 mm to 10 Meters</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-5">200 mm to 15 Meters</a>
+                              <a class="dropdown-item text-left py-2" href="3d-scanners-based-on-component-size.php#v-pills-5">200 mm to 15 Meters</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-6">50 mm to 50 Meters</a>
+                              <a class="dropdown-item text-left py-2" href="3d-scanners-based-on-component-size.php#v-pills-6">50 mm to 50 Meters</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-7">Above 50 Meters</a>
+                              <a class="dropdown-item text-left py-2" href="3d-scanners-based-on-component-size.php#v-pills-7">Above 50 Meters</a>
                             </li>
                           </ul>
                         </li>
                         <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
-                            href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php">3D Scanner by Cost</a>
+                            href="buy-3d-scanners-by-price-in-india.php">3D Scanner by Cost</a>
                           <ul class="dropdown-menu">
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-home">₹1 Lakh to ₹5 Lakhs</a>
+                              <a class="dropdown-item text-left py-2" href="buy-3d-scanners-by-price-in-india.php#v-pills-home">₹1 Lakh to ₹5 Lakhs</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-profile">₹5 Lakhs – ₹10 Lakhs</a>
+                              <a class="dropdown-item text-left py-2" href="buy-3d-scanners-by-price-in-india.php#v-pills-profile">₹5 Lakhs – ₹10 Lakhs</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-messages">₹10 Lakhs – ₹20 Lakhs</a>
+                              <a class="dropdown-item text-left py-2" href="buy-3d-scanners-by-price-in-india.php#v-pills-messages">₹10 Lakhs – ₹20 Lakhs</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-settings">₹20 Lakhs – ₹30 Lakhs</a>
+                              <a class="dropdown-item text-left py-2" href="buy-3d-scanners-by-price-in-india.php#v-pills-settings">₹20 Lakhs – ₹30 Lakhs</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-5">₹30 Lakhs – ₹40 Lakhs</a>
+                              <a class="dropdown-item text-left py-2" href="buy-3d-scanners-by-price-in-india.php#v-pills-5">₹30 Lakhs – ₹40 Lakhs</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-6">₹40 Lakhs – ₹50 Lakhs</a>
+                              <a class="dropdown-item text-left py-2" href="buy-3d-scanners-by-price-in-india.php#v-pills-6">₹40 Lakhs – ₹50 Lakhs</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-7">₹50 Lakhs – ₹65 Lakhs</a>
+                              <a class="dropdown-item text-left py-2" href="buy-3d-scanners-by-price-in-india.php#v-pills-7">₹50 Lakhs – ₹65 Lakhs</a>
                             </li>
                             <li class="dropdown-submenu">
-                              <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-8">₹70 Lakhs – ₹80 Lakhs</a>
+                              <a class="dropdown-item text-left py-2" href="buy-3d-scanners-by-price-in-india.php#v-pills-8">₹70 Lakhs – ₹80 Lakhs</a>
                             </li>
                           </ul>
                         </li>
 
-                        <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php">3D Scanner by Application</a>
+                        <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2" href="3d-scanners-by-application.php">3D Scanner by Application</a>
                             <ul class="dropdown-menu">
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-home">Reverse Engineering</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-home">Reverse Engineering</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-profile">Quality Control</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-profile">Quality Control</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-messages">3D Printing</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-messages">3D Printing</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-settings">3D Printed Parts Inspection</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-settings">3D Printed Parts Inspection</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-5">Healthcare application</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-5">Healthcare application</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-6">Art and Heritage Preservation</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-6">Art and Heritage Preservation</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-7">Aerospace</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-7">Aerospace</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-8">Education</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-8">Education</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-9">Jewellery</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-9">Jewellery</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-10">Hobbyists and Designers</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-10">Hobbyists and Designers</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-11">Human Figurine</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-11">Human Figurine</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-12">Art & Cultural Heritage</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-12">Art & Cultural Heritage</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-13">Turbine Parts</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-13">Turbine Parts</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-14">Animation & Game Design</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-14">Animation & Game Design</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-15">Consumer Electronics</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-15">Consumer Electronics</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-16">Screws and Fasteners</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-16">Screws and Fasteners</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-17">Orthotics & Prosthetics</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-17">Orthotics & Prosthetics</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-18">Multifunctional 3D Scanners</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-18">Multifunctional 3D Scanners</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-19">Desktop 3D Scanners</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-19">Desktop 3D Scanners</a>
                                 </li>
                                 <li class="dropdown-submenu">
-                                  <a class="dropdown-item text-left py-2" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-20">AICTE IDEA Lab</a>
+                                  <a class="dropdown-item text-left py-2" href="3d-scanners-by-application.php#v-pills-20">AICTE IDEA Lab</a>
                                 </li>
                             </ul>
                         <li>
                         <!--<li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"-->
-                        <!--    href="https://www.precise3dm.com/structured-light-3d-scanner-in-india.php">Structured Light 3D Scanner</a>-->
+                        <!--    href="structured-light-3d-scanner-in-india.php">Structured Light 3D Scanner</a>-->
                         <!--  <ul class="dropdown-menu">-->
                         <!--    <li><a class="dropdown-item text-left py-2"-->
-                        <!--        href="https://www.precise3dm.com/OptimScan5M-Plus.php">OptimScan5M Plus</a></li>-->
+                        <!--        href="OptimScan5M-Plus.php">OptimScan5M Plus</a></li>-->
                         <!--    <li><a class="dropdown-item text-left py-2"-->
-                        <!--        href="https://www.precise3dm.com/transcan-c.php">Transcan C</a></li>-->
+                        <!--        href="transcan-c.php">Transcan C</a></li>-->
                         <!--  </ul>-->
                         <!--</li>-->
                         <!-- <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
@@ -1884,24 +1884,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <li><a class="dropdown-item text-left py-2"
                                 href="einscan-pro-hd-3d-scanner-in-india.php">Einscan Pro HD</a></li>
                             <li><a class="dropdown-item text-left py-2"
-                                href="https://www.precise3dm.com/einscan-pro2xv2.php">Einscan Pro2XV2</a></li>
+                                href="einscan-pro2xv2.php">Einscan Pro2XV2</a></li>
                             
                             
                           </ul>
                         </li> -->
                         <!-- <li class="dropdown"><a class="dropdown-item  text-left py-2"
-                            href="https://www.precise3dm.com/handled-laser-3d-scanner.php">Handheld Laser 3D Scanner</a>
+                            href="handled-laser-3d-scanner.php">Handheld Laser 3D Scanner</a>
                         </li> -->
                         <!-- <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
                             href="handheld-3d-scanner-in-india.php">Handheld Metrology 3D Scanners</a>
                           <ul class="dropdown-menu">
                             <li><a class="dropdown-item text-left py-2" href="FreeScan-Combo.php">Freescan Combo</a></li>
                             <li><a class="dropdown-item text-left py-2"
-                                href="https://www.precise3dm.com/freescan-trio-triple-camera-handheld-laser-3D-scanner.php">Freescan Trio </a></li>
+                                href="freescan-trio-triple-camera-handheld-laser-3D-scanner.php">Freescan Trio </a></li>
                             <li><a class="dropdown-item text-left py-2"
                                 href="freescan-ue-pro-3d-scanner-in-india.php">Freescan UE pro </a></li>
                             <li><a class="dropdown-item text-left py-2"
-                                href="https://www.precise3dm.com/freescan-ue-pro2.php">Freescan UE pro2 </a></li>
+                                href="freescan-ue-pro2.php">Freescan UE pro2 </a></li>
                           </ul>
                         </li> -->
                         <!-- <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
@@ -1913,7 +1913,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
                         <!-- <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
-                            href="https://www.precise3dm.com/desktop-3d-scanner-in-india.php">DESKTOP
+                            href="desktop-3d-scanner-in-india.php">DESKTOP
                             Scanners</a>
                           <ul class="dropdown-menu">
                             <li><a class="dropdown-item text-left py-2"
@@ -1926,23 +1926,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             href="affordable-and-lowcost-3d-scanner-in-india.php">Low Cost 3D Scanner </a>
                           <ul class="dropdown-menu">
                             <li><a class="dropdown-item text-left py-2"
-                                href="https://www.precise3dm.com/Einstar.php">Einstar </a></li>
+                                href="Einstar.php">Einstar </a></li>
                             <li><a class="dropdown-item text-left py-2"
-                                href="https://www.precise3dm.com/einstar-vega.php">Einstar Vega</a></li>
+                                href="einstar-vega.php">Einstar Vega</a></li>
                           </ul>
                         </li>
 
                         <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
-                            href="https://www.precise3dm.com/lidar-scanners.php">Long Range 3D Scanners </a>
+                            href="lidar-scanners.php">Long Range 3D Scanners </a>
                           <ul class="dropdown-menu">
                             <li><a class="dropdown-item text-left py-2"
-                                href="https://www.precise3dm.com/leica-blk360.php">Leica BLK360</a></li>
+                                href="leica-blk360.php">Leica BLK360</a></li>
                             <li><a class="dropdown-item text-left py-2"
-                                href="https://www.precise3dm.com/leica-rtc360.php">Leica RTC360</a></li>
+                                href="leica-rtc360.php">Leica RTC360</a></li>
                           </ul>
                         </li>
                         <li class="dropdown-submenu"><a class="dropdown-item text-left py-2"
-                            href="https://www.precise3dm.com/used-3d-scanners-in-india.php">Used 3D scanners</a>
+                            href="used-3d-scanners-in-india.php">Used 3D scanners</a>
                           <!--<ul class="dropdown-menu">-->
                           <!--  <li><a class="dropdown-item text-left py-2"-->
                           <!--      href="laser-handheld-3d-scanner-india-freescan-x7.php">Freescan-->
@@ -1957,18 +1957,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </li>
 
                         <!-- <li class="dropdown"><a class="dropdown-item  text-left py-2"
-                            href="https://www.precise3dm.com/industrial-3dscanner-india-2025.php">Industrial 3D Scanners
+                            href="industrial-3dscanner-india-2025.php">Industrial 3D Scanners
                             india</a>
 
                         </li> -->
                       </ul>
                     </li>
                     <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
-                        href="https://www.precise3dm.com/3d-scanning-software.php">3D
+                        href="3d-scanning-software.php">3D
                         Software</a>
                       <ul class="dropdown-menu">
                         <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
-                            href="https://www.precise3dm.com/3d-scanning-and-reverse-engineering-software.php">3D Reverse Engineering Software</a>
+                            href="3d-scanning-and-reverse-engineering-software.php">3D Reverse Engineering Software</a>
                           <ul class="dropdown-menu">
                             <li><a class="dropdown-item text-left py-2"
                                 href="exactflat.php">Exactflat</a></li>
@@ -1992,7 +1992,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 href="shining-3d-inspect-software.php">SHINING3D Inspect Software</a></li>
                           </ul>
                         </li>
-                        <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2" href="https://www.precise3dm.com/3d-sculpting-software.php">3D Sculpting Software</a>
+                        <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2" href="3d-sculpting-software.php">3D Sculpting Software</a>
                           <ul class="dropdown-menu">
                             <li><a class="dropdown-item text-left py-2"
                                 href="geomagic-freeform-3d-modelling-design-software.php">Geomagic Freeform</a></li>
@@ -2030,10 +2030,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </li>
 
                 <li class="nav-item dropdown">
-                  <!--<a class="nav-link dropdown-toggle" href="./3d-services-in-india.php" id="navbarDropdownMenuLink"
+                  <!--<a class="nav-link dropdown-toggle" href="3d-services-in-india.php" id="navbarDropdownMenuLink"
                                         data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> 3D products
                                     </a>-->
-                  <a class="nav-link dropdown-toggle" href="https://www.precise3dm.com/3d-services.php">3D Services</a>
+                  <a class="nav-link dropdown-toggle" href="3d-services.php">3D Services</a>
 
                   <ul class="dropdown-menu">
                     <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
@@ -2074,7 +2074,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                       </ul>
                     </li>
                     <li class="dropdown"><a class="dropdown-item  text-left py-2"
-                        href="https://www.precise3dm.com/3d-Reverse-Engineering-Services-in-india.php">3D reverse Engineering Service</a>
+                        href="3d-Reverse-Engineering-Services-in-india.php">3D reverse Engineering Service</a>
 
                     </li>
                     <li class="dropdown"><a class="dropdown-item  text-left py-2" href="3d-inspection-service.php">3D Inpection Service</a>
@@ -2092,14 +2092,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
                 <li class="nav-item dropdown">
-                  <!--<a class="nav-link dropdown-toggle" href="./3d-services-in-india.php" id="navbarDropdownMenuLink"
+                  <!--<a class="nav-link dropdown-toggle" href="3d-services-in-india.php" id="navbarDropdownMenuLink"
                                         data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> 3D products
                                     </a>-->
                   <a class="nav-link dropdown-toggle" href="#">resources</a>
 
                   <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
                     <li class="dropdown"><a class="dropdown-item  text-left py-2"
-                        href="https://www.precise3dm.com/About_us.php">
+                        href="About_us.php">
                         About us</a>
 
                     </li>
@@ -2109,7 +2109,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                       <ul class="dropdown-menu">
 
                         <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle text-left py-2"
-                            href="https://www.precise3dm.com/uk/">UK</a>
+                            href="uk/">UK</a>
                           <ul class="dropdown-menu">
                             <li><a class="dropdown-item text-left py-2" href="3d-usa-onsite-scan-upload.php"> 3D
                                 Scanning
@@ -2190,12 +2190,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         Business Partner</a>
 
                     </li>
-                    <li class="dropdown"><a class="dropdown-item  text-left py-2" href="./technology-partner.php">
+                    <li class="dropdown"><a class="dropdown-item  text-left py-2" href="technology-partner.php">
                         Technology Partner</a>
 
                     </li>
                     <li class="dropdown"><a class="dropdown-item  text-left py-2"
-                        href="https://www.precise3dm.com/geomagic-software.php">
+                        href="geomagic-software.php">
                         Geomagic Software</a>
 
                     </li>
@@ -2218,7 +2218,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                     </li>
                     <li class="dropdow"><a class="dropdown-item  text-left py-2"
-                        href="https://precise3dm.com/blogs/blog_page/jobs/">
+                        href="blogs/blog_page/jobs/">
                         Career</a>
                     </li>
                   </ul>
@@ -2244,7 +2244,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- Nabar in mobile view -->
 
 <nav class="navbar mob-nav">
-  <a class="navbar-brand" href="#"><img src="assets/images/Precise Logos-08.png" class="img-fluid"
+  <a class="navbar-brand" href="index.php"><img src="assets/images/Precise Logos-08.png" class="img-fluid"
   width='250px' alt="logo"></a>
   <button class="mob-menu-btn">
     <i class="fa-solid fa-bars"></i>
@@ -2255,13 +2255,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <ul class="navbar-nav mr-auto">
       <li class="nav-item active">
-        <a class="nav-link" href="https://www.precise3dm.com/">Home</a>
+        <a class="nav-link" href="index.php">Home</a>
       </li>
 
       <!-- 3d products -->
       <li class="nav-item">
         <div class="mob-down-list">
-          <a class="nav-link" href="https://www.precise3dm.com/3d-products.php">3D Products</a>
+          <a class="nav-link" href="3d-products.php">3D Products</a>
           <div class="down-icon">
             <i class="fa-solid fa-sort-down"></i>
           </div>
@@ -2269,7 +2269,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <ul class="sub-menu">
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-in-india.php">3D Scanners</a>
+              <a class="nav-link" href="3d-scanners-in-india.php">3D Scanners</a>
               <div class="down-icon">
                 <i class="fa-solid fa-sort-down"></i>
               </div>
@@ -2358,12 +2358,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <ul class="sub-menu">
                       <li class="nav-item">
                         <div class="mob-down-list sub-down-list">
-                          <a class="nav-link" href="https://www.precise3dm.com/optimscan-q12.php">OptimScan Q12</a>
+                          <a class="nav-link" href="optimscan-q12.php">OptimScan Q12</a>
                         </div>
                       </li>
                       <li class="nav-item">
                         <div class="mob-down-list sub-down-list">
-                          <a class="nav-link" href="https://www.precise3dm.com/OptimScan5M-Plus.php">OptimScan5M Plus</a>
+                          <a class="nav-link" href="OptimScan5M-Plus.php">OptimScan5M Plus</a>
                         </div>
                       </li>
                       <li class="nav-item">
@@ -2432,7 +2432,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </li>
               <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-technology.php">3D Scanner by Technology</a>
+                  <a class="nav-link" href="3d-scanners-by-technology.php">3D Scanner by Technology</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -2440,7 +2440,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/structured-light-3d-scanner-in-india.php">Structured Light 3D Scanners</a>
+                      <a class="nav-link" href="structured-light-3d-scanner-in-india.php">Structured Light 3D Scanners</a>
                       <div class="down-icon">
                         <i class="fa-solid fa-sort-down"></i>
                       </div>                     
@@ -2448,12 +2448,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                      <ul class="sub-menu">
                           <li class="nav-item">
                             <div class="mob-down-list sub-down-list">
-                              <a class="nav-link" href="https://www.precise3dm.com/optimscan-q12.php">OptimScan Q12</a>
+                              <a class="nav-link" href="optimscan-q12.php">OptimScan Q12</a>
                             </div>
                           </li>
                           <li class="nav-item">
                             <div class="mob-down-list sub-down-list">
-                              <a class="nav-link" href="https://www.precise3dm.com/OptimScan5M-Plus.php">OptimScan5M Plus</a>
+                              <a class="nav-link" href="OptimScan5M-Plus.php">OptimScan5M Plus</a>
                             </div>
                           </li>
                           <li class="nav-item">
@@ -2465,7 +2465,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/structured-light-3d-scanner-in-india.php">3D Laser Scanners</a>
+                      <a class="nav-link" href="structured-light-3d-scanner-in-india.php">3D Laser Scanners</a>
                       <div class="down-icon">
                         <i class="fa-solid fa-sort-down"></i>
                       </div>                     
@@ -2473,37 +2473,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                      <ul class="sub-menu">
                           <li class="nav-item">
                             <div class="mob-down-list sub-down-list">
-                              <a class="nav-link" href="https://www.precise3dm.com/FreeScan-Combo.php">Freescan Combo</a>
+                              <a class="nav-link" href="FreeScan-Combo.php">Freescan Combo</a>
                             </div>
                           </li>
                           <li class="nav-item">
                             <div class="mob-down-list sub-down-list">
-                              <a class="nav-link" href="https://www.precise3dm.com/freescan-ue-pro2.php">Freescan UE Pro 2</a>
+                              <a class="nav-link" href="freescan-ue-pro2.php">Freescan UE Pro 2</a>
                             </div>
                           </li>
                           <li class="nav-item">
                             <div class="mob-down-list sub-down-list">
-                              <a class="nav-link" href="https://www.precise3dm.com/freescan-trio-triple-camera-handheld-laser-3D-scanner.php">Freescan Trio</a>
+                              <a class="nav-link" href="freescan-trio-triple-camera-handheld-laser-3D-scanner.php">Freescan Trio</a>
                             </div>
                           </li>
                           <li class="nav-item">
                             <div class="mob-down-list sub-down-list">
-                              <a class="nav-link" href="https://www.precise3dm.com/freescan-ue-nova.php">Freescan UE Nova</a>
+                              <a class="nav-link" href="freescan-ue-nova.php">Freescan UE Nova</a>
                             </div>
                           </li>
                           <li class="nav-item">
                             <div class="mob-down-list sub-down-list">
-                              <a class="nav-link" href="https://www.precise3dm.com/einscan-rigil.php">EinScan Rigil</a>
+                              <a class="nav-link" href="einscan-rigil.php">EinScan Rigil</a>
                             </div>
                           </li>
                           <li class="nav-item">
                             <div class="mob-down-list sub-down-list">
-                              <a class="nav-link" href="https://www.precise3dm.com/einstar-2.php">Einstar 2</a>
+                              <a class="nav-link" href="einstar-2.php">Einstar 2</a>
                             </div>
                           </li>
                           <li class="nav-item">
                             <div class="mob-down-list sub-down-list">
-                              <a class="nav-link" href="https://www.precise3dm.com/freescan-omni.php">Freescan Omni</a>
+                              <a class="nav-link" href="freescan-omni.php">Freescan Omni</a>
                             </div>
                           </li>
                         </ul>
@@ -2541,7 +2541,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/laser-tracker-3d-scanner.php">Optical Dynamic Tracker 3D Scanners</a>
+                      <a class="nav-link" href="laser-tracker-3d-scanner.php">Optical Dynamic Tracker 3D Scanners</a>
                       <div class="down-icon">
                         <i class="fa-solid fa-sort-down"></i>
                       </div>
@@ -2549,19 +2549,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <ul class="sub-menu">
                       <li class="nav-item">
                         <div class="mob-down-list sub-down-list">
-                          <a class="nav-link" href="https://www.precise3dm.com/freescan-track-pro2.php">Freescan Trak Pro</a>
+                          <a class="nav-link" href="freescan-track-pro2.php">Freescan Trak Pro</a>
                         </div>
                       </li>
                       <li class="nav-item">
                         <div class="mob-down-list sub-down-list">
-                          <a class="nav-link" href="https://www.precise3dm.com/freescan-track-nova.php">Freescan Trak Nova</a>
+                          <a class="nav-link" href="freescan-track-nova.php">Freescan Trak Nova</a>
                         </div>
                       </li>
                     </ul>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/hybird-technology-3d-scanners.php">Hybrid Technology 3D Scanners</a>
+                      <a class="nav-link" href="hybird-technology-3d-scanners.php">Hybrid Technology 3D Scanners</a>
                       <div class="down-icon">
                         <i class="fa-solid fa-sort-down"></i>
                       </div>
@@ -2569,7 +2569,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <ul class="sub-menu">
                       <li class="nav-item">
                         <div class="mob-down-list sub-down-list">
-                          <a class="nav-link" href="https://www.precise3dm.com/FreeScan-Combo.php">Freescan Combo</a>
+                          <a class="nav-link" href="FreeScan-Combo.php">Freescan Combo</a>
                         </div>
                       </li>
                       
@@ -2578,7 +2578,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/lidar-scanners.php">Lidar scanner</a>
+                      <a class="nav-link" href="lidar-scanners.php">Lidar scanner</a>
                       <div class="down-icon">
                         <i class="fa-solid fa-sort-down"></i>
                       </div>
@@ -2586,12 +2586,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <ul class="sub-menu">
                       <li class="nav-item">
                         <div class="mob-down-list sub-down-list">
-                          <a class="nav-link" href="https://www.precise3dm.com/leica-rtc360.php">Lecia RTC360</a>
+                          <a class="nav-link" href="leica-rtc360.php">Lecia RTC360</a>
                         </div>
                       </li>
                       <li class="nav-item">
                         <div class="mob-down-list sub-down-list">
-                          <a class="nav-link" href="https://www.precise3dm.com/leica-blk360.php">Lecia BLK360</a>
+                          <a class="nav-link" href="leica-blk360.php">Lecia BLK360</a>
                         </div>
                       </li>
                     </ul>
@@ -2601,7 +2601,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               
               <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php">3D Scanner by Component Size</a>
+                  <a class="nav-link" href="3d-scanners-based-on-component-size.php">3D Scanner by Component Size</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -2609,56 +2609,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                    <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-one">1 mm to 100 mm</a>
+                      <a class="nav-link" href="3d-scanners-based-on-component-size.php#v-pills-one">1 mm to 100 mm</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-home">1 mm to 400 mm</a>
+                      <a class="nav-link" href="3d-scanners-based-on-component-size.php#v-pills-home">1 mm to 400 mm</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-profile">30 mm to 2 Meters</a>
+                      <a class="nav-link" href="3d-scanners-based-on-component-size.php#v-pills-profile">30 mm to 2 Meters</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-messages">20 mm to 5 Meters</a>
+                      <a class="nav-link" href="3d-scanners-based-on-component-size.php#v-pills-messages">20 mm to 5 Meters</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-settings">10 mm to 10 Meters</a>
+                      <a class="nav-link" href="3d-scanners-based-on-component-size.php#v-pills-settings">10 mm to 10 Meters</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link"href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-5">200 mm to 15 Meters</a>
+                      <a class="nav-link"href="3d-scanners-based-on-component-size.php#v-pills-5">200 mm to 15 Meters</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-6">50 mm to 50 Meters</a>
+                      <a class="nav-link" href="3d-scanners-based-on-component-size.php#v-pills-6">50 mm to 50 Meters</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-based-on-component-size.php#v-pills-7">Above 50 Meters</a>
+                      <a class="nav-link" href="3d-scanners-based-on-component-size.php#v-pills-7">Above 50 Meters</a>
                       <div class="down-icon">
                       </div>
                     </div>
@@ -2667,7 +2667,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </li>
               <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/3d-light-scanner.php">3D Scanner by Cost</a>
+                  <a class="nav-link" href="3d-light-scanner.php">3D Scanner by Cost</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -2675,56 +2675,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-home">₹1 Lakh to ₹5 Lakhs</a>
+                      <a class="nav-link" href="buy-3d-scanners-by-price-in-india.php#v-pills-home">₹1 Lakh to ₹5 Lakhs</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-profile">₹5 Lakhs – ₹10 Lakhs</a>
+                      <a class="nav-link" href="buy-3d-scanners-by-price-in-india.php#v-pills-profile">₹5 Lakhs – ₹10 Lakhs</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-messages">₹10 Lakhs – ₹20 Lakhs</a>
+                      <a class="nav-link" href="buy-3d-scanners-by-price-in-india.php#v-pills-messages">₹10 Lakhs – ₹20 Lakhs</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-settings">₹20 Lakhs – ₹30 Lakhs</a>
+                      <a class="nav-link" href="buy-3d-scanners-by-price-in-india.php#v-pills-settings">₹20 Lakhs – ₹30 Lakhs</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link"href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-5">₹30 Lakhs – ₹40 Lakhs</a>
+                      <a class="nav-link"href="buy-3d-scanners-by-price-in-india.php#v-pills-5">₹30 Lakhs – ₹40 Lakhs</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-6">₹40 Lakhs – ₹50 Lakhs</a>
+                      <a class="nav-link" href="buy-3d-scanners-by-price-in-india.php#v-pills-6">₹40 Lakhs – ₹50 Lakhs</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-7">₹50 Lakhs – ₹65 Lakhs</a>
+                      <a class="nav-link" href="buy-3d-scanners-by-price-in-india.php#v-pills-7">₹50 Lakhs – ₹65 Lakhs</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php#v-pills-8">₹70 Lakhs – ₹80 Lakhs</a>
+                      <a class="nav-link" href="buy-3d-scanners-by-price-in-india.php#v-pills-8">₹70 Lakhs – ₹80 Lakhs</a>
                       <div class="down-icon">
                       </div>
                     </div>
@@ -2734,7 +2734,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               
               <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php">3D Scanner by Application</a>
+                  <a class="nav-link" href="3d-scanners-by-application.php">3D Scanner by Application</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -2742,140 +2742,140 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-home">Reverse Engineering</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-home">Reverse Engineering</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-profile">Quality Control</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-profile">Quality Control</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-messages">3D Printing</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-messages">3D Printing</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-settings">3D Printed Parts Inspection</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-settings">3D Printed Parts Inspection</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-5">Healthcare application</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-5">Healthcare application</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-6">Art and Heritage Preservation</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-6">Art and Heritage Preservation</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-7">Aerospace</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-7">Aerospace</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-8">Education</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-8">Education</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-9">Jewellery</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-9">Jewellery</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-10">Hobbyists and Designers</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-10">Hobbyists and Designers</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link"href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-11">Human Figurine</a>
+                        <a class="nav-link"href="3d-scanners-by-application.php#v-pills-11">Human Figurine</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-12">Art & Cultural Heritage</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-12">Art & Cultural Heritage</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-13">Turbine Parts</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-13">Turbine Parts</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-14">Animation & Game Design</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-14">Animation & Game Design</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-15">Consumer Electronics</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-15">Consumer Electronics</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-16">Screws and Fasteners</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-16">Screws and Fasteners</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-17">Orthotics & Prosthetics</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-17">Orthotics & Prosthetics</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-18">Multifunctional 3D Scanners</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-18">Multifunctional 3D Scanners</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-19">Desktop 3D Scanners</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-19">Desktop 3D Scanners</a>
                         <div class="down-icon">
                         </div>
                       </div>
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link" href="https://www.precise3dm.com/3d-scanners-by-application.php#v-pills-20">AICTE IDEA Lab</a>
+                        <a class="nav-link" href="3d-scanners-by-application.php#v-pills-20">AICTE IDEA Lab</a>
                         <div class="down-icon">
                         </div>
                       </div>
@@ -2884,7 +2884,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </li>
               <!--<li class="nav-item">-->
               <!--  <div class="mob-down-list sub-down-list">-->
-              <!--    <a class="nav-link" href="https://www.precise3dm.com/structured-light-3d-scanner-in-india.php">Structured light 3D scanner</a>-->
+              <!--    <a class="nav-link" href="structured-light-3d-scanner-in-india.php">Structured light 3D scanner</a>-->
               <!--    <div class="down-icon">-->
               <!--      <i class="fa-solid fa-sort-down"></i>-->
               <!--    </div>-->
@@ -2892,14 +2892,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <!--  <ul class="sub-menu">-->
               <!--    <li class="nav-item">-->
               <!--      <div class="mob-down-list sub-down-list">-->
-              <!--        <a class="nav-link" href="https://www.precise3dm.com/OptimScan5M-Plus.php">OptimScan5M Plus</a>-->
+              <!--        <a class="nav-link" href="OptimScan5M-Plus.php">OptimScan5M Plus</a>-->
               <!--        <div class="down-icon">-->
               <!--        </div>-->
               <!--      </div>-->
               <!--    </li>-->
               <!--    <li class="nav-item">-->
               <!--      <div class="mob-down-list sub-down-list">-->
-              <!--        <a class="nav-link" href="https://www.precise3dm.com/transcan-c.php">Transcan C</a>-->
+              <!--        <a class="nav-link" href="transcan-c.php">Transcan C</a>-->
               <!--        <div class="down-icon">-->
               <!--        </div>-->
               <!--      </div>-->
@@ -2908,7 +2908,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <!--</li>-->
               <!-- <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/multifunctional-white-light-3d-scanner-in-india.php">Multifunctional 3D Scanners</a>
+                  <a class="nav-link" href="multifunctional-white-light-3d-scanner-in-india.php">Multifunctional 3D Scanners</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -2916,14 +2916,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/einscan-pro-hd-3d-scanner-in-india.php">Einscan Pro HD</a>
+                      <a class="nav-link" href="einscan-pro-hd-3d-scanner-in-india.php">Einscan Pro HD</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/einscan-pro2xv2.php">Einscan Pro2XV2</a>
+                      <a class="nav-link" href="einscan-pro2xv2.php">Einscan Pro2XV2</a>
                       <div class="down-icon">
                       </div>
                     </div>
@@ -2934,14 +2934,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </li> -->
               <!-- <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/handled-laser-3d-scanner.php">Handheld Laser 3D Scanner</a>
+                  <a class="nav-link" href="handled-laser-3d-scanner.php">Handheld Laser 3D Scanner</a>
                   <div class="down-icon">
                   </div>
                 </div>          
               </li> -->
               <!-- <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/handheld-3d-scanner-in-india.php">Handheld Metrology 3D Scanners</a>
+                  <a class="nav-link" href="handheld-3d-scanner-in-india.php">Handheld Metrology 3D Scanners</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -2949,28 +2949,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/FreeScan-Combo.php">Freescan Combo</a>
+                      <a class="nav-link" href="FreeScan-Combo.php">Freescan Combo</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/freescan-trio-triple-camera-handheld-laser-3D-scanner.php">Freescan Trio</a>
+                      <a class="nav-link" href="freescan-trio-triple-camera-handheld-laser-3D-scanner.php">Freescan Trio</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/freescan-ue-pro-3d-scanner-in-india.php">Freescan UE pro</a>
+                      <a class="nav-link" href="freescan-ue-pro-3d-scanner-in-india.php">Freescan UE pro</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/freescan-ue-pro2.php">Freescan UE pro2</a>
+                      <a class="nav-link" href="freescan-ue-pro2.php">Freescan UE pro2</a>
                       <div class="down-icon">
                       </div>
                     </div>
@@ -2979,7 +2979,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </li> -->
               <!-- <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/handheld-color-3dscanning-service.php">Handheld Colour 3D scanning</a>
+                  <a class="nav-link" href="handheld-color-3dscanning-service.php">Handheld Colour 3D scanning</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -2990,7 +2990,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </li> -->
               <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/desktop-3d-scanner-in-india.php">DESKTOP Scanners</a>
+                  <a class="nav-link" href="desktop-3d-scanner-in-india.php">DESKTOP Scanners</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -2998,7 +2998,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/Jewellery-3D-Scanner-IN500.php">Jewellery-IN500</a>
+                      <a class="nav-link" href="Jewellery-3D-Scanner-IN500.php">Jewellery-IN500</a>
                       <div class="down-icon">
                       </div>
                     </div>
@@ -3016,12 +3016,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/Einstar.php">Einstar</a>
+                      <a class="nav-link" href="Einstar.php">Einstar</a>
                       <div class="down-icon">
                       </div>
                     </div>
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/einstar-vega.php">Einstar Vega</a>
+                      <a class="nav-link" href="einstar-vega.php">Einstar Vega</a>
                       <div class="down-icon">
                       </div>
                     </div>
@@ -3030,7 +3030,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </li>
               <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/laser-tracker-3d-scanner.php">Long Range 3D Scanners</a>
+                  <a class="nav-link" href="laser-tracker-3d-scanner.php">Long Range 3D Scanners</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -3038,14 +3038,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/leica-rtc360.php">Leica RTC360</a>
+                      <a class="nav-link" href="leica-rtc360.php">Leica RTC360</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/leica-blk360.php">Leica BLK360</a>
+                      <a class="nav-link" href="leica-blk360.php">Leica BLK360</a>
                       <div class="down-icon">
                       </div>
                     </div>
@@ -3054,7 +3054,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </li>
               <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/used-3d-scanners-in-india.php">Used 3D scanners</a>
+                  <a class="nav-link" href="used-3d-scanners-in-india.php">Used 3D scanners</a>
                   <!--<div class="down-icon">-->
                   <!--  <i class="fa-solid fa-sort-down"></i>-->
                   <!--</div>-->
@@ -3062,28 +3062,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <!--<ul class="sub-menu">-->
                 <!--  <li class="nav-item">-->
                 <!--    <div class="mob-down-list sub-down-list">-->
-                <!--      <a class="nav-link" href="https://www.precise3dm.com/laser-handheld-3d-scanner-india-freescan-x7.php">Freescan X7</a>-->
+                <!--      <a class="nav-link" href="laser-handheld-3d-scanner-india-freescan-x7.php">Freescan X7</a>-->
                 <!--      <div class="down-icon">-->
                 <!--      </div>-->
                 <!--    </div>-->
                 <!--  </li>-->
                 <!--  <li class="nav-item">-->
                 <!--    <div class="mob-down-list sub-down-list">-->
-                <!--      <a class="nav-link" href="https://www.precise3dm.com/freescan-ue-series-3d-scanner-in-india.php">Freescan UE7</a>-->
+                <!--      <a class="nav-link" href="freescan-ue-series-3d-scanner-in-india.php">Freescan UE7</a>-->
                 <!--      <div class="down-icon">-->
                 <!--      </div>-->
                 <!--    </div>-->
                 <!--  </li>-->
                 <!--  <li class="nav-item">-->
                 <!--    <div class="mob-down-list sub-down-list">-->
-                <!--      <a class="nav-link" href="https://www.precise3dm.com/freescan-ue-series-3d-scanner-in-india.php">Freescan UE11</a>-->
+                <!--      <a class="nav-link" href="freescan-ue-series-3d-scanner-in-india.php">Freescan UE11</a>-->
                 <!--      <div class="down-icon">-->
                 <!--      </div>-->
                 <!--    </div>-->
                 <!--  </li>-->
                 <!--  <li class="nav-item">-->
                 <!--    <div class="mob-down-list sub-down-list">-->
-                <!--      <a class="nav-link" href="https://www.precise3dm.com/industrial-3dscanner-india-2025.php">Faro M70</a>-->
+                <!--      <a class="nav-link" href="industrial-3dscanner-india-2025.php">Faro M70</a>-->
                 <!--      <div class="down-icon">-->
                 <!--      </div>-->
                 <!--    </div>-->
@@ -3092,7 +3092,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </li>
               <!-- <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/industrial-3dscanner-india-2025.php">Industrial 3D Scanners</a>
+                  <a class="nav-link" href="industrial-3dscanner-india-2025.php">Industrial 3D Scanners</a>
                   <div class="down-icon">
                   </div>
                 </div>          
@@ -3101,7 +3101,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </li>
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/3d-scanning-software.php">3D Software</a>
+              <a class="nav-link" href="3d-scanning-software.php">3D Software</a>
               <div class="down-icon">
                 <i class="fa-solid fa-sort-down"></i>
               </div>
@@ -3109,7 +3109,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <ul class="sub-menu">
               <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/3d-scanning-and-reverse-engineering-software.php">3D Reverse Engineering Software</a>
+                  <a class="nav-link" href="3d-scanning-and-reverse-engineering-software.php">3D Reverse Engineering Software</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -3117,21 +3117,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/reverse-engineering-geomagic-design-x.php">Geomagic Design X</a>
+                      <a class="nav-link" href="reverse-engineering-geomagic-design-x.php">Geomagic Design X</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/geomagic-wrap-3d-scanning-software.php">Geomagic Wrap</a>
+                      <a class="nav-link" href="geomagic-wrap-3d-scanning-software.php">Geomagic Wrap</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/geomagic-for-solidworks-reverse-engineering-software.php">Geomagic for Solidworks</a>
+                      <a class="nav-link" href="geomagic-for-solidworks-reverse-engineering-software.php">Geomagic for Solidworks</a>
                       <div class="down-icon">
                       </div>
                     </div>
@@ -3148,14 +3148,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/geomagic-control-x-3d-inspection-software.php">Geomagic Control X</a>
+                      <a class="nav-link" href="geomagic-control-x-3d-inspection-software.php">Geomagic Control X</a>
                       <div class="down-icon">
                       </div>
                     </div>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="trueprop-software.phpphp">Trueprop Inspection Software</a>
+                      <a class="nav-link" href="trueprop-software.php">Trueprop Inspection Software</a>
                       <div class="down-icon">
                       </div>
                     </div>
@@ -3179,7 +3179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/geomagic-freeform-3d-modelling-design-software.php">Geomagic Freeform</a>
+                      <a class="nav-link" href="geomagic-freeform-3d-modelling-design-software.php">Geomagic Freeform</a>
                       <div class="down-icon">
                       </div>
                     </div>
@@ -3254,13 +3254,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <a class="nav-link" href="digital-manufacturing.php">Industries</a>
             </div>
           </li>
+          <li class="nav-item">
+            <div class="mob-down-list sub-down-list">
+              <a class="nav-link" href="digital-manufacturing.php">Industries</a>
+            </div>
+          </li>
         </ul>
       </li>
       
       <!-- 3d Services -->
       <li class="nav-item">
         <div class="mob-down-list">
-          <a class="nav-link" href="https://www.precise3dm.com/3d-services.php">3D Services</a>
+          <a class="nav-link" href="3d-services.php">3D Services</a>
           <div class="down-icon">
             <i class="fa-solid fa-sort-down"></i>
           </div>
@@ -3298,7 +3303,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </li>
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/3d-scanning-services-in-india.php">3D Scanning Service</a>
+              <a class="nav-link" href="3d-scanning-services-in-india.php">3D Scanning Service</a>
               <div class="down-icon">
                 <i class="fa-solid fa-sort-down"></i>
               </div>
@@ -3338,17 +3343,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </li>
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/3d-Reverse-Engineering-Services-in-india.php">3D reverse Engineering Service</a>
+              <a class="nav-link" href="3d-Reverse-Engineering-Services-in-india.php">3D reverse Engineering Service</a>
             </div>
           </li>
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/3d-inspection-service.php">3D Inpection Service</a>
+              <a class="nav-link" href="3d-inspection-service.php">3D Inpection Service</a>
             </div>
           </li>
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/3d-printing-service-in-india.php">3D Printing Service</a>
+              <a class="nav-link" href="3d-printing-service-in-india.php">3D Printing Service</a>
             </div>
           </li>
           <li class="nav-item">
@@ -3370,12 +3375,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <ul class="sub-menu">
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/About_us.php">About us</a>
+              <a class="nav-link" href="About_us.php">About us</a>
             </div>
           </li>
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/Globalvision.php">Global</a>
+              <a class="nav-link" href="Globalvision.php">Global</a>
               <div class="down-icon">
                 <i class="fa-solid fa-sort-down"></i>
               </div>
@@ -3383,7 +3388,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <ul class="sub-menu">
               <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/uk/">UK</a>
+                  <a class="nav-link" href="uk/">UK</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -3391,7 +3396,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <ul class="sub-menu">
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="https://www.precise3dm.com/3d-usa-onsite-scan-upload.php">3D Scanning</a>
+                      <a class="nav-link" href="3d-usa-onsite-scan-upload.php">3D Scanning</a>
                       <div class="down-icon">
                       </div>
                     </div>
@@ -3421,45 +3426,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </li>
               <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/3d-usa-onsite-scan-upload.php">USA</a>
-                  <div class="down-icon">
-                    <i class="fa-solid fa-sort-down"></i>
-                  </div>
-                </div>
-                <ul class="sub-menu">
-                  <li class="nav-item">
-                    <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="#">3D Scanning</a>
-                      <div class="down-icon">
-                      </div>
-                    </div>
-                  </li>
-                  <li class="nav-item">
-                    <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="#">Automotive Benchmarking</a>
-                      <div class="down-icon">
-                      </div>
-                    </div>
-                  </li>
-                  <li class="nav-item">
-                    <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="#">Factory scanning and Digitization</a>
-                      <div class="down-icon">
-                      </div>
-                    </div>
-                  </li>
-                  <li class="nav-item">
-                    <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="#">Laser scanning and BIM modelling</a>
-                      <div class="down-icon">
-                      </div>
-                    </div>
-                  </li>
-                </ul>
-              </li>
-              <li class="nav-item">
-                <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/structured-light-3d-scanner-in-india.php">Europe</a>
+                  <a class="nav-link" href="3d-usa-onsite-scan-upload.php">USA</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -3474,13 +3441,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   </li>
                   <li class="nav-item">
                     <div class="mob-down-list sub-down-list">
-                      <a class="nav-link" href="#">3D Reverse Engineering</a>
-                      <div class="down-icon">
-                      </div>
-                    </div>
-                  </li>
-                  <li class="nav-item">
-                    <div class="mob-down-list sub-down-list">
                       <a class="nav-link" href="#">Automotive Benchmarking</a>
                       <div class="down-icon">
                       </div>
@@ -3504,7 +3464,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </li>
               <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/structured-light-3d-scanner-in-india.php">UAE</a>
+                  <a class="nav-link" href="structured-light-3d-scanner-in-india.php">Europe</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -3549,7 +3509,52 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </li>
               <li class="nav-item">
                 <div class="mob-down-list sub-down-list">
-                  <a class="nav-link" href="https://www.precise3dm.com/structured-light-3d-scanner-in-india.php">Brazil</a>
+                  <a class="nav-link" href="structured-light-3d-scanner-in-india.php">UAE</a>
+                  <div class="down-icon">
+                    <i class="fa-solid fa-sort-down"></i>
+                  </div>
+                </div>
+                <ul class="sub-menu">
+                  <li class="nav-item">
+                    <div class="mob-down-list sub-down-list">
+                      <a class="nav-link" href="#">3D Scanning</a>
+                      <div class="down-icon">
+                      </div>
+                    </div>
+                  </li>
+                  <li class="nav-item">
+                    <div class="mob-down-list sub-down-list">
+                      <a class="nav-link" href="#">3D Reverse Engineering</a>
+                      <div class="down-icon">
+                      </div>
+                    </div>
+                  </li>
+                  <li class="nav-item">
+                    <div class="mob-down-list sub-down-list">
+                      <a class="nav-link" href="#">Automotive Benchmarking</a>
+                      <div class="down-icon">
+                      </div>
+                    </div>
+                  </li>
+                  <li class="nav-item">
+                    <div class="mob-down-list sub-down-list">
+                      <a class="nav-link" href="#">Factory scanning and Digitization</a>
+                      <div class="down-icon">
+                      </div>
+                    </div>
+                  </li>
+                  <li class="nav-item">
+                    <div class="mob-down-list sub-down-list">
+                      <a class="nav-link" href="#">Laser scanning and BIM modelling</a>
+                      <div class="down-icon">
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <div class="mob-down-list sub-down-list">
+                  <a class="nav-link" href="structured-light-3d-scanner-in-india.php">Brazil</a>
                   <div class="down-icon">
                     <i class="fa-solid fa-sort-down"></i>
                   </div>
@@ -3596,17 +3601,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </li>
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/business-opportunity-in-india.php">Business Partner</a>
+              <a class="nav-link" href="business-opportunity-in-india.php">Business Partner</a>
             </div>
           </li>
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/technology-partner.php">Technology Partner</a>
+              <a class="nav-link" href="technology-partner.php">Technology Partner</a>
             </div>
           </li>
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/geomagic-software.php">Geomagic Software</a>
+              <a class="nav-link" href="geomagic-software.php">Geomagic Software</a>
             </div>
           </li>
           <li class="nav-item">
@@ -3616,7 +3621,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </li>
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/3D_scanning_and_Printing_events_in_india_2021.php">Geomagic Software Events</a>
+              <a class="nav-link" href="3D_scanning_and_Printing_events_in_india_2021.php">Geomagic Software Events</a>
             </div>
           </li>
           <li class="nav-item">
@@ -3626,12 +3631,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </li>
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://www.precise3dm.com/certificates-and-licenses.php">certificates</a>
+              <a class="nav-link" href="certificates-and-licenses.php">certificates</a>
             </div>
           </li>
           <li class="nav-item">
             <div class="mob-down-list sub-down-list">
-              <a class="nav-link" href="https://precise3dm.com/blogs/blog_page/jobs/">Career</a>
+              <a class="nav-link" href="blogs/blog_page/jobs/">Career</a>
             </div>
           </li>
         </ul>

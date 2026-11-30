@@ -163,8 +163,7 @@
     "name": "What are the minimum system requirements for Geomagic Design X?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Operating System-Windows 8, Processor-2GHz clock speed 8GB of RAM, Space- 30GB HDD, Graphic Card-NVIDIA GeForce 900 Series or AMD RADEON 400 Series with 4GB Video Card RAM (GPU must support Open GL 4.0), Display-64-bit true-color with 1280x960 resolution.
-We recommend going for higher configurations to handle extensive scan data and better performance as per your applications."
+      "text": "Operating System-Windows 8, Processor-2GHz clock speed 8GB of RAM, Space- 30GB HDD, Graphic Card-NVIDIA GeForce 900 Series or AMD RADEON 400 Series with 4GB Video Card RAM (GPU must support Open GL 4.0), Display-64-bit true-color with 1280x960 resolution. We recommend going for higher configurations to handle extensive scan data and better performance as per your applications."
     }
   },{
     "@type": "Question",
@@ -660,10 +659,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                <div class="social">
                   <div class="email">
-                     <a href="tel:+91 98404 78347" class="btn mail-btn">
+                     <div class="btn mail-btn">
                         <i class="fa-solid fa-phone text-white"></i>
-                     </a>
-                     <p><b>Call us now</b> <br>Sales: +91 98404 78347 | +91 73959 72777 </p>
+                     </div>
+                     <p><b>Call us now</b> <br>Sales: <a href="tel:+919840478347">+91 98404 78347</a> | <a href="tel:+917395972777">+91 73959 72777</a> </p>
                   </div>
                </div>
                <div class="geomagic-banner-img">
@@ -1522,6 +1521,43 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                <div class='sk-ww-google-reviews' data-embed-id='25377093'></div>
             </div>
          </div>
+         <script>
+            (function() {
+               var embedId = '25377093';
+               window.sk_embed_feed = window.sk_embed_feed || {};
+               window.sk_embed_feed[embedId] = fetch('https://data.accentapi.com/feed/' + embedId + '.json?nocache=' + Date.now())
+                  .then(function(res) { return res.ok ? res.json() : null; })
+                  .then(function(data) {
+                     if (data) {
+                        if (data.bio) { data.bio.rating_count = '135'; }
+                        if (data.google_data_structure_json) {
+                           data.google_data_structure_json.ratingCount = '135';
+                           data.google_data_structure_json.reviewCount = '135';
+                        }
+                     }
+                     return data;
+                  })
+                  .catch(function() { return null; });
+
+               function updateReviewCount() {
+                  var counts = document.querySelectorAll('.sk_google_review_count');
+                  counts.forEach(function(el) {
+                     if (el.textContent.indexOf('125') !== -1) {
+                        el.textContent = el.textContent.replace(/125/g, '135');
+                     }
+                  });
+                  var titled = document.querySelectorAll('[title*="125 Reviews"]');
+                  titled.forEach(function(el) {
+                     el.setAttribute('title', el.getAttribute('title').replace(/125 Reviews/g, '135 Reviews'));
+                  });
+               }
+
+               var observer = new MutationObserver(updateReviewCount);
+               observer.observe(document.documentElement, { childList: true, subtree: true, characterData: true });
+               document.addEventListener('DOMContentLoaded', updateReviewCount);
+               window.addEventListener('load', updateReviewCount);
+            })();
+         </script>
          <script src='https://widgets.sociablekit.com/google-reviews/widget.js' async defer></script>
 
 
@@ -1685,7 +1721,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                <div class="col-md-12">
                   <h3 class="para">Not sure what reverse engineering software from Geomagic will suit your requirement?</h3><br>
                   <h4 class="para">Download reverse engineering software purchase Guide</h4>
-                  <a class="btn pre-btn my-2" id="btnOpenForm">Download</a>
+                  <a href="brochures/reverse-engineering-software-purchase-guide.pdf" download class="btn pre-btn my-2" id="btnOpenForm">Download</a>
                </div>
          </div>
          <div class="row mt-5" id="online-demo-btn">
@@ -1695,7 +1731,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                </div>
                <div class="col-md-4">
                   <h4 class="para">System Requirements Guide</h4>
-                  <a class="btn pre-btn my-2" id="srgwp_downloadbtn" href="assets/images/precise_brochure_pdf/Geomagic Wrap Brochure.pdf" target="_blank">Download</a>
+                  <a class="btn pre-btn my-2" id="srgwp_downloadbtn" href="brochures/Geomagic+Design+X+2023.1.0+-+System+Requirements+Guide.pdf" download target="_blank">Download</a>
                </div>
                <div class="col-md-4">
                   <h4 class="para">Download Software Brochure</h4>
@@ -1982,8 +2018,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                <div id="collapsefiveteen" class="accordion-collapse collapse" aria-labelledby="headingfiveteen"
                   data-bs-parent="#accordionExample">
                   <div class="accordion-body">
-                     Yes, we offer comprehensive training sessions, onsite and online, user guides to practise the
-                     software, and technical support to help you get started and make better use of Geomagic Design X.
+                      Yes, we provide comprehensive 3 to 10 days of onsite training, tailored to the customer's actual applications and components. We also provide user guides for continued learning and practice, along with unlimited access to our online support portal to help users resolve any queries or difficulties they may encounter while using the software
                   </div>
                </div>
             </div>

@@ -858,7 +858,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="row">
                 <div class="col-md-12">
                     <h3 class="para">Not sure what reverse engineering software from Geomagic will suit your requirement?</h3><br>
-                    <h4 class="para">Download reverse engineering software purchase Guide</h4>
+                    <h4 class="para">Download Geomagic Freeform Software Trail</h4>
                     <a href="brochures/reverse-engineering-software-purchase-guide.pdf" download target="_blank" class="btn pre-btn my-2" id="btnOpenForm">Download</a>
                 </div>
             </div>

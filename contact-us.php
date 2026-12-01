@@ -160,45 +160,44 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section class="contact-detaials">
         <div class="container">
             <div class="row">
-                <div class="col-lg-3 c0l-sm-6 col-12">
+                <div class="col-lg-3 col-sm-6 col-12">
                     <div class="contact-card">
                         <div class="ccard-icon">
                             <img src="assets/images/Contact/Group 26.png" alt="3d scanning near me">
                         </div>
                         <h2>Talk to us on</h2>
-                        <p>Toll-free Number</p>
                         <div class="contact-btn-group">
                             <a href="tel:+91 73959 72777">+91 73959 72777</a>
                             <a href="tel:+91 98404 78347">+91 98404 78347</a>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-3 c0l-sm-6 col-12">
+                <div class="col-lg-3 col-sm-6 col-12">
                     <div class="contact-card">
                         <div class="ccard-icon">
                             <img src="assets/images/Contact/Group 22.png" alt="3d scanning near me">
                         </div>
                         <h2>Meet us live online now</h2>
                         <p>Connect through Zoom</p>
-                        <div class="contact-btn-group" style="margin-top: 80px;">
+                        <div class="contact-btn-group">
                             <a href="https://us02web.zoom.us/j/5903189768?pwd=T3VucDArMUY1NGxNRU1NMnJMYnVuQT09">CONNECT
                                 ZOOM</a>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-3 c0l-sm-6 col-12">
+                <div class="col-lg-3 col-sm-6 col-12">
                     <div class="contact-card">
                         <div class="ccard-icon">
                             <img src="assets/images/Contact/Group 21.png" alt="3d scanning near me">
                         </div>
                         <h2>Connect us through whatsapp</h2>
                         <p>Connect through WHATSAPP</p>
-                        <div class="contact-btn-group" style="margin-top: 50px;">
+                        <div class="contact-btn-group">
                             <a href="https://wa.me/c/919840478347">CONNECT WHATSAPP</a>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-3 c0l-sm-6 col-12">
+                <div class="col-lg-3 col-sm-6 col-12">
                     <div class="contact-card">
                         <div class="ccard-icon">
                             <img src="assets/images/Contact/Group 24.png" alt="3d scanning near me">

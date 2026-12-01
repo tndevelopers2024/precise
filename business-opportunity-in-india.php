@@ -310,7 +310,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
                         <h3 class="bp-why-card-title">Local Market Representation</h3>
                         <p class="bp-why-card-text">
-                            Become the regional face of Precise 3D in your city or Industrial cluster and grow a trusted customer base.
+                            Become the regional face of Precise3DM in your city or Industrial cluster and grow a trusted customer base.
                         </p>
                     </div>
                 </div>
@@ -800,7 +800,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 
                                 <!-- Row 5 -->
                                 <div class="col-12 mt-2">
-                                    <button type="submit" class="bp-btn bp-form-submit w-100">Submit Applications</button>
+                                    <button type="submit" class="bp-btn bp-form-submit w-100">Submit Application</button>
                                 </div>
                             </div>
                         </form>

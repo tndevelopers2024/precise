@@ -135,18 +135,29 @@
   font-weight: 700;
   line-height: 120%;
 }
+.contact-detaials .row {
+  row-gap: 20px;
+}
+.contact-detaials .row > [class*="col-"] {
+  display: flex;
+}
 .contact-card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
   border-radius: 7.791px;
   background: #fff;
   padding: 20px;
-  margin: 10px 0px;
+  margin: 0;
 }
 .ccard-icon {
   border-radius: 7.791px;
   background: #fff;
   box-shadow: 0px 0px 11.685976028442383px 0px rgba(0, 0, 0, 0.1);
   padding: 10px;
-  display: inline;
+  display: inline-flex;
+  align-self: flex-start;
 }
 .contact-detaials {
   background: #f5f5f5;
@@ -182,6 +193,7 @@
 }
 .contact-btn-group {
   display: grid;
+  margin-top: auto;
 }
 .mapp iframe {
   border: 0 !important;

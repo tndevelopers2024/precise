@@ -116,7 +116,7 @@
                 <div class="tp-buttons">
                     <a href="Book-demo-get-quote-for-3D-scanner.php"
                         class="btn tp-btn-demo">Schedule a Demo</a>
-                    <a href="Book-demo-get-quote-for-3D-scanner.php"
+                    <a href="contact-us.php"
                         class="btn tp-btn-talk">Talk with Our Experts</a>
                 </div>
             </div>

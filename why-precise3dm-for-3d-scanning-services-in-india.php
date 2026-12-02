@@ -229,12 +229,12 @@ $pageKeywords = "3d scanning services india, 3d scanning company, precise3dm, 3d
                             <p>Leica RTC360</p>
                         </div>
                         <div class="scanner-item">
-                            <img src="assets/images/blog52/scanner5.png" alt="Structure Light Systems">
-                            <p>Structure Light<br>Systems</p>
+                            <img src="assets/images/blog52/scanner5.png" alt="Structured Light Systems">
+                            <p>Structured Light<br>Systems</p>
                         </div>
                         <div class="scanner-item">
-                            <img src="assets/images/blog52/scanner6.png" alt="OptiScan Q12">
-                            <p>OptiScan Q12</p>
+                            <img src="assets/images/blog52/scanner6.png" alt="OptimScan Q12">
+                            <p>OptimScan Q12</p>
                         </div>
                     </div>
                 </div>

@@ -196,8 +196,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                     </div>
 
                                     <div class="mb-4">
-                                        <label class="form-label">Company Name <span>*</span></label>
-                                        <input type="text" class="form-control" id="companyName" placeholder="Enter Company name" required>
+                                        <label class="form-label">Company Name</label>
+                                        <input type="text" class="form-control" id="companyName" placeholder="Enter Company name">
                                     </div>
 
                                     <div class="mb-4">
@@ -461,8 +461,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                     </div>
 
                                     <div class="mb-4">
-                                        <label class="form-label d-block">Country <span>*</span></label>
-                                        <select class="form-select w-100" id="countrySelect" required style="background-color: #fff;">
+                                        <label class="form-label d-block">Country</label>
+                                        <select class="form-select w-100" id="countrySelect" style="background-color: #fff;">
                                             <option value="" selected="">Select Country</option>
                                             <option value="Afghanistan">Afghanistan</option>
                                             <option value="Albania">Albania</option>
@@ -689,15 +689,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                         </select>
                                     </div>
                                     <div class="mb-4">
-                                        <label class="form-label d-block">State <span>*</span></label>
-                                        <select class="form-select w-100" id="stateSelect" required disabled style="background-color: #fff;">
+                                        <label class="form-label d-block">State</label>
+                                        <select class="form-select w-100" id="stateSelect" disabled style="background-color: #fff;">
                                             <option value="" selected disabled>Enter your state</option>
                                         </select>
                                     </div>
 
                                     <div class="mb-4">
-                                        <label class="form-label d-block">City <span>*</span></label>
-                                        <select class="form-select w-100" id="citySelect" required disabled style="background-color: #fff;">
+                                        <label class="form-label d-block">City</label>
+                                        <select class="form-select w-100" id="citySelect" disabled style="background-color: #fff;">
                                             <option value="" selected disabled>Enter your city</option>
                                         </select>
                                     </div>

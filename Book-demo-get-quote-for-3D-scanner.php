@@ -377,21 +377,20 @@ if ($dev_step < 1 || $dev_step > 3) {
                       required>
                   </div>
                   <div class="col-md-6 py-2">
-                    <label class="form-label">Country <span>*</span></label>
-                    <select class="form-select demo-input" id="countrySelect" required>
+                    <label class="form-label">Country</label>
+                    <select class="form-select demo-input" id="countrySelect">
                       <option value="" selected disabled>Select Country</option>
                     </select>
                   </div>
 
                   <!-- Company Name & State -->
                   <div class="col-md-6 py-2">
-                    <label class="form-label">Company Name <span>*</span></label>
-                    <input type="text" class="form-control demo-input" id="companyName" placeholder="Enter Company Name"
-                      required>
+                    <label class="form-label">Company Name</label>
+                    <input type="text" class="form-control demo-input" id="companyName" placeholder="Enter Company Name">
                   </div>
                   <div class="col-md-6 py-2">
-                    <label class="form-label">State <span>*</span></label>
-                    <select class="form-select demo-input" id="stateSelect" required disabled>
+                    <label class="form-label">State</label>
+                    <select class="form-select demo-input" id="stateSelect" disabled>
                       <option value="" selected disabled>Select State</option>
                     </select>
                   </div>
@@ -403,8 +402,8 @@ if ($dev_step < 1 || $dev_step > 3) {
                       placeholder="Enter Email Address" required>
                   </div>
                   <div class="col-md-6 py-2">
-                    <label class="form-label">City <span>*</span></label>
-                    <select class="form-select demo-input" id="citySelect" required disabled>
+                    <label class="form-label">City</label>
+                    <select class="form-select demo-input" id="citySelect" disabled>
                       <option value="" selected disabled>Select City</option>
                     </select>
                   </div>
@@ -954,7 +953,7 @@ if ($dev_step < 1 || $dev_step > 3) {
                   <div class="col-lg-6">
                     <label class="form-label fw-bold mb-3 demo-sec-title">Select Your Date</label>
                     <div class="calendar-container p-3 h-100 cal-wrapper">
-                      <input type="text" id="inline-calendar" class="d-none" name="demoDate" required>
+                      <input type="text" id="inline-calendar" class="d-none" name="demoDate">
                     </div>
                   </div>
 
@@ -966,7 +965,7 @@ if ($dev_step < 1 || $dev_step > 3) {
                         <label
                           class="time-slot-option d-flex align-items-center justify-content-center p-2 text-center h-100">
                           <input class="form-check-input d-none time-slot-radio" type="radio" name="demoTime"
-                            value="09:00 AM - 10:00 AM" required>
+                            value="09:00 AM - 10:00 AM">
                           <span class="time-slot-text fw-semibold time-slot-txt">10:30 AM - 11:30 AM</span>
                         </label>
                       </div>
@@ -1516,15 +1515,6 @@ if ($dev_step < 1 || $dev_step > 3) {
         calendarEl._flatpickr.formatDate(calendarEl._flatpickr.selectedDates[0], "Y-m-d") :
         '';
       const demoTime = document.querySelector('.time-slot-radio:checked') ? document.querySelector('.time-slot-radio:checked').value : '';
-
-      if (!demoDate || !demoTime) {
-        alert('Please select a date and time slot.');
-        if (btn) {
-          btn.disabled = false;
-          btn.innerHTML = '<span class="px-2">Confirm Date & Time</span> <i class="fa-solid fa-arrow-right"></i>';
-        }
-        return;
-      }
 
       const allData = {
         step: '3',

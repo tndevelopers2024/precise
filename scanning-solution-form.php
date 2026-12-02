@@ -91,12 +91,12 @@
                             <input type="text" name="full_name" id="full_name" placeholder="Enter your full name" required>
                         </div>
                         <div class="form-group full-width">
-                            <label>Company Name <span class="text-danger">*</span></label>
-                            <input type="text" name="company_name" id="company_name" placeholder="Enter Company name" required>
+                            <label>Company Name</label>
+                            <input type="text" name="company_name" id="company_name" placeholder="Enter Company name">
                         </div>
                         <div class="form-group full-width">
-                            <label>Designation <span class="text-danger">*</span></label>
-                            <input type="text" name="designation" id="designation" placeholder="Enter your Designation" required>
+                            <label>Designation</label>
+                            <input type="text" name="designation" id="designation" placeholder="Enter your Designation">
                         </div>
                         <div class="form-group full-width">
                             <label>Business Email <span class="text-danger">*</span></label>
@@ -106,7 +106,7 @@
                         <div class="form-group full-width">
                             <label>Mobile Number <span class="text-danger">*</span></label>
                             <div class="phone-input-group">
-                                <select id="phoneCodeSelect" name="phone_code" required>
+                                <select id="phoneCodeSelect" name="phone_code">
                                     <option value="" disabled selected>Code</option>
                                 </select>
                                 <input type="tel" id="mobile_number" name="mobile_number" placeholder="Enter mobile number" required>
@@ -114,27 +114,27 @@
                         </div>
 
                         <div class="form-group third-width">
-                            <label>Country <span class="text-danger">*</span></label>
-                            <select id="countrySelect" name="country" required>
+                            <label>Country</label>
+                            <select id="countrySelect" name="country">
                                 <option value="" disabled selected>Select country</option>
                             </select>
                         </div>
                         <div class="form-group third-width">
-                            <label>State <span class="text-danger">*</span></label>
-                            <select id="stateSelect" name="state" required disabled>
+                            <label>State</label>
+                            <select id="stateSelect" name="state" disabled>
                                 <option value="" disabled selected>Select state</option>
                             </select>
                         </div>
                         <div class="form-group third-width">
-                            <label>City <span class="text-danger">*</span></label>
-                            <select id="citySelect" name="city" required disabled>
+                            <label>City</label>
+                            <select id="citySelect" name="city" disabled>
                                 <option value="" disabled selected>Select city</option>
                             </select>
                         </div>
 
                         <div class="form-group half-width">
-                            <label>Industry <span class="text-danger">*</span></label>
-                            <select id="industrySelect" name="industry" required>
+                            <label>Industry</label>
+                            <select id="industrySelect" name="industry">
                                 <option value="" disabled selected>Select Industry</option>
                                 <option value="Automotive">Automotive</option>
                                 <option value="Aerospace">Aerospace</option>
@@ -144,8 +144,8 @@
                             </select>
                         </div>
                         <div class="form-group half-width">
-                            <label>Company Size <span class="text-danger">*</span></label>
-                            <select id="companySizeSelect" name="company_size" required>
+                            <label>Company Size</label>
+                            <select id="companySizeSelect" name="company_size">
                                 <option value="" disabled selected>Select Company Size</option>
                                 <option value="1-50">1-50</option>
                                 <option value="51-200">51-200</option>
@@ -158,7 +158,7 @@
                     <h3 class="form-subsection-title">What would you like to do today?</h3>
                     <div class="action-cards-grid">
                         <label class="action-card">
-                            <input type="radio" name="intent" value="quote" style="display: none;" required>
+                            <input type="radio" name="intent" value="quote" style="display: none;">
                             <div class="action-card-content">
                                 <img src="assets/images/scanning-solution-form/what-icon1.png" alt="Quote" class="action-icon" onerror="this.src=''; this.className='fa-solid fa-file-invoice-dollar action-icon';">
                                 <h4>Request Commercial<br>Proposal</h4>
@@ -166,7 +166,7 @@
                             </div>
                         </label>
                         <label class="action-card">
-                            <input type="radio" name="intent" value="demo_quote" style="display: none;" required>
+                            <input type="radio" name="intent" value="demo_quote" style="display: none;">
                             <div class="action-card-content">
                                 <img src="assets/images/scanning-solution-form/what-icon2.png" alt="Demo and Quote" class="action-icon" onerror="this.src=''; this.className='fa-solid fa-calendar-check action-icon';">
                                 <h4>Both Demo &<br>Commercial Proposal</h4>
@@ -853,7 +853,7 @@
 
                     <div class="confirm-checkbox-row">
                         <label class="confirm-label">
-                            <input type="checkbox" id="confirmData" required>
+                            <input type="checkbox" id="confirmData">
                             <span>I confirm that the above information is correct.</span>
                         </label>
                     </div>
@@ -1169,12 +1169,6 @@
         // Form submit with AJAX for progress
         document.getElementById('mainForm').addEventListener('submit', function(e) {
             e.preventDefault();
-            
-            // Check required fields for step 5
-            if(!document.getElementById('confirmData').checked) {
-                alert('Please confirm that the information is correct.');
-                return;
-            }
 
             const loader = document.getElementById('loaderOverlay');
             const progressBar = document.getElementById('progressBar');

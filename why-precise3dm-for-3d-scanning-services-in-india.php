@@ -655,9 +655,7 @@ $pageKeywords = "3d scanning services india, 3d scanning company, precise3dm, 3d
                     <p class="cta-desc">Share your component image, CAD, drawing, or requirement and our engineering team will guide you with the right 3D scanning workflow.</p>
                     
                     <div class="cta-buttons-grid">
-                        <a href="contact-us.php" class="btn-orange-solid">Upload Project</a>
                         <a href="https://us02web.zoom.us/j/5903189768?pwd=T3VucDArMUY1NGxNRU1NMnJMYnVuQT09" class="btn-orange-outline">Schedule Online Meeting</a>
-                        <a href="https://us02web.zoom.us/j/5903189768?pwd=T3VucDArMUY1NGxNRU1NMnJMYnVuQT09" class="btn-orange-outline">Request Callback</a>
                         <a href="Get-3d-scan-service-quote.php" class="btn-orange-outline">Get Quote</a>
                     </div>
                     

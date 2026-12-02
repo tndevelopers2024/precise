@@ -73,7 +73,7 @@ $pageKeywords = "3d scanning services india, 3d scanning company, precise3dm, 3d
                     <h1>Why Precise3DM for <br> <span>3D Scanning Services</span><br> in India?</h1>
                     
                     <div class="hero-buttons">
-                        <a href="contact-us.php" class="btn-orange">Upload Your Project Image & Get Instant Project Estimation</a>
+                        <a href="Get-3d-scan-service-quote.php" class="btn-orange">Upload Your Project Image & Get Instant Project Estimation</a>
                         <a href="contact-us.php" class="btn-white">Talk to 3D Scanning Expert</a>
                     </div>
                     

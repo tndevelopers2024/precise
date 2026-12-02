@@ -482,7 +482,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                             <li><i class="fa-solid fa-circle-check check-dx"></i> NURBS & Surface Modeling</li>
                                             <li><i class="fa-solid fa-circle-check check-dx"></i> Automatic Feature Recognition</li>
                                             <li><i class="fa-solid fa-circle-check check-dx"></i> Live Transfer to CAD</li>
-                                            <li><i class="fa-solid fa-circle-check check-dx"></i> Works with all major 3DScanners</li>
+                                            <li><i class="fa-solid fa-circle-check check-dx"></i> Works with all major 3D scanners</li>
                                             <li><i class="fa-solid fa-circle-check check-dx"></i> Supports Solidworks, Creo, NX, Inventor</li>
                                         </ul>
                                         <a href="reverse-engineering-geomagic-design-x.php" class="btn btn-suite-cta">Know More</a>

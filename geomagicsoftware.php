@@ -322,8 +322,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 <img src="assets/images/platinum-partner/singaraj.png" alt="Singraj Maharajan Co-founder of Precise3DM" class="singraj-avatar img-fluid">
                             </div>
                             <div class="profile-details">
-                                <h3 class="profile-name">Singraj Maharajan</h3>
-                                <div class="profile-role">Co-founder, Precise3DM</div>
+                                <h3 class="profile-name">Singaraj Maharajan</h3>
+                                <div class="profile-role">Founder, Precise3DM</div>
                                 <p class="profile-desc">Former Application Engineer, Geomagic Inc.</p>
                             </div>
                         </div>

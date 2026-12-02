@@ -352,7 +352,7 @@ $pageKeywords = "3d scanning services india, 3d scanning company, precise3dm, 3d
                     <div class="step-badge">4</div>
                     <div class="step-title-wrap">
                         <h3>Competitive Pricing Without Compromising Quality</h3>
-                        <p>Efficient workflow, In-house equipment and pan-india operations help us deliver the best value for your investment.</p>
+                        <p>Efficient workflow, In-house equipment and pan-India operations help us deliver the best value for your investment.</p>
                     </div>
                 </div>
                 

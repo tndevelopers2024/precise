@@ -796,7 +796,7 @@
                     <div class="nova-usage-content">
                         <div class="nova-usage-title-row">
                             <img src="assets/images/freescan-omni-vs-freescan-trak-nova/nova-usage-icon4.png" alt="Icon" class="nova-usage-icon">
-                            <h4>VPG-Scan large object In singel scan group</h4>
+                            <h4>VPG-Scan large object In single scan group</h4>
                         </div>
                         <p>Volume Positioning Guidance (VPG) allows you to scan large objects in a single scan group with improved accuracy and simplicity.</p>
                     </div>

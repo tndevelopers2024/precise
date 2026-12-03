@@ -51,7 +51,7 @@
                     <p class="hero-desc">From raw scan data to manufacturing-ready CAD, understand exactly what you receive and how to use it.</p>
                     
                     <div class="buttons-container">
-                        <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn-orange">Talk to an Application Specialist</a><br>
+                        <a href="contact-us.php" class="btn-orange">Talk to an Application Specialist</a><br>
                         <a href="javascript:void(0)" class="btn-white">See Sample Output</a>
                     </div>
                     

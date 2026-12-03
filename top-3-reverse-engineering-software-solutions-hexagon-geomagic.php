@@ -82,8 +82,6 @@ $pageTitle = "Top 3 Reverse Engineering Software Solutions We Recommend from Hex
                         </div>
                     </div>
 
-                    <a href="#" class="btn-know-more">Know More</a>
-
                     <div class="contact-info-bottom mt-4">
                         <div class="contact-icon-wrapper">
                             <i class="fas fa-envelope"></i>

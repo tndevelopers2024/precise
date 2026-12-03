@@ -837,8 +837,7 @@ $pageKeywords = "FreeScan Omni, FreeScan Combo, 3D scanner comparison, Precise3D
                 <!-- Right Side Buttons -->
                 <div class="col-lg-5 d-flex flex-column align-items-center align-items-lg-end mt-5 mt-lg-0">
                     <a href="Book-demo-get-quote-for-3D-scanner.php" class="contact-btn mb-4">Book Live Demo</a>
-                    <button type="button" class="contact-btn mb-4">Request Pricing</button>
-                    <button type="button" class="contact-btn-outline">Compare Scanners</button>
+                    <a href="contact-us.php" class="contact-btn mb-4">Request Pricing</a>
                 </div>
             </div>
         </div>

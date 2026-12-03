@@ -647,7 +647,7 @@
                             <span class="ts-price-val">&#8377;2&ndash;3 Lakhs / Year</span>
                         </div>
                     </div>
-                    <a href="reverse-engineering-geomagic-design-x.php" class="ts-btn btn-orange">Know More</a>
+                    <a href="geomagic-for-solidworks-reverse-engineering-software.php" class="ts-btn btn-orange">Know More</a>
                 </div>
 
             </div>
@@ -828,7 +828,7 @@
                 
                 <div class="cta-left">
                     <h2 class="cta-title">Ready to Build Your Automotive<br>Digital Engineering Workflow?</h2>
-                    <p class="cta-desc">Let our experts help you find the best 3D Scanners for Automotive 3D<br>Scanning, Reverse Engineering &amp; Vehicle Bench marking.</p>
+                    <p class="cta-desc">Let our experts help you find the best 3D Scanners for Automotive 3D<br>Scanning, Reverse Engineering &amp; Vehicle Benchmarking.</p>
                     
                     <div class="cta-contact-list">
                         <!-- Phone -->

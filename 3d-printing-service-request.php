@@ -108,8 +108,8 @@ $dev_step = 1;
                                     </div>
                                     <div class="col-md-6 pb-4">
                                         <div class="custom-input-group mb-0">
-                                            <label class="custom-floating-label">Company Name <span>*</span></label>
-                                            <input type="text" class="custom-print-input" id="companyName" placeholder="Enter your company name" required>
+                                            <label class="custom-floating-label">Company Name</label>
+                                            <input type="text" class="custom-print-input" id="companyName" placeholder="Enter your company name">
                                         </div>
                                     </div>
                                 </div>
@@ -118,8 +118,8 @@ $dev_step = 1;
                                 <div class="row g-4">
                                     <div class="col-md-6 pb-4">
                                         <div class="custom-input-group mb-0">
-                                            <label class="custom-floating-label">Designation <span>*</span></label>
-                                            <input type="text" class="custom-print-input custom-print-input-icon" id="designation" placeholder="Enter your designation" required>
+                                            <label class="custom-floating-label">Designation</label>
+                                            <input type="text" class="custom-print-input custom-print-input-icon" id="designation" placeholder="Enter your designation">
                                             <i class="fa-regular fa-envelope input-icon-right"></i>
                                         </div>
                                     </div>
@@ -164,9 +164,9 @@ $dev_step = 1;
                                 <div class="row g-4">
                                     <div class="col-md-6 pb-4">
                                         <div class="custom-input-group mb-0">
-                                            <label class="custom-floating-label">Country <span>*</span></label>
+                                            <label class="custom-floating-label">Country</label>
                                             <i class="fa-solid fa-location-dot input-icon-left"></i>
-                                            <select class="custom-print-select" id="countrySelect" required>
+                                            <select class="custom-print-select" id="countrySelect">
                                                 <option value="" disabled selected>Select country</option>
                                                 <option value="India">India</option>
                                                 <option value="United States">United States</option>
@@ -184,9 +184,9 @@ $dev_step = 1;
                                     </div>
                                     <div class="col-md-6 pb-4">
                                         <div class="custom-input-group mb-0">
-                                            <label class="custom-floating-label">City <span>*</span></label>
+                                            <label class="custom-floating-label">City</label>
                                             <i class="fa-solid fa-location-dot input-icon-left"></i>
-                                            <select class="custom-print-select" id="citySelect" required>
+                                            <select class="custom-print-select" id="citySelect">
                                                 <option value="" disabled selected>Select city</option>
                                                 <option value="Mumbai">Mumbai</option>
                                                 <option value="Pune">Pune</option>
@@ -209,7 +209,7 @@ $dev_step = 1;
                                 <!-- Industry Dropdown Row -->
                                 <div class="custom-input-group">
                                     <label class="custom-floating-label">Industry</label>
-                                    <select class="custom-print-select custom-print-select-no-left" id="industrySelect" required>
+                                    <select class="custom-print-select custom-print-select-no-left" id="industrySelect">
                                         <option value="" disabled selected>Select industry</option>
                                         <option value="Automotive">Automotive</option>
                                         <option value="Aerospace">Aerospace</option>
@@ -982,18 +982,13 @@ $dev_step = 1;
         // Check form validity for Step 1
         function checkStep1Form() {
             const fullName = $('#fullName').val()?.trim();
-            const companyName = $('#companyName').val()?.trim();
-            const designation = $('#designation').val()?.trim();
             const emailAddress = $('#emailAddress').val()?.trim();
             const mobileNumber = $('#mobileNumber').val()?.trim();
-            const country = $('#countrySelect').val();
-            const city = $('#citySelect').val();
-            const industry = $('#industrySelect').val();
 
             const emailValid = emailAddress && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailAddress);
             const mobileValid = mobileNumber && mobileNumber.length >= 7;
 
-            const isValid = fullName && companyName && designation && emailValid && mobileValid && country && city && industry;
+            const isValid = fullName && emailValid && mobileValid;
 
             $('#btnStep1Continue').prop('disabled', !isValid);
         }

@@ -68,7 +68,7 @@ $keywords = "Industrial 3D Scanner, Shining 3D, Metrology Scanner, Inspection So
             <!-- Main Content Row -->
             <div class="row align-items-center flex-grow-1 mt-5">
                 <div class="col-lg-7 hero-content-col">
-                    <h1 class="hero-title">Industrial 3D Scanner Buying Guide 2026: Choosing the Right shining 3d Metrology Scanner and Inspection Software</h1>
+                    <h1 class="hero-title">Industrial 3D Scanner Buying Guide 2026: Choosing the Right Shining 3D Metrology Scanner and Inspection Software</h1>
 
                     <p class="hero-subtitle">Find the ideal SHINING 3D scanner for reverse engineering, quality inspection, and large-scale industrial measurement.</p>
 
@@ -954,7 +954,7 @@ $keywords = "Industrial 3D Scanner, Shining 3D, Metrology Scanner, Inspection So
                             <td>FreeScan UE Pro2</td>
                         </tr>
                         <tr>
-                            <td>Highly Detailed Handled<br>3D Scanning</td>
+                            <td>Highly Detailed Handheld<br>3D Scanning</td>
                             <td>FreeScan Trio</td>
                         </tr>
                         <tr>
@@ -1131,7 +1131,6 @@ $keywords = "Industrial 3D Scanner, Shining 3D, Metrology Scanner, Inspection So
                 <!-- Right Side -->
                 <div class="col-lg-5">
                     <div class="contact-buttons-wrapper">
-                        <a href="#" class="contact-btn-primary">Upload Part Drawing</a>
                         <a href="Book-demo-get-quote-for-3D-scanner.php" class="contact-btn-outline">Schedule Live Demo</a>
                     </div>
                 </div>

@@ -65,7 +65,7 @@
 
     <section class="simplest-explanation-section">
         <div class="container text-center">
-            <h2 class="section-title">2. The simplest explanation.</h2>
+            <h2 class="section-title">1. Simplest Scanning Workflow</h2>
             
             <div class="explanation-card">
                 <div class="card-header-top">
@@ -130,6 +130,8 @@
 
     <section class="nova-explanation-section">
         <div class="container text-center">
+            <h2 class="section-title">2. How Intelligent Tracking Works</h2>
+            
             <div class="explanation-card">
                 <div class="card-header-top">
                     <h3 class="omni-title">FreeScan Trak Nova</h3>
@@ -183,7 +185,7 @@
 
     <section class="what-to-carry-section">
         <div class="container">
-            <h2 class="section-title text-center">3. what do you need to carry?</h2>
+            <h2 class="section-title text-center">3. What Do You Need To Carry?</h2>
             
             <div class="row g-4 align-items-stretch">
                 <!-- Left Card: FreeScan Omni -->
@@ -236,7 +238,7 @@
 
     <section class="can-i-scan-section">
         <div class="container-fluid px-4 px-xl-5">
-            <h2 class="section-title text-center">4. Can i scan this?</h2>
+            <h2 class="section-title text-center">4. Can I Scan This?</h2>
             
             <div class="scan-cards-wrapper">
                 <!-- Card 1 -->
@@ -696,7 +698,7 @@
                 <!-- Right Side: Nova -->
                 <div class="final-right">
                     <div class="final-content">
-                        <h3>Buy FreeScan Trak Nova:</h3>
+                        <h3>Buy FreeScan Trak Nova if:</h3>
                         <ul class="final-list">
                             <li><i class="fa-solid fa-check"></i> You need large-part metrology</li>
                             <li><i class="fa-solid fa-check"></i> You need dynamic tracking</li>

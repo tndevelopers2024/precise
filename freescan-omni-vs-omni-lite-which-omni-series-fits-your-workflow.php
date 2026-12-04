@@ -79,7 +79,7 @@
                     <p class="m-0 font-weight-bold" style="font-weight: 600; font-family: 'firasan-bold', sans-serif;">20+ Years of Experience in Metrology & 3D Scanning</p>
                 </div>
 
-                <a href="Book-demo-get-quote-for-3D-scanner.php" class="hero-btn">Know More</a>
+                <a href="freescan-omni.php" class="hero-btn">Know More</a>
 
                 <div class="mail mt-5">
                       <a href="mailto:sm@precise3dm.com" class="btn">
@@ -356,7 +356,7 @@
                         <li><i class="fa-solid fa-circle-check"></i> Work onsite without power limitations.</li>
                         <li><i class="fa-solid fa-circle-check"></i> Capture large propellers with unmatched<br>accuracy using advanced VPG technology</li>
                     </ul>
-                    <a href="#" class="cta-btn">Know more</a>
+                    <a href="freescan-omni.php" class="cta-btn">Know more</a>
                     <div class="cta-footer-note">
                         <img src="assets/images/blog46/cta-icon.png" alt="Propeller Icon">
                         <p>Propellers up to 4 meters high can be scanned easily<br>using the True Prop Virtual bundle with Combo</p>
@@ -423,7 +423,7 @@
                 </div>
             </div>
             <div class="workflow-footer-text">
-                <h4>You're not losing because of skill.<br>You're losing because of your system. <span>FreeScan Omni that.</span></h4>
+                <h4>You're not losing because of skill.<br>You're losing because of your system. <span>FreeScan Omni fix that.</span></h4>
             </div>
         </div>
     </section>

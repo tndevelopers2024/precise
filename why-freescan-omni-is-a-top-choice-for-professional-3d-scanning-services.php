@@ -64,7 +64,7 @@
                 <h1>Why FreeScan Omni Is a Top Choice for <span>Professional 3D Scanning Services</span></h1>
                 <p>When parts can’t be moved, you go to the job. The real challenge is not scanning it’s the workflow. FreeScan Omni simplifies the entire process, so you can deliver accurate results faster, right from the site.</p>
                 
-                <a href="Book-demo-get-quote-for-3D-scanner.php" class="hero-btn">Know More</a>
+                <a href="freescan-omni.php" class="hero-btn">Know More</a>
 
                 <div class="mail mt-5">
                       <a href="mailto:sm@precise3dm.com" class="btn">

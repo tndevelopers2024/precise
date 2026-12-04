@@ -310,7 +310,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="container">
         <div class="main-div2">
             <h2 class="sec-head mb-4">Step 2. Scan the part. </h2>
-            <p>FreeScan Omni delivers a complete wireless experience, eliminating the need for power cords or data cables. You can begin scanning by using laser or IR modes, and move the scanner around the object. It captures data and builds the 3D model directly on the device. It displays mesh data in real-time during the scanning,</p>
+            <p>FreeScan Omni delivers a complete wireless experience, eliminating the need for power cords or data cables. You can begin scanning by using laser or IR modes, and move the scanner around the object. It captures data and builds the 3D model directly on the device. It displays mesh data in real-time during the scanning.</p>
             <div class="big-container">
                 <img src="assets/images/blog-ten/img5.png" alt="">
             </div>

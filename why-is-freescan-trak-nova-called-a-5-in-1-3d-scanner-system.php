@@ -208,7 +208,7 @@
                         <img src="assets/images/blog-26-freescan-trak-nova-5-functionality-in-1-device/workflow-2.png" alt="Dynamic Tracking Scanning" class="blog26-workflow-img">
                         <div class="blog26-workflow-card-body">
                             <h3 class="blog26-workflow-card-title">Dynamic Tracking Scanning</h3>
-                            <p class="blog26-workflow-card-text">Tracker unit of freescn trak nova tracks the scanner in real time scanning without fixed set-up, one person holds the tracker hand and moves along with the person who scans</p>
+                            <p class="blog26-workflow-card-text">Tracker unit of freescan trak nova tracks the scanner in real time scanning without fixed set-up, one person holds the tracker hand and moves along with the person who scans</p>
                         </div>
                     </div>
                 </div>
@@ -252,7 +252,7 @@
                         <img src="assets/images/blog-26-freescan-trak-nova-5-functionality-in-1-device/workflow-6.png" alt="Wireless Portable CMM Probing" class="blog26-workflow-img">
                         <div class="blog26-workflow-card-body">
                             <h3 class="blog26-workflow-card-title">Wireless Portable CMM Probing</h3>
-                            <p class="blog26-workflow-card-text">Instant contact type point-by-point measurement of 2d &amp; 3D Features directly from the physical object, see instant measurement on the computer</p>
+                            <p class="blog26-workflow-card-text">Instant contact type point-by-point measurement of 2D &amp; 3D Features directly from the physical object, see instant measurement on the computer</p>
                         </div>
                     </div>
                 </div>
@@ -320,7 +320,7 @@
                     </div>
                     <div class="col-lg-6 py-2">
                         <div class="w-100 h-100 position-relative" style="min-height: 300px;">
-                            <img src="assets/images/blog-26-freescan-trak-nova-5-functionality-in-1-device/functionality-1-4.jpeg" alt="Dynamic Tracking of Large Assemblies" class="blog26-func1-feature-img position-absolute top-0 start-0">
+                            <img src="assets/images/blog-26-freescan-trak-nova-5-functionality-in-1-device/functionality-1-4.png" alt="Dynamic Tracking of Large Assemblies" class="blog26-func1-feature-img position-absolute top-0 start-0">
                         </div>
                     </div>
                 </div>

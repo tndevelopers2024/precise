@@ -568,8 +568,8 @@
                             </div>
                             <div class="col-6">
                                 <div class="industry-item text-center">
-                                    <img src="assets/images/blog49/industry4.png" alt="Geomagic Softwares" class="img-fluid mb-2">
-                                    <p class="fw-bold mb-0 text-dark">Geomagic Softwares</p>
+                                    <img src="assets/images/blog49/industry4.png" alt="Geomagic Software" class="img-fluid mb-2">
+                                    <p class="fw-bold mb-0 text-dark">Geomagic Software</p>
                                 </div>
                             </div>
                             <div class="col-6">

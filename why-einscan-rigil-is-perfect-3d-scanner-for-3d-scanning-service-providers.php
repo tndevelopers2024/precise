@@ -157,7 +157,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <li><p><b>Resolution:</b> The resolution in laser HD scanning and IR Rapid scanning mode is 0.05~10 mm and 0.2~10mm respectively.</p></li>
                     <li><p><b>Working Distance:</b> Laser HD Mode supports a working distance of 170 - 550 mm for detailed scanning, while IR Rapid Mode extends the range from 160 - 1500 mm.</p></li>
                     <li><p><b>Tri-mode Scanning:</b> Scanning can be done using three modes: Standalone, Wireless PC, and Wired PC mode, for advanced performance and flexibility.</p></li>
-                    <li><p><b>Hybrid Light Source:</b> Two separate groups of cameras are designed and added to capture two different light sources: Blue laser lines and VSCEL infrared.</p></li>
+                    <li><p><b>Hybrid Light Source:</b> Two separate groups of cameras are designed and added to capture two different light sources: Blue laser lines and VCSEL infrared.</p></li>
                     <li><p><b>Dynamic Laser Switching:</b> Two laser modes can be switched during scanning, and the data can be merged to achieve detail and speed.</p></li>
                 </ul>
             </div>
@@ -275,7 +275,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="last-card">
                         <img src="assets/images/blog-three/img11.png" alt="">
                         <div class="card-text">
-                            <p><span>◉</span>Piece of Mind warranty</p>
+                            <p><span>◉</span>Peace of Mind warranty</p>
                         </div>
                     </div>
                 </div>

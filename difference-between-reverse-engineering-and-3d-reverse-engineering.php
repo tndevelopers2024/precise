@@ -153,7 +153,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
             </div>
             <p>When you need to recreate an existing part or any physical object, where do you start, like by measuring manually or digitally? Well, this is where the confusion between reverse engineering and 3D reverse engineering usually begins.</p>
-            <p>The motive behind both is the same, which is to measure and understand a physically object to create its CAD model, but the approach to convert a physical object into a CAD model is different. One relies on traditional tools and human interpretation, while the other uses digital scanning to capture geometry as data.</p>
+            <p>The motive behind both is the same, which is to measure and understand a physical object to create its CAD model, but the approach to convert a physical object into a CAD model is different. One relies on traditional tools and human interpretation, while the other uses digital scanning to capture geometry as data.</p>
             <p>So, let’s understand the difference between reverse engineering and 3D reverse engineering, and which one you should go for as per your needs.</p>
         </div>
     </section>

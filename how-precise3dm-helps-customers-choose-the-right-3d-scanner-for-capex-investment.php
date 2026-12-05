@@ -347,7 +347,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="container" style="margin-top:60px;">
             <h2 class="sec-head">Questions that the Precise3DM Team Asks Before You Make Your 3D Scanner Purchase</h2>
             <img src="assets/images/blog-eight/img2.png" class="mb-4" style="width:100%" alt="">
-            <p>Before recommending any 3D scanner for your capital expenditure, we start by asking four important questions, instead of jumping on models, brands, and specifications. These questions which our experts gain an idea of what you need and why, and accordingly streamlines the task of recommending the best 3D scanner that checks everything on your list, from budget to features.</p>
+            <p>Before recommending any 3D scanner for your capital expenditure, we start by asking four important questions, instead of jumping on models, brands, and specifications. These questions help our experts gain an idea of what you need and why, and accordingly streamlines the task of recommending the best 3D scanner that checks everything on your list, from budget to features.</p>
             <p>Here are the four questions that Precise3DM 3D scanner experts ask: </p>
             <div class="tab-div">
                 <ol>
@@ -414,7 +414,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="main-div2">
                 <h2 class="sec-head mb-4">Technology </h2>
                 <p><b>3D scanning technologies are no longer new; they have been in use for more than a decade.</b> As a result, customers often have a clear understanding of the technology and may specifically demand a particular scanning method. In some cases, customers may also request inspection or measurement reports generated using a specified technology.</p>
-                <p><b>Precis3DM is equipped with multiple 3D scanning technologies,</b> enabling us to meet such specific customer requirements and deliver accurate, technology-compliant results.</p>
+                <p><b>Precise3DM is equipped with multiple 3D scanning technologies,</b> enabling us to meet such specific customer requirements and deliver accurate, technology-compliant results.</p>
                 <div class="big-container">
                     <h3 class="cont-head">3D Scanners By Technology</h3>
                     <p>Do you have a specific 3D Scanner technology in mind to purchase? Find information on 3D Scanners based on the technology. We have almost all kinds of 3D scanner technology in our portfolio.</p>
@@ -496,7 +496,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <p>Budget sets the realistic boundaries for technology selection. Investing beyond what the application demands increases CAPEX without adding value, while choosing a low-cost scanner can limit usability and lifespan. So, as per your budget range, it helps our experts to pick the right 3D scanner that doesn’t compromise on features and doesn’t affect your budget.</p>
                 <div class="big-container">
                     <h3 class="cont-head">3D Scanners By Cost</h3>
-                    <p>Are you working on a very tight budget and searching for the right 3d Scanner that fits your budget? We have a 3D Scanner Price starting from as low as 1,20,000 Rs to 85Lacks, know more about our 3d scanners price based on your budget range.</p>
+                    <p>Are you working on a very tight budget and searching for the right 3d Scanner that fits your budget? We have a 3D Scanner Price starting from as low as 1,20,000 Rs to 85 lakhs, know more about our 3d scanners price based on your budget range.</p>
                     <img src="assets/images/3d-scanners-2025/big-img2.png" alt="">
                     <div class="big-btn text-right">
                         <a href="https://www.precise3dm.com/buy-3d-scanners-by-price-in-india.php" class="btn">Know More</a>

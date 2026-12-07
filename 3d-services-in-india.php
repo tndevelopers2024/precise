@@ -7,7 +7,7 @@
       <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
       <meta http-equiv="X-UA-Compatible" content="IE=edge" />
       <title>3D scanning and 3D Printing service providers near me </title>
-      <meta name="description" content="High-end industrial-grade 3d scanning and DLP 3D printing services in India. Get instant pricing for your 3d project">
+      <meta name="description" content="High-end industrial-grade 3D Scanning and DLP 3D Printing Services in India for precision manufacturing. Get instant pricing for your 3D project.">
       <meta name="keywords" content="best 3d metrology services, Digital Reverse engineering service in india , 3d Scanning service, Onsite CMM Inspection Service, 3d Printing Services, 3d Inspection Service, Vehicle Benchmarking Service.">
       <meta name="robots" content="index, follow" />
       <meta name="googlebot" content="index, follow" />
@@ -17,13 +17,13 @@
       <meta name="twitter:card" content="Precise3dm" />
       <meta name="twitter:site" content="@precise3d_m" />
       <meta property="twitter:title" content="3D scanning and 3D Printing service providers near me"/>
-      <meta name="twitter:description" content="high-end industrial-grade 3d scanning and DLP 3D printing services in India. Get instant pricing for your 3d project" />
+      <meta name="twitter:description" content="High-end industrial-grade 3D Scanning and DLP 3D Printing Services in India for precision manufacturing. Get instant pricing for your 3D project." />
       <meta property="og:type" content="3D Scanning" />
       <meta property="og:title" content="3D scanning and 3D Printing service providers near me" />
       <meta property="og:url" content="https://www.precise3dm.com/3d-services-in-india.php" />
       <meta property="twitter:url" content="https://www.precise3dm.com/3d-services-in-india.php" />
       <meta property="og:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
-      <meta property="og:description" content="High-end industrial-grade 3d scanning and DLP 3D printing services in India. Get instant pricing for your 3d project" />
+      <meta property="og:description" content="High-end industrial-grade 3D Scanning and DLP 3D Printing Services in India for precision manufacturing. Get instant pricing for your 3D project." />
       
       <!--bootstrap css-->
       <link rel="stylesheet" href="assets/css/bootstrap.css">

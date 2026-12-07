@@ -8,9 +8,9 @@
    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
    <title>Precise3DM - Global Leading 3D Scan Based Solution Providers</title>
    <meta name="description"
-      content="Precise3DM Offers 3D Scanners and 3D Software for manufacturing companies' Capex investments. We also Offer 3D Scanning Services to assess the technology before investing.">
+      content="Precise3DM offers 3D Scanners and 3D Software for manufacturing CAPEX investments, with 3D Scanning Services to evaluate technology before investing.">
    <meta name="keywords"
-      content="Precise3DM Offers 3D Scanners and 3D Software for manufacturing companies' Capex investments. We also Offer 3D Scanning Services to assess the technology before investing.">
+      content="Precise3DM offers 3D Scanners and 3D Software for manufacturing CAPEX investments, with 3D Scanning Services to evaluate technology before investing.">
    <meta name="robots" content="index, follow" />
    <meta name="googlebot" content="index, follow" />
    <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
@@ -20,13 +20,13 @@
    <meta name="twitter:site" content="@precise3d_m" />
    <meta property="twitter:title" content="Precise3DM - Global Leading 3D Scan Based Solution Providers" />
    <meta name="twitter:description"
-      content="Precise3DM Offers 3D Scanners and 3D Software for manufacturing companies' Capex investments. We also Offer 3D Scanning Services to assess the technology before investing." />
+      content="Precise3DM offers 3D Scanners and 3D Software for manufacturing CAPEX investments, with 3D Scanning Services to evaluate technology before investing." />
    <meta property="og:type" content="3D Scanning" />
    <meta property="og:title" content="Precise3DM - Global Leading 3D Scan Based Solution Providers" />
    <meta property="og:url" content="https:www.precise3dm.com/" />
    <meta property="og:image" content="https:www.precise3dm.com/assets/images/about-logo.png" />
    <meta property="og:description"
-      content="Precise3DM Offers 3D Scanners and 3D Software for manufacturing companies' Capex investments. We also Offer 3D Scanning Services to assess the technology before investing." />
+      content="Precise3DM offers 3D Scanners and 3D Software for manufacturing CAPEX investments, with 3D Scanning Services to evaluate technology before investing." />
    <meta property="twitter:url" content="https:www.precise3dm.com/" />
 
    <!-- Bootstrap CSS -->
@@ -52,7 +52,7 @@
    <!-- New Home Page Custom Stylesheet -->
    <link rel="stylesheet" href="assets/css/home-new.css?v=4.1">
    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
-   <link rel="canonical" href="https:www.precise3dm.com/index.php" />
+   <link rel="canonical" href="https:www.precise3dm.com" />
 
    <script type="application/ld+json">
 {
@@ -400,10 +400,10 @@
                   <div class="row align-items-center nh-hero-body-row">
                      <!-- Left Content Column -->
                      <div class="col-lg-6 col-md-12 nh-hero-left-col">
-                        <h1 class="nh-hero-heading">
+                        <h2 class="nh-hero-heading">
                            Shaping Ideas.<br>
                            <span class="nh-text-orange">Building the Future.</span>
-                        </h1>
+                        </h2>
 
                         <p class="nh-hero-desc">
                            Advanced 3D Scanning, Inspection &amp; Additive Manufacture Solutions for Every Industry.
@@ -490,10 +490,10 @@
                   <div class="row align-items-center nh-hero-body-row">
                      <!-- Left Content Column -->
                      <div class="col-lg-6 col-md-12 nh-hero-left-col">
-                        <h1 class="nh-hero-heading">
+                        <h2 class="nh-hero-heading">
                            Welcome to<br>
                            Precise<span class="nh-text-orange">3DM</span>
-                        </h1>
+                        </h2>
 
                         <p class="nh-hero-desc">
                            Empowering Innovators Worldwide with Advanced 3D Scanning, Inspection &amp; Additive Manufacturing Solutions.
@@ -624,9 +624,9 @@
                         </div>
 
                         <!-- Main Title Logo Image -->
-                        <h1 class="nh-hero-title-logo-wrap">
+                        <h2 class="nh-hero-title-logo-wrap">
                            <img src="assets/images/home-new/einscan-trak-logo.png" alt="EinScan TRAK" class="nh-hero-title-logo nh-trak-title-logo">
-                        </h1>
+                        </h2>
 
                         <!-- Subheading & Tagline -->
                         <div class="nh-trak-subhead">
@@ -752,10 +752,10 @@
                         </div>
 
                         <!-- Main Title Logo Image & Wireless -->
-                        <h1 class="nh-hero-title-logo-wrap nh-freescan-title-wrap">
+                        <h2 class="nh-hero-title-logo-wrap nh-freescan-title-wrap">
                            <img src="assets/images/home-new/freescan-combo-plus-logo.png" alt="FREESCAN COMBO+" class="nh-hero-title-logo nh-freescan-title-logo">
                            <span class="nh-wireless-text">Wireless</span>
-                        </h1>
+                        </h2>
 
                         <!-- Subheading -->
                         <div class="nh-freescan-subhead">

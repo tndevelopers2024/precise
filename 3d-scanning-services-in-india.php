@@ -7,7 +7,7 @@
     <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <title>3D Scanning Services in India | Affordable Prices & Top-Quality Results</title>
-    <meta name="description" content="Discover 3D scanning services in India at unbeatable prices. Precise3DM offers top-quality 3D scanning and scanning services. Get accurate scans with cost-effective solutions. Contact us today!">
+    <meta name="description" content="Discover 3D scanning services in India at unbeatable prices. Precise3DM offers top-quality 3D scanning and scanning services. Get cost-effective scans">
     <meta name="keywords" content="End to end 3d scanning service, high precision 3d scanning for inspection and reverse engineering, Pan India 3D scanning centers ,best 3d scanning company. Get your part converted to 3d scan, 3d scanning in india ">
     <meta name="robots" content="index, follow" />
     <meta name="googlebot" content="index, follow">
@@ -17,12 +17,12 @@
     <meta name="twitter:card" content="Precise3dm">
     <meta name="twitter:site" content="@precise3d_m">
     <meta name="twitter:title" content="Precise3dm">
-    <meta name="twitter:description" content="3d scanning service in India, Get the contact number & address of nearby 3D scanning services companies in India for reverse engineering">
+    <meta name="twitter:description" content="Discover 3D scanning services in India at unbeatable prices. Precise3DM offers top-quality 3D scanning and scanning services. Get cost-effective scans">
     <meta property="og:type" content="3D Scanning" />
     <meta property="og:title" content="3D Scanning in india | 3D Scanning Service near me"/>
     <meta property="og:url" content="https://www.precise3dm.com/3d-scanning-services-in-india.php" />
     <meta property="og:image" content="https://www.precise3dm.com/assets/images/FreeCan UE7/FreeCan UE7/broucheue7/3D SCANNING SERVICE.png" />
-    <meta property="og:description" content="3d scanning service in India, Get the contact number & address of nearby 3D scanning services companies in India for reverse engineering" />
+    <meta property="og:description" content="Discover 3D scanning services in India at unbeatable prices. Precise3DM offers top-quality 3D scanning and scanning services. Get cost-effective scans" />
     <meta property="twitter:url" content="https://www.precise3dm.com/3d-scanning-services-in-india.php" />
     <link rel="canonical" href="https://www.precise3dm.com/3d-scanning-services-in-india.php"/>
     <!--bootstrap css-->

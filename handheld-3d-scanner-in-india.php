@@ -13,7 +13,7 @@ ini_set('max_execution_time', '-1');
     <meta name text-white="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Handheld 3D Scanner in India | Portable 3D Laser Scanner </title>
-    <meta name="description" content=" Explore Handheld 3D Scanner in India for accurate 3D scanning, inspection, reverse engineering, and quality control. Compare professional scanners and get expert guidance from Precise3DM.">
+    <meta name="description" content="Explore handheld 3D scanners in India for accurate 3D scanning, inspection, reverse engineering and quality control. Get expert guidance from Precise3DM.">
     <meta name="keywords" content=" freescanue7,freescanue11,freescanx7">
     <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -25,12 +25,12 @@ ini_set('max_execution_time', '-1');
     <meta name="twitter:card" content="Precise3dm" />
     <meta name="twitter:site" content="@precise3d_m" />
     <meta name="twitter:title" content="Precise3dm" />
-    <meta name="twitter:description" content="Handheld blue laser industrial 3D scanner, now book your demo & get the 3D laser handheld Scanners price in India" />
+    <meta name="twitter:description" content="Explore handheld 3D scanners in India for accurate 3D scanning, inspection, reverse engineering and quality control. Get expert guidance from Precise3DM." />
     <meta property="og:type" content="3D scanner" />
     <meta property="og:title" content="Handheld 3D scanner for scanning large objects in India  " />
     <meta property="og:url" content="https://www.precise3dm.com/handheld-3d-scanner-in-india.php" />
     <meta property="og:image" content="https://www.precise3dm.com/assets/images/FreeCan UE7/FreeCan UE7/broucheue7/Frame 6-min.jpg" />
-    <meta property="og:description" content="Handheld blue laser industrial 3D scanner, now book your demo & get the 3D laser handheld Scanners price in India" />
+    <meta property="og:description" content="Explore handheld 3D scanners in India for accurate 3D scanning, inspection, reverse engineering and quality control. Get expert guidance from Precise3DM." />
     <meta property="twitter:url" content="https://www.precise3dm.com/handheld-3d-scanner-in-india.php" />
     <link rel="canonical" href="https://www.precise3dm.com/handheld-3d-scanner-in-india.php"/>
     <!--bootstrap css-->

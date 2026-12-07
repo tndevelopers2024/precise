@@ -13,7 +13,7 @@ ini_set('max_execution_time', '-1');
     <meta name text-white="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Freescan ue7 / ue11 3D scanner price in india  | shining 3d </title>
-    <meta name="description" content="Freescan ue series is the blue laser industrial 3d scanner in india, Get specifications & price quote">
+    <meta name="description" content="Explore FreeScan UE Series blue laser industrial 3D scanners in India for high-accuracy 3D scanning. Get specifications and a price quote from Precise3DM.">
     <meta name="keywords" content= "freescan ue series, blue laser 3d scanner,industrial 3d scanner">
     <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -25,13 +25,13 @@ ini_set('max_execution_time', '-1');
     <meta name="twitter:card" content="Precise3dm" />
     <meta name="twitter:site" content="@precise3d_m" />
     <meta property="twitter:title" content="Freescan ue7 / ue11 3D scanner price in india | shining 3d"/>
-    <meta name="twitter:description" content="Freescan ue series is the blue laser industrial 3d scanner in india, Get specifications & price quote" />
+    <meta name="twitter:description" content="Explore FreeScan UE Series blue laser industrial 3D scanners in India for high-accuracy 3D scanning. Get specifications and a price quote from Precise3DM." />
     <meta property="og:type" content="3D Scanning" />
     <meta property="og:title" content="Handheld 3D scanner for scanning large objects in India Freescan" />
     <meta property="og:url" content="https://www.precise3dm.com/freescan-ue-series-3d-scanner-in-india.php" />
     <meta property="twitter:url" content="https://www.precise3dm.com/freescan-ue-series-3d-scanner-in-india.php" />
     <meta property="og:image" content="https://www.precise3dm.com/assets/images/solutionix c500/keyfeatures/freescanslide04.png" />
-    <meta property="og:description" content="Freescan ue series is the blue laser industrial 3d scanner in india, Get specifications & price quote" />
+    <meta property="og:description" content="Explore FreeScan UE Series blue laser industrial 3D scanners in India for high-accuracy 3D scanning. Get specifications and a price quote from Precise3DM." />
     <link rel="canonical" href="https://www.precise3dm.com/freescan-ue-series-3d-scanner-in-india.php"/>
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
     <!--bootstrap css-->

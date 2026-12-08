@@ -133,11 +133,11 @@
             <img src="assets/images/blog31/img5.png" alt="Live accuracy analyzer" class="content-img">
 
             <h2 class="sec-head">5. Powerful Live transfer function</h2>
-            <p>You can transfer parametric CAD models with the entire design history directly from Geomagic Design X into popular CAD modelling software such as Solidworks, Creo, Inventor, NX, Autodesk and a few more. Thus, output files of Goemagic Design X can be editable in your in-house CAD platform to create native files that precisely represent the scanned objects.</p>
+            <p>You can transfer parametric CAD models with the entire design history directly from Geomagic Design X into popular CAD modelling software such as Solidworks, Creo, Inventor, NX, Autodesk and a few more. Thus, output files of Geomagic Design X can be editable in your in-house CAD platform to create native files that precisely represent the scanned objects.</p>
             <img src="assets/images/blog31/img6.png" alt="Live transfer" class="content-img">
 
             <h2 class="sec-head">6. Hybrid modelling technic</h2>
-            <p>The 3D scans you are trying to create a cad from are neither prismatic in shape nor completely organic all the time. Sometimes they are the mixtures of prismatic and organic freeform structures as toys. Geomagic Design X has unique tools & workflow called hybrid modelling technic to revere engineer the hybrid shapes that demand the parametric features and NURBS patches in the same 3D model.</p>
+            <p>The 3D scans you are trying to create a cad from are neither prismatic in shape nor completely organic all the time. Sometimes they are the mixtures of prismatic and organic freeform structures as toys. Geomagic Design X has unique tools & workflow called hybrid modelling technic to reverse engineer the hybrid shapes that demand the parametric features and NURBS patches in the same 3D model.</p>
             <img src="assets/images/blog31/img7.jpeg" alt="Hybrid modelling" class="content-img">
 
             <h2 class="sec-head">7. Long-range laser scan to BIM, Scan to Factory</h2>

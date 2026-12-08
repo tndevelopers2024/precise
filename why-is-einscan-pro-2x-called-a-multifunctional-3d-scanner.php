@@ -183,7 +183,7 @@
                 <h3 class="sec-head">Book a demo for EinScan Pro 2x Multi-functional 3D Scanner</h3>
                 <p>Does the multi-functional advantage of Einscan Pro 2x 3D Scanner sound too good to be true? Schedule a demo with us now by clicking on the ‘Book Now’ button below and our executives will get in touch with you real soon.</p>
                 <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn-custom">Book a Free Demo</a>
-                <a href="#" class="btn-custom">Applications</a>
+                <a href="3d-applications.php" class="btn-custom">Applications</a>
             </div>
 
             <div class="text-center mb-5">

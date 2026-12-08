@@ -123,7 +123,7 @@
             <p>In the Automotive industry, There are different types of 3D scanners used to 3D scan entire vehicles, parts, assemblies, and the list goes on. The 3D scanner works by capturing data from a physical object’s surface to describe its shape accurately, digitally, and three-dimensional. high-quality 3D scan data is generated from the 3d scanner. The resulting 3d scan measurement data enables faster, more accessible digital analysis and inspection in a visual, in-depth reporting method. 3D scanned output is used as a reference to develop CAD using Digital reverse engineering technics to replicate parts.</p>
 
             <div class="text-center mb-5">
-                <a href="#" class="btn-custom">Explore Automotive Benchmarking</a>
+                <a href="automotive-benchmarking-services-in-india.php" class="btn-custom">Explore Automotive Benchmarking</a>
             </div>
 
             <h2 class="sec-head">1. Component Restoration</h2>
@@ -145,7 +145,7 @@
             </div>
 
             <div class="text-center mb-5">
-                <a href="#" class="btn-custom">Explore 3D Scanning Services</a>
+                <a href="3d-scanning-services-in-india.php" class="btn-custom">Explore 3D Scanning Services</a>
             </div>
 
             <h2 class="sec-head">3. Manufacturing of Automotive Accessories</h2>
@@ -155,7 +155,7 @@
             </div>
 
             <div class="text-center mb-5">
-                <a href="#" class="btn-custom">Explore 3D Scanners</a>
+                <a href="3d-scanners-in-india.php" class="btn-custom">Explore 3D Scanners</a>
             </div>
 
             <h2 class="sec-head">4. Augment Clay Modelling to inspire Automotive Designing</h2>
@@ -182,7 +182,7 @@
                     <li>We can provide an automotive benchmarking service</li>
                 </ul>
                 <div class="text-center">
-                    <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn-custom mt-3">Click Here to Explore</a>
+                    <a href="scanning-solution-form.php" class="btn-custom mt-3">Click Here to Explore</a>
                 </div>
             </div>
 

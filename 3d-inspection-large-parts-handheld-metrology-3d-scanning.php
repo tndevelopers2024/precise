@@ -122,7 +122,7 @@
             <p>The customer uses a tactile measurement system to measure large-sized and heavy-weighted casting parts for the quality control process but left other details untested because the casting component is hard to move. We cannot go for an optical structured scanner or CMM because it is time-consuming. The quality measurements of parts cannot be effectively controlled, leading to considerable deviations in harsh environments.</p>
 
             <h2 class="sec-head">Solution:</h2>
-            <p>Thanks to an industrial 3D handheld laser Scanner that offers simplistic and unparalleled 3d scanning of large-sized components, it captures all details of the components effectively. It is nothing but PRECISE3DM’s handheld metrology 3D scanning solution from <strong>shining3D Freescan UE 7</strong> 3D scanner, a perfect option for large-sized casting parts.</p>
+            <p>Thanks to an industrial 3D handheld laser Scanner that offers simplistic and unparalleled 3d scanning of large-sized components, it captures all details of the components effectively. It is nothing but PRECISE3DM’s handheld metrology 3D scanning solution from <strong style="font-family: 'Inter', sans-serif;">Shining3D Freescan UE 7</strong> 3D scanner, a perfect option for large-sized casting parts.</p>
             <p>It’s a metrology-grade certified handheld portable type laser scanner. It features a flexible and convenient scanning mode to scan large measurement objects with complex shapes. The accuracy ranges up to 0.03mm. Geomagic control X comprehensive 3D inspection and digital measurement software helps to extract any advanced measurement on a 3D scanned file.</p>
 
             <h2 class="sec-head">3D Scanning & 3D inspection Workflow:</h2>
@@ -151,7 +151,7 @@
             <p>FreeScan X7 is considered the best scanner for scanning large parts. It is used in metrological inspection for its adaptability and quick response. The whole scanning is done within 15 minutes.</p>
 
             <div class="text-center mt-5 mb-5">
-                <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn-custom">Click Here to Get Quote</a>
+                <a href="scanning-solution-form.php" class="btn-custom">Click Here to Get Quote</a>
             </div>
 
             <div class="text-center mb-5">

@@ -237,7 +237,7 @@
                 <div class="col-lg-5">
                     <!-- About Author -->
                     <div class="side-card author-card">
-                        <h3 class="side-card-title">About the Authour</h3>
+                        <h3 class="side-card-title">About the Author</h3>
                         <div class="author-info">
                             <img src="assets/images/einstar-vega-education/singaraj.png" alt="Singaraj Maharajan" class="author-img">
                             <div class="author-details">
@@ -271,7 +271,7 @@
                         <ul class="features-list">
                             <li><i class="fa-solid fa-headset"></i> Instant and live online support</li>
                             <li><i class="fa-solid fa-graduation-cap"></i> On-site training on demand</li>
-                            <li><i class="fa-solid fa-shield-halved"></i> Piece of Mind warranty</li>
+                            <li><i class="fa-solid fa-shield-halved"></i> Peace of Mind warranty</li>
                         </ul>
                     </div>
                     

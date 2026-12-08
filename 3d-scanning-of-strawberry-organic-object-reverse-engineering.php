@@ -116,7 +116,7 @@
             </div>
 
             <p class="lead font-weight-bold">Be prepared to get hungry after reading this blog!</p>
-            <p>This is an honest and inspiring story about an organic object with a complicated surface topology getting scanned. In recent times, 3D scanning barges into the food industry and we are tiring to bring every organic object to this realism. Let’s look into the challenges and solutions in 3D scanning a strawberry.</p>
+            <p>This is an honest and inspiring story about an organic object with a complicated surface topology getting scanned. In recent times, 3D scanning barges into the food industry and we are trying to bring every organic object to this realism. Let’s look into the challenges and solutions in 3D scanning a strawberry.</p>
 
             <h2 class="sec-head">Challenge:</h2>
             <p><strong>Can you extract the details from the fruit and convert it to chocolate?</strong></p>
@@ -129,7 +129,7 @@
             <h2 class="sec-head">Workflow process:</h2>
             <p>Our ultimate aim is to take the strawberry, scan it and prepare the mold cavity of the outer layer of the fruit. You can pour the chocolate into the mold and get the strawberry-shaped chocolate. We used Einscan SP 3D Scanner for this as it uses white light as a light source and it’s harmless.</p>
             <ul>
-                <li>Our team selected a box of strawberry and isolated one of the nest strawberries from the box</li>
+                <li>Our team selected a box of strawberry and isolated one of the best strawberries from the box</li>
                 <li>Using Einscan SP Scanner we scanned the exocarp (outer layer) of the strawberry.</li>
                 <li>The time needed for the 360 deg auto scan is 1 min.</li>
                 <li>After the scanning process, the mold should be created. For that surface of the strawberry should be in solid form</li>
@@ -140,19 +140,19 @@
             </ul>
 
             <div class="text-center mt-5 mb-5">
-                <a href="#" class="btn-custom">Explore 3d Scanning Services</a>
+                <a href="3d-scanning-services-in-india.php" class="btn-custom">Explore 3d Scanning Services</a>
             </div>
 
             <h2 class="sec-head">Hardware used:</h2>
             <p>Einscan SP offers an upgraded function to deliver highly accurate data easily and quickly making it perfect for reverse design, animation, archiving, heritage preservation, CG& VR, etc.</p>
             <div class="text-center mb-5">
-                <a href="#" class="btn-custom">Explore 3d Scanner</a>
+                <a href="3d-scanners-in-india.php" class="btn-custom">Explore 3d Scanner</a>
             </div>
 
             <h2 class="sec-head">Software used:</h2>
             <p><strong>Geomagic Design X</strong>, the industry’s most comprehensive reverse engineering software, combines history-based CAD with 3D scan data processing so you can create feature-based, editable solid models compatible with your existing CAD software.</p>
             <div class="text-center mb-5">
-                <a href="#" class="btn-custom">Explore Geomagic Design X</a>
+                <a href="reverse-engineering-geomagic-design-x.php" class="btn-custom">Explore Geomagic Design X</a>
             </div>
 
             <h2 class="sec-head">Results:</h2>

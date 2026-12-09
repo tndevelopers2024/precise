@@ -306,7 +306,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div class="last-card">
                             <img src="assets/images/blog-three/img11.png" alt="">
                             <div class="card-text">
-                                <p><span>◉</span>Piece of Mind warranty</p>
+                                <p><span>◉</span>Peace of Mind warranty</p>
                             </div>
                         </div>
                     </div>

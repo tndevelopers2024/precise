@@ -120,13 +120,13 @@
 
                 <!-- Reason 1: Gold Partner -->
                 <div class="reason-card mt-5">
-                    <h2 class="sec-head">Authorised reseller and Golder partner FOR Oqton</h2>
+                    <h2 class="sec-head">Authorised reseller and Golden partner FOR Oqton</h2>
                     <div class="row align-items-center">
                         <div class="col-md-3 text-center mb-3 mb-md-0">
                             <img src="assets/images/blog19/img2.png" class="img-fluid rounded shadow-sm" style="max-width: 180px;" alt="Gold Partner Badge">
                         </div>
                         <div class="col-md-9">
-                            <p><strong>Golden Partner:</strong> We Precise3DM, are a direct and authorised reseller and Golder partner for 3D SYSTEMS Geomagic software developed by Oqton. We have been promoting 3D Systems Geomagic software in India since 2015.</p>
+                            <p><strong>Golden Partner:</strong> We Precise3DM, are a direct and authorised reseller and Golden partner for 3D SYSTEMS Geomagic software developed by Oqton. We have been promoting 3D Systems Geomagic software in India since 2015.</p>
                         </div>
                     </div>
                 </div>
@@ -228,7 +228,7 @@
                     <div class="last-card">
                         <img src="assets/images/blog-three/img11.png" alt="Warranty">
                         <div class="card-text">
-                            <p><span>◉</span>Piece of Mind warranty</p>
+                            <p><span>◉</span>Peace of Mind warranty</p>
                         </div>
                     </div>
                 </div>

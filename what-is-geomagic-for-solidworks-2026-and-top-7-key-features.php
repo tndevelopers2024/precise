@@ -197,7 +197,7 @@
         <div class="container">
             <div class="partner-box">
                 <p>We Precise3DM is a gold partner of Oqton Products, authorized to sell support end customers who want to procure Geomagic FOR SOLIDWORKS software in India – do contact us at  for the live demo & Free benchmarking for your 3D scans</p>
-                <a href="contact-us.php" class="btn custom-btn mt-3" style="background: #234057; color: #fff; padding: 12px 25px; border-radius: 8px; text-decoration: none; display: inline-block;">Request a Live Demo</a>
+                <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn custom-btn mt-3" style="background: #234057; color: #fff; padding: 12px 25px; border-radius: 8px; text-decoration: none; display: inline-block;">Request a Live Demo</a>
             </div>
         </div>
     </section>

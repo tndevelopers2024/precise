@@ -487,7 +487,7 @@
             <div class="why-box">
               <img src="assets/images/einstar-2/why-box3.png" alt="">
               <div class="why-box-content">
-                <p class="text-center"><span>⦿ </span>Piece of Mind warranty</p>
+                <p class="text-center"><span>⦿ </span>Peace of Mind warranty</p>
               </div>
             </div>
           </div>

@@ -217,7 +217,7 @@
             <img src="assets/images/blog29/img12.png" alt="NVH Testing" class="content-img">
 
             <h2 class="sec-head" style="margin-top:60px;">Cross Members tear down</h2>
-            <p>This step celebrated the tear down of cross members into Individual parts, once the BIW scanning with cross Members is completed.</p>
+            <p>This step covers the tear down of cross members into Individual parts, once the BIW scanning with cross Members is completed.</p>
             <p>Removing each part is done very carefully and plenty of details are documented like Weight, thickness, type of weld (spot weld(2T & 3T), laser weld, arc weld and plug weld).</p>
             
             <div class="row">
@@ -263,7 +263,7 @@
 
             <h2 class="sec-head" style="margin-top:60px;">Material Testing</h2>
             <p>In order to obtain chemical composition of the both BIW and cross members parts Material testing is done. Spectrometer is to identify the right chemical composition of the parts.</p>
-            <p>After determining the chemical composition of the parts, Segregation of each part grade wise is done using Total Materia.</p>
+            <p>After determining the chemical composition of the parts, Segregation of each part grade wise is done using Total Material.</p>
             <p>We found there were 30+ grades while material Testing.</p>
 
             <h2 class="sec-head" style="margin-top:60px;">Tensile Testing</h2>

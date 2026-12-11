@@ -8,8 +8,26 @@ $meta_description = "When CAD data is unavailable, Scan-to-Scan Inspection compa
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= $page_title ?></title>
-    <meta name="description" content="<?= $meta_description ?>">
+<title>Scan-to-Scan Inspection & Analysis Services | Precise3DM</title>
+<meta name="title" content="Scan-to-Scan Inspection & Analysis Services | Precise3DM"/>
+<meta name="description" content="Precise3DM offers scan-to-scan inspection services for deformation analysis, wear detection, shape comparison and accurate dimensional measurement"/>
+
+ <meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.precise3dm.com/scan-to-scan-inspection.php" />
+<meta property="og:title" content="Scan-to-Scan Inspection & Analysis Services | Precise3DM" />
+<meta property="og:description" content="Precise3DM offers scan-to-scan inspection services for deformation analysis, wear detection, shape comparison and accurate dimensional measurement" />
+<meta property="og:image" content="https://www.precise3dm.com/assets/images/scan-to-scan-inpsection/what-1.png" />
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+ 
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:url" content="https://www.precise3dm.com/scan-to-scan-inspection.php" />
+<meta property="twitter:title" content="Scan-to-Scan Inspection & Analysis Services | Precise3DM" />
+<meta property="twitter:description" content="Precise3DM offers scan-to-scan inspection services for deformation analysis, wear detection, shape comparison and accurate dimensional measurement" />
+<meta property="twitter:image" content="https://www.precise3dm.com/assets/images/scan-to-scan-inpsection/what-1.png"/>
+ 
+<link rel="canonical" href="https://www.precise3dm.com/scan-to-scan-inspection.php">
+<meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap.css">

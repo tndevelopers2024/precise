@@ -4,27 +4,53 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
 ?>
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo $page_title; ?></title>
-    <meta name="title" content="<?php echo $page_title; ?>"/>
-    <meta name="description" content="<?php echo $meta_description; ?>"/>
-    
+    <title>Class A Surfacing Services in India | Precise3DM</title>
+    <meta name="title" content="Class A Surfacing Services in India | Precise3DM" />
+    <meta name="description"
+        content="Precise3DM offers Class A surfacing services, automotive surface modeling, scan-to-Class A conversion and precision reverse engineering in India" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.precise3dm.com/class-a-surfaces-application.php" />
+    <meta property="og:title" content="Class A Surfacing Services in India | Precise3DM" />
+    <meta property="og:description"
+        content="Precise3DM offers Class A surfacing services, automotive surface modeling, scan-to-Class A conversion and precision reverse engineering in India" />
+    <meta property="og:image"
+        content="https://www.precise3dm.com/assets/images/class-a-surfaces-application/casa-hero-right-img.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.precise3dm.com/class-a-surfaces-application.php" />
+    <meta property="twitter:title" content="Class A Surfacing Services in India | Precise3DM" />
+    <meta property="twitter:description"
+        content="Precise3DM offers Class A surfacing services, automotive surface modeling, scan-to-Class A conversion and precision reverse engineering in India" />
+    <meta property="twitter:image"
+        content="https://www.precise3dm.com/assets/images/class-a-surfaces-application/casa-hero-right-img.png" />
+
+    <link rel="canonical" href="https://www.precise3dm.com/class-a-surfaces-application.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
+
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
-    
+
     <!-- font awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-       
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
     <!--custom css-->
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="assets/css/index.css">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
-    
+
     <!-- page specific css -->
     <link rel="stylesheet" href="assets/css/class-a-surfaces-application.css?v=1.0">
 </head>
+
 <body>
     <!-- header start -->
     <?php include('includes/header.php'); ?>
@@ -35,19 +61,19 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
         <div class="casa-hero-bg-overlay"></div>
         <div class="casa-container">
             <div class="casa-hero-content">
-                
+
                 <!-- Mobile / Tab Only Contact Info has been moved below Email Us -->
 
                 <!-- Left Details -->
                 <div class="casa-hero-left">
                     <div class="casa-hero-badge">ADVANCED DIGITAL SURFACE ENGINEERING</div>
-                    
+
                     <h1 class="casa-hero-title">
                         Transform Ideas and 3D<br>
                         Scan Data into <span class="text-orange">Production-</span><br>
                         <span class="text-orange">Ready Class-A Surfaces</span>
                     </h1>
-                    
+
                     <p class="casa-hero-desc">
                         End-to-end Class-A surfacing services using scan<br>
                         data, CAD, or concept inputs delivering precision,<br>
@@ -55,8 +81,10 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                     </p>
 
                     <div class="casa-hero-buttons">
-                        <a href="https://us02web.zoom.us/j/5903189768?pwd=T3VucDArMUY1NGxNRU1NMnJMYnVuQT09" class="btn btn-casa-orange">Discuss Your Class-A Project</a>
-                        <a href="Get-3d-scan-service-quote.php" class="btn btn-casa-outline">Request a Technical Evaluation</a>
+                        <a href="https://us02web.zoom.us/j/5903189768?pwd=T3VucDArMUY1NGxNRU1NMnJMYnVuQT09"
+                            class="btn btn-casa-orange">Discuss Your Class-A Project</a>
+                        <a href="Get-3d-scan-service-quote.php" class="btn btn-casa-outline">Request a Technical
+                            Evaluation</a>
                     </div>
 
                     <div class="casa-email-contact">
@@ -66,7 +94,8 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                         <div class="casa-contact-info">
                             <div class="casa-contact-label">Email Us</div>
                             <div class="casa-contact-numbers">
-                                <a href="mailto:sm@precise3dm.com">sm@precise3dm.com</a> <span class="divider">|</span> <a href="mailto:sales@precise3dm.com">sales@precise3dm.com</a>
+                                <a href="mailto:sm@precise3dm.com">sm@precise3dm.com</a> <span class="divider">|</span>
+                                <a href="mailto:sales@precise3dm.com">sales@precise3dm.com</a>
                             </div>
                         </div>
                     </div>
@@ -79,16 +108,17 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                         <div class="casa-contact-info">
                             <div class="casa-contact-label">Call us now</div>
                             <div class="casa-contact-numbers">
-                                <a href="tel:+919840478347">+91 98404 78347</a> <span class="divider">|</span> <a href="tel:+916374406179">+91 63744 06179</a>
+                                <a href="tel:+919840478347">+91 98404 78347</a> <span class="divider">|</span> <a
+                                    href="tel:+916374406179">+91 63744 06179</a>
                             </div>
                         </div>
                     </div>
 
                 </div>
-                
+
                 <!-- Right Image -->
                 <div class="casa-hero-right">
-                    
+
                     <!-- Desktop Only Top Contact (Undisturbed) -->
                     <div class="casa-hero-top-contact d-none d-lg-flex">
                         <div class="casa-contact-icon">
@@ -97,13 +127,15 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                         <div class="casa-contact-info">
                             <div class="casa-contact-label">Call us now</div>
                             <div class="casa-contact-numbers">
-                                <a href="tel:+919840478347">+91 98404 78347</a> <span class="divider">|</span> <a href="tel:+916374406179">+91 63744 06179</a>
+                                <a href="tel:+919840478347">+91 98404 78347</a> <span class="divider">|</span> <a
+                                    href="tel:+916374406179">+91 63744 06179</a>
                             </div>
                         </div>
                     </div>
-                    
-                    <img src="assets/images/class-a-surfaces-application/casa-hero-right-img.png" alt="Class-A Surfaces Iterations" class="casa-hero-main-img">
-                    
+
+                    <img src="assets/images/class-a-surfaces-application/casa-hero-right-img.png"
+                        alt="Class-A Surfaces Iterations" class="casa-hero-main-img">
+
                     <!-- <div class="casa-hero-img-labels">
                         <div class="casa-img-label">Physical<br>Component</div>
                         <div class="casa-img-label">Point<br>Cloud Scan</div>
@@ -122,47 +154,53 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
         <div class="casa-container">
             <div class="casa-stats-grid">
                 <div class="casa-stat-item">
-                    <img src="assets/images/class-a-surfaces-application/casa-sb-img1.png" alt="Years of Expertise" class="casa-stat-icon">
+                    <img src="assets/images/class-a-surfaces-application/casa-sb-img1.png" alt="Years of Expertise"
+                        class="casa-stat-icon">
                     <div class="casa-stat-text">
                         <div class="casa-stat-val">10+</div>
                         <div class="casa-stat-label">Years of Expertise</div>
                     </div>
                 </div>
-                
+
                 <div class="casa-stat-item">
-                    <img src="assets/images/class-a-surfaces-application/casa-sb-img2.png" alt="Projects Delivered" class="casa-stat-icon">
+                    <img src="assets/images/class-a-surfaces-application/casa-sb-img2.png" alt="Projects Delivered"
+                        class="casa-stat-icon">
                     <div class="casa-stat-text">
                         <div class="casa-stat-val">1200+</div>
                         <div class="casa-stat-label">Projects Delivered</div>
                     </div>
                 </div>
-                
+
                 <div class="casa-stat-item">
-                    <img src="assets/images/class-a-surfaces-application/casa-sb-img3.png" alt="Surfaces Modelled" class="casa-stat-icon">
+                    <img src="assets/images/class-a-surfaces-application/casa-sb-img3.png" alt="Surfaces Modelled"
+                        class="casa-stat-icon">
                     <div class="casa-stat-text">
                         <div class="casa-stat-val">500M+</div>
                         <div class="casa-stat-label">Surfaces Modelled</div>
                     </div>
                 </div>
-                
+
                 <div class="casa-stat-item">
-                    <img src="assets/images/class-a-surfaces-application/casa-sb-img4.png" alt="Global Clients" class="casa-stat-icon">
+                    <img src="assets/images/class-a-surfaces-application/casa-sb-img4.png" alt="Global Clients"
+                        class="casa-stat-icon">
                     <div class="casa-stat-text">
                         <div class="casa-stat-val">50+</div>
                         <div class="casa-stat-label">Global Clients</div>
                     </div>
                 </div>
-                
+
                 <div class="casa-stat-item">
-                    <img src="assets/images/class-a-surfaces-application/casa-sb-img5.png" alt="Engineering Support" class="casa-stat-icon">
+                    <img src="assets/images/class-a-surfaces-application/casa-sb-img5.png" alt="Engineering Support"
+                        class="casa-stat-icon">
                     <div class="casa-stat-text">
                         <div class="casa-stat-val">24/7</div>
                         <div class="casa-stat-label">Engineering Support</div>
                     </div>
                 </div>
-                
+
                 <div class="casa-stat-item">
-                    <img src="assets/images/class-a-surfaces-application/casa-sb-img6.png" alt="NDA Protected" class="casa-stat-icon">
+                    <img src="assets/images/class-a-surfaces-application/casa-sb-img6.png" alt="NDA Protected"
+                        class="casa-stat-icon">
                     <div class="casa-stat-text">
                         <div class="casa-stat-val">100%</div>
                         <div class="casa-stat-label">NDA Protected</div>
@@ -179,31 +217,37 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                 <!-- Left Content -->
                 <div class="col-lg-4 col-md-12 mb-5 mb-lg-0">
                     <h2 class="casa-ctfs-title">
-                        Complete Class-A Surfacing Support from <span class="text-orange">Concept to Final Surface</span>
+                        Complete Class-A Surfacing Support from <span class="text-orange">Concept to Final
+                            Surface</span>
                     </h2>
                     <p class="casa-ctfs-desc">
-                        We combine advanced scanning, Alias expertise, and rigorous validation to craft surfaces that look stunning and build flawlessly.
+                        We combine advanced scanning, Alias expertise, and rigorous validation to craft surfaces that
+                        look stunning and build flawlessly.
                     </p>
                 </div>
-                
+
                 <!-- Center Image -->
                 <div class="col-lg-5 col-md-12 mb-5 mb-lg-0 text-center">
-                    <img src="assets/images/class-a-surfaces-application/ctfs-center-img.png" alt="Concept to Final Surface" class="casa-ctfs-main-img">
+                    <img src="assets/images/class-a-surfaces-application/ctfs-center-img.png"
+                        alt="Concept to Final Surface" class="casa-ctfs-main-img">
                 </div>
-                
+
                 <!-- Right Features -->
                 <div class="col-lg-3 col-md-12">
                     <div class="casa-ctfs-features">
                         <div class="casa-ctfs-feature-item">
-                            <img src="assets/images/class-a-surfaces-application/ctfs-right-img1.png" alt="Precise Control Over Form">
+                            <img src="assets/images/class-a-surfaces-application/ctfs-right-img1.png"
+                                alt="Precise Control Over Form">
                             <span>Precise Control Over Form</span>
                         </div>
                         <div class="casa-ctfs-feature-item">
-                            <img src="assets/images/class-a-surfaces-application/ctfs-right-img2.png" alt="Continuous G2 Quality">
+                            <img src="assets/images/class-a-surfaces-application/ctfs-right-img2.png"
+                                alt="Continuous G2 Quality">
                             <span>Continuous G2 Quality</span>
                         </div>
                         <div class="casa-ctfs-feature-item">
-                            <img src="assets/images/class-a-surfaces-application/ctfs-right-img3.png" alt="Production Ready Output">
+                            <img src="assets/images/class-a-surfaces-application/ctfs-right-img3.png"
+                                alt="Production Ready Output">
                             <span>Production Ready Output</span>
                         </div>
                     </div>
@@ -216,24 +260,26 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
     <section class="casa-wfc-section">
         <div class="casa-container">
             <h2 class="casa-section-title text-center mb-5">How the Workflows Connect</h2>
-            
+
             <div class="row">
                 <!-- Card 1 -->
                 <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
                     <div class="casa-wfc-card">
                         <div class="casa-wfc-img-wrap">
-                            <img src="assets/images/class-a-surfaces-application/wfc-img1.png" alt="Class-A Surface Development">
+                            <img src="assets/images/class-a-surfaces-application/wfc-img1.png"
+                                alt="Class-A Surface Development">
                         </div>
                         <h4 class="casa-wfc-card-title">Class-A Surface<br>Development</h4>
                         <p class="casa-wfc-card-text">End-to-end surfacing from concept to production-ready Class-A.</p>
                     </div>
                 </div>
-                
+
                 <!-- Card 2 -->
                 <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
                     <div class="casa-wfc-card">
                         <div class="casa-wfc-img-wrap">
-                            <img src="assets/images/class-a-surfaces-application/wfc-img2.png" alt="Scan Data to Class-A">
+                            <img src="assets/images/class-a-surfaces-application/wfc-img2.png"
+                                alt="Scan Data to Class-A">
                         </div>
                         <h4 class="casa-wfc-card-title">Scan Data to<br>Class-A</h4>
                         <p class="casa-wfc-card-text">Convert scan data or mesh into accurate, build-ready surfaces.</p>
@@ -244,7 +290,8 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                 <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
                     <div class="casa-wfc-card">
                         <div class="casa-wfc-img-wrap">
-                            <img src="assets/images/class-a-surfaces-application/wfc-img3.png" alt="Surfaces from Scratch">
+                            <img src="assets/images/class-a-surfaces-application/wfc-img3.png"
+                                alt="Surfaces from Scratch">
                         </div>
                         <h4 class="casa-wfc-card-title">Surfaces from<br>Scratch</h4>
                         <p class="casa-wfc-card-text">Create surfaces from blueprints, sketches, or package data.</p>
@@ -269,7 +316,8 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                             <img src="assets/images/class-a-surfaces-application/wfc-img5.png" alt="Surface Refinement">
                         </div>
                         <h4 class="casa-wfc-card-title">Surface<br>Refinement</h4>
-                        <p class="casa-wfc-card-text">Improve existing surfaces for continuity, quality, and manufacturability.</p>
+                        <p class="casa-wfc-card-text">Improve existing surfaces for continuity, quality, and
+                            manufacturability.</p>
                     </div>
                 </div>
 
@@ -277,7 +325,8 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                 <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
                     <div class="casa-wfc-card">
                         <div class="casa-wfc-img-wrap">
-                            <img src="assets/images/class-a-surfaces-application/wfc-img6.png" alt="Visualization Support">
+                            <img src="assets/images/class-a-surfaces-application/wfc-img6.png"
+                                alt="Visualization Support">
                         </div>
                         <h4 class="casa-wfc-card-title">Visualization<br>Support</h4>
                         <p class="casa-wfc-card-text">High-quality renders and presentations for design reviews.</p>
@@ -293,23 +342,25 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
             <h2 class="casa-section-title text-center text-white mb-5">
                 Scan-to-Class-A <span class="text-orange">Transformation Workflow</span>
             </h2>
-            
+
             <div class="row mb-5">
                 <!-- Card 1 -->
                 <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
                     <div class="casa-twf-card">
                         <div class="casa-twf-img-wrap">
-                            <img src="assets/images/class-a-surfaces-application/twf-img1.png" alt="Physical Part Capture">
+                            <img src="assets/images/class-a-surfaces-application/twf-img1.png"
+                                alt="Physical Part Capture">
                         </div>
                         <h4 class="casa-twf-card-title">Physical Part<br>Capture</h4>
                     </div>
                 </div>
-                
+
                 <!-- Card 2 -->
                 <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
                     <div class="casa-twf-card">
                         <div class="casa-twf-img-wrap">
-                            <img src="assets/images/class-a-surfaces-application/twf-img2.png" alt="3D Scan Acquisition">
+                            <img src="assets/images/class-a-surfaces-application/twf-img2.png"
+                                alt="3D Scan Acquisition">
                         </div>
                         <h4 class="casa-twf-card-title">3D Scan<br>Acquisition</h4>
                     </div>
@@ -319,7 +370,8 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                 <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
                     <div class="casa-twf-card">
                         <div class="casa-twf-img-wrap">
-                            <img src="assets/images/class-a-surfaces-application/twf-img3.png" alt="Mesh Processing & Cleanup">
+                            <img src="assets/images/class-a-surfaces-application/twf-img3.png"
+                                alt="Mesh Processing & Cleanup">
                         </div>
                         <h4 class="casa-twf-card-title">Mesh Processing &<br>Cleanup</h4>
                     </div>
@@ -329,7 +381,8 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                 <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
                     <div class="casa-twf-card">
                         <div class="casa-twf-img-wrap">
-                            <img src="assets/images/class-a-surfaces-application/twf-img4.png" alt="Curve Network Creation">
+                            <img src="assets/images/class-a-surfaces-application/twf-img4.png"
+                                alt="Curve Network Creation">
                         </div>
                         <h4 class="casa-twf-card-title">Curve Network<br>Creation</h4>
                     </div>
@@ -339,7 +392,8 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                 <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
                     <div class="casa-twf-card">
                         <div class="casa-twf-img-wrap">
-                            <img src="assets/images/class-a-surfaces-application/twf-img5.png" alt="NURBS Surface Development">
+                            <img src="assets/images/class-a-surfaces-application/twf-img5.png"
+                                alt="NURBS Surface Development">
                         </div>
                         <h4 class="casa-twf-card-title">NURBS Surface<br>Development</h4>
                     </div>
@@ -349,7 +403,8 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                 <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
                     <div class="casa-twf-card">
                         <div class="casa-twf-img-wrap">
-                            <img src="assets/images/class-a-surfaces-application/twf-img6.png" alt="Validated Class-A Surface">
+                            <img src="assets/images/class-a-surfaces-application/twf-img6.png"
+                                alt="Validated Class-A Surface">
                         </div>
                         <h4 class="casa-twf-card-title">Validated Class-<br>A Surface</h4>
                     </div>
@@ -357,7 +412,8 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
             </div>
 
             <div class="text-center">
-                <a href="scanning-solution-form.php" class="btn btn-casa-orange px-5 py-3" style="font-size: 1.15rem;">Submit Scan Data for Evaluation</a>
+                <a href="scanning-solution-form.php" class="btn btn-casa-orange px-5 py-3"
+                    style="font-size: 1.15rem;">Submit Scan Data for Evaluation</a>
             </div>
         </div>
     </section>
@@ -368,7 +424,7 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
             <h2 class="casa-section-title text-center mb-5">
                 Surface Quality That <span class="text-orange">Defines the Product</span>
             </h2>
-            
+
             <div class="casa-dtp-grid">
                 <!-- Card 1 -->
                 <div class="casa-dtp-card">
@@ -380,7 +436,7 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                         <p class="casa-dtp-text">Beautiful reflections that follow the design intent.</p>
                     </div>
                 </div>
-                
+
                 <!-- Card 2 -->
                 <div class="casa-dtp-card">
                     <div class="casa-dtp-icon">
@@ -406,7 +462,8 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                 <!-- Card 4 -->
                 <div class="casa-dtp-card">
                     <div class="casa-dtp-icon">
-                        <img src="assets/images/class-a-surfaces-application/dtp-img.png" alt="Engineering Compatibility">
+                        <img src="assets/images/class-a-surfaces-application/dtp-img.png"
+                            alt="Engineering Compatibility">
                     </div>
                     <div class="casa-dtp-content">
                         <h4 class="casa-dtp-title">Engineering<br>Compatibility</h4>
@@ -438,7 +495,7 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                         <h2 class="casa-cc-title">
                             Continuity <span class="text-orange">Comparison</span>
                         </h2>
-                        
+
                         <div class="casa-cc-legend">
                             <div class="casa-legend-item">
                                 <div class="casa-legend-icon">
@@ -460,10 +517,11 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                             </div>
                         </div>
                     </div>
-                    
+
                     <!-- Right Image -->
                     <div class="col-lg-8 col-md-12 text-center">
-                        <img src="assets/images/class-a-surfaces-application/cc-right-img.png" class="img-fluid" alt="Continuity Comparison G0 G1 G2">
+                        <img src="assets/images/class-a-surfaces-application/cc-right-img.png" class="img-fluid"
+                            alt="Continuity Comparison G0 G1 G2">
                     </div>
                 </div>
             </div>
@@ -474,7 +532,7 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
     <section class="casa-9step-section">
         <div class="casa-container">
             <h2 class="casa-section-title text-center mb-5">Our 9-Step Class-A Surface Development Workflow</h2>
-            
+
             <div class="casa-9step-row">
                 <!-- Step 1 -->
                 <div class="casa-9step-card">
@@ -563,7 +621,8 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                 <!-- Left Text Block -->
                 <div class="col-lg-3 mb-5 mb-lg-0">
                     <h2 class="casa-esf-title">Every Surface Is<br>Analysed not<br>Merely Modelled</h2>
-                    <p class="casa-esf-text">We validate every surface with industry-standard tools to ensure flawless quality.</p>
+                    <p class="casa-esf-text">We validate every surface with industry-standard tools to ensure flawless
+                        quality.</p>
                 </div>
 
                 <!-- Right Elements Grid -->
@@ -573,19 +632,22 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                         <div class="casa-esf-col">
                             <div class="casa-esf-card">
                                 <div class="casa-esf-icon">
-                                    <img src="assets/images/class-a-surfaces-application/esf-img1.png" alt="Zebra Analysis">
+                                    <img src="assets/images/class-a-surfaces-application/esf-img1.png"
+                                        alt="Zebra Analysis">
                                 </div>
                                 <span>Zebra Analysis</span>
                             </div>
                             <div class="casa-esf-card">
                                 <div class="casa-esf-icon">
-                                    <img src="assets/images/class-a-surfaces-application/esf-img2.png" alt="Reflection Lines">
+                                    <img src="assets/images/class-a-surfaces-application/esf-img2.png"
+                                        alt="Reflection Lines">
                                 </div>
                                 <span>Reflection Lines</span>
                             </div>
                             <div class="casa-esf-card">
                                 <div class="casa-esf-icon">
-                                    <img src="assets/images/class-a-surfaces-application/esf-img3.png" alt="Curvature Comb">
+                                    <img src="assets/images/class-a-surfaces-application/esf-img3.png"
+                                        alt="Curvature Comb">
                                 </div>
                                 <span>Curvature Comb</span>
                             </div>
@@ -593,26 +655,30 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
 
                         <!-- Center Large Image -->
                         <div class="casa-esf-center">
-                            <img src="assets/images/class-a-surfaces-application/esf-img4.png" class="img-fluid" alt="Flawless Quality Preview">
+                            <img src="assets/images/class-a-surfaces-application/esf-img4.png" class="img-fluid"
+                                alt="Flawless Quality Preview">
                         </div>
 
                         <!-- Right Stack of Cards -->
                         <div class="casa-esf-col">
                             <div class="casa-esf-card">
                                 <div class="casa-esf-icon">
-                                    <img src="assets/images/class-a-surfaces-application/esf-img5.png" alt="Gaussian Curvature">
+                                    <img src="assets/images/class-a-surfaces-application/esf-img5.png"
+                                        alt="Gaussian Curvature">
                                 </div>
                                 <span>Gaussian Curvature</span>
                             </div>
                             <div class="casa-esf-card">
                                 <div class="casa-esf-icon">
-                                    <img src="assets/images/class-a-surfaces-application/esf-img6.png" alt="Deviation Map">
+                                    <img src="assets/images/class-a-surfaces-application/esf-img6.png"
+                                        alt="Deviation Map">
                                 </div>
                                 <span>Deviation Map</span>
                             </div>
                             <div class="casa-esf-card">
                                 <div class="casa-esf-icon">
-                                    <img src="assets/images/class-a-surfaces-application/esf-img7.png" alt="Symmetry Check">
+                                    <img src="assets/images/class-a-surfaces-application/esf-img7.png"
+                                        alt="Symmetry Check">
                                 </div>
                                 <span>Symmetry Check</span>
                             </div>
@@ -630,25 +696,29 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                 <!-- Left Title Content -->
                 <div class="col-lg-3 mb-5 mb-lg-0">
                     <h2 class="casa-why-title">Why</h2>
-                    <img src="assets/images/class-a-surfaces-application/w-logo.png" alt="Precise 3DM Logo" class="casa-why-logo img-fluid">
+                    <img src="assets/images/class-a-surfaces-application/w-logo.png" alt="Precise 3DM Logo"
+                        class="casa-why-logo img-fluid">
                 </div>
-                
+
                 <!-- Right Grid -->
                 <div class="col-lg-9">
                     <div class="casa-why-grid">
                         <div class="casa-dtp-card">
                             <div class="casa-dtp-icon">
-                                <img src="assets/images/class-a-surfaces-application/w-img.png" alt="3D Scanning Expertise">
+                                <img src="assets/images/class-a-surfaces-application/w-img.png"
+                                    alt="3D Scanning Expertise">
                             </div>
                             <div class="casa-dtp-content">
                                 <h4 class="casa-dtp-title">3D Scanning<br>Expertise</h4>
-                                <p class="casa-dtp-text">High-accuracy scanning and data processing for reliable results.</p>
+                                <p class="casa-dtp-text">High-accuracy scanning and data processing for reliable
+                                    results.</p>
                             </div>
                         </div>
 
                         <div class="casa-dtp-card">
                             <div class="casa-dtp-icon">
-                                <img src="assets/images/class-a-surfaces-application/w-img.png" alt="Alias Surfacing Specialists">
+                                <img src="assets/images/class-a-surfaces-application/w-img.png"
+                                    alt="Alias Surfacing Specialists">
                             </div>
                             <div class="casa-dtp-content">
                                 <h4 class="casa-dtp-title">Alias Surfacing<br>Specialists</h4>
@@ -658,17 +728,20 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
 
                         <div class="casa-dtp-card">
                             <div class="casa-dtp-icon">
-                                <img src="assets/images/class-a-surfaces-application/w-img.png" alt="Rigorous Validation">
+                                <img src="assets/images/class-a-surfaces-application/w-img.png"
+                                    alt="Rigorous Validation">
                             </div>
                             <div class="casa-dtp-content">
                                 <h4 class="casa-dtp-title">Rigorous<br>Validation</h4>
-                                <p class="casa-dtp-text">Multiple quality checks to ensure perfect surfaces every time.</p>
+                                <p class="casa-dtp-text">Multiple quality checks to ensure perfect surfaces every time.
+                                </p>
                             </div>
                         </div>
 
                         <div class="casa-dtp-card">
                             <div class="casa-dtp-icon">
-                                <img src="assets/images/class-a-surfaces-application/w-img.png" alt="Global Delivery Model">
+                                <img src="assets/images/class-a-surfaces-application/w-img.png"
+                                    alt="Global Delivery Model">
                             </div>
                             <div class="casa-dtp-content">
                                 <h4 class="casa-dtp-title">Global Delivery<br>Model</h4>
@@ -685,7 +758,7 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
     <section class="casa-deliv-section">
         <div class="casa-container">
             <h2 class="casa-section-title text-center mb-5">Deliverables</h2>
-            
+
             <div class="casa-deliv-grid">
                 <!-- Row 1 -->
                 <div class="casa-deliv-card">
@@ -708,7 +781,7 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                     <h4 class="casa-deliv-title">STL</h4>
                     <span class="casa-deliv-sub">(.stl)</span>
                 </div>
-                
+
                 <!-- Row 2 -->
                 <div class="casa-deliv-card">
                     <img src="assets/images/class-a-surfaces-application/deliverables-img5.png" alt="Class-A Model">
@@ -720,11 +793,13 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                     <h4 class="casa-deliv-title">Deviation<br>Report</h4>
                 </div>
                 <div class="casa-deliv-card">
-                    <img src="assets/images/class-a-surfaces-application/deliverables-img7.png" alt="Zebra Analysis Report">
+                    <img src="assets/images/class-a-surfaces-application/deliverables-img7.png"
+                        alt="Zebra Analysis Report">
                     <h4 class="casa-deliv-title">Zebra Analysis<br>Report</h4>
                 </div>
                 <div class="casa-deliv-card">
-                    <img src="assets/images/class-a-surfaces-application/deliverables-img8.png" alt="Curvature Validation Report">
+                    <img src="assets/images/class-a-surfaces-application/deliverables-img8.png"
+                        alt="Curvature Validation Report">
                     <h4 class="casa-deliv-title">Curvature<br>Validation<br>Report</h4>
                 </div>
             </div>
@@ -735,7 +810,7 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
     <section class="casa-trusted-section">
         <div class="casa-container">
             <h2 class="casa-section-title text-center mb-5">Trusted by Global Automotive & Industrial Innovators</h2>
-            
+
             <div class="casa-trusted-box">
                 <div class="casa-trusted-logos">
                     <!-- Client Logos 1-31 -->
@@ -780,8 +855,10 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
         <div class="casa-container">
             <div class="casa-cta-box text-center">
                 <h2 class="casa-cta-title">Have Scan Data, a Physical Prototype, or a New Product Concept?</h2>
-                <p class="casa-cta-text">We'll turn it into a flawless Class-A surface. Let's build perfection together.</p>
-                <a href="https://us02web.zoom.us/j/5903189768?pwd=T3VucDArMUY1NGxNRU1NMnJMYnVuQT09" class="btn btn-casa-glossy casa-cta-btn">Discuss Your Class-A Project</a>
+                <p class="casa-cta-text">We'll turn it into a flawless Class-A surface. Let's build perfection together.
+                </p>
+                <a href="https://us02web.zoom.us/j/5903189768?pwd=T3VucDArMUY1NGxNRU1NMnJMYnVuQT09"
+                    class="btn btn-casa-glossy casa-cta-btn">Discuss Your Class-A Project</a>
             </div>
         </div>
     </section>
@@ -790,7 +867,7 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
     <section class="casa-faq-section">
         <div class="casa-container">
             <h2 class="casa-section-title text-center mb-5 text-uppercase">Frequently Asked Questions</h2>
-            
+
             <div class="casa-faq-container">
                 <!-- FAQ 1 -->
                 <div class="casa-faq-item">
@@ -801,22 +878,25 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                     <div class="casa-faq-body-wrapper">
                         <div class="casa-faq-body">
                             <div class="casa-faq-body-inner">
-                                The cost varies depending on the complexity, size, and location of the object. Please contact us for a customized quote tailored to your specific project needs.
+                                The cost varies depending on the complexity, size, and location of the object. Please
+                                contact us for a customized quote tailored to your specific project needs.
                             </div>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- FAQ 2 (Default Active) -->
                 <div class="casa-faq-item active">
                     <div class="casa-faq-header">
                         <span class="casa-faq-icon"></span>
-                        <span class="casa-faq-title">What is colour 3D Scanning, and how does it differ from industrial 3D Scanning?</span>
+                        <span class="casa-faq-title">What is colour 3D Scanning, and how does it differ from industrial
+                            3D Scanning?</span>
                     </div>
                     <div class="casa-faq-body-wrapper">
                         <div class="casa-faq-body">
                             <div class="casa-faq-body-inner">
-                                Colour 3D scanning captures both the geometry and the colour/texture of the object, while industrial 3D Scanning only captures the shape.
+                                Colour 3D scanning captures both the geometry and the colour/texture of the object,
+                                while industrial 3D Scanning only captures the shape.
                             </div>
                         </div>
                     </div>
@@ -831,7 +911,8 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                     <div class="casa-faq-body-wrapper">
                         <div class="casa-faq-body">
                             <div class="casa-faq-body-inner">
-                                Scanning time depends on the object's surface area and geometry. Most standard objects can be completely digitized in just a few minutes to a couple of hours.
+                                Scanning time depends on the object's surface area and geometry. Most standard objects
+                                can be completely digitized in just a few minutes to a couple of hours.
                             </div>
                         </div>
                     </div>
@@ -841,12 +922,15 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                 <div class="casa-faq-item">
                     <div class="casa-faq-header">
                         <span class="casa-faq-icon"></span>
-                        <span class="casa-faq-title">Who benefits from Precise3DM's Handheld Color 3D Scanning Services?</span>
+                        <span class="casa-faq-title">Who benefits from Precise3DM's Handheld Color 3D Scanning
+                            Services?</span>
                     </div>
                     <div class="casa-faq-body-wrapper">
                         <div class="casa-faq-body">
                             <div class="casa-faq-body-inner">
-                                Industries ranging from heritage preservation, virtual reality content generation, automotive design, human body scanning, and advanced reverse engineering benefit from vivid, full-color detailed scans.
+                                Industries ranging from heritage preservation, virtual reality content generation,
+                                automotive design, human body scanning, and advanced reverse engineering benefit from
+                                vivid, full-color detailed scans.
                             </div>
                         </div>
                     </div>
@@ -856,12 +940,14 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
                 <div class="casa-faq-item">
                     <div class="casa-faq-header">
                         <span class="casa-faq-icon"></span>
-                        <span class="casa-faq-title">Is your Colour 3D scanning service available for outdoor or indoor objects?</span>
+                        <span class="casa-faq-title">Is your Colour 3D scanning service available for outdoor or indoor
+                            objects?</span>
                     </div>
                     <div class="casa-faq-body-wrapper">
                         <div class="casa-faq-body">
                             <div class="casa-faq-body-inner">
-                                Yes, our advanced portable hardware allows us to perform accurate, high-fidelity color 3D scanning both securely indoors and efficiently on-site in outdoor environments.
+                                Yes, our advanced portable hardware allows us to perform accurate, high-fidelity color
+                                3D scanning both securely indoors and efficiently on-site in outdoor environments.
                             </div>
                         </div>
                     </div>
@@ -872,16 +958,16 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
 
     <!-- FAQ Logic Script -->
     <script>
-        document.addEventListener("DOMContentLoaded", function() {
+        document.addEventListener("DOMContentLoaded", function () {
             var headers = document.querySelectorAll('.casa-faq-header');
-            headers.forEach(function(header) {
-                header.addEventListener('click', function() {
+            headers.forEach(function (header) {
+                header.addEventListener('click', function () {
                     var item = this.parentElement;
                     if (item.classList.contains('active')) {
                         item.classList.remove('active');
                     } else {
                         var actives = document.querySelectorAll('.casa-faq-item.active');
-                        actives.forEach(function(acc) { acc.classList.remove('active'); });
+                        actives.forEach(function (acc) { acc.classList.remove('active'); });
                         item.classList.add('active');
                     }
                 });
@@ -892,10 +978,11 @@ $meta_description = "End-to-end Class-A surfacing services using scan data, CAD,
     <!-- footer start -->
     <?php include('includes/footer.php'); ?>
     <!-- footer end -->
-    
+
     <!-- bootstrap js -->
     <script src="assets/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/jquery-3.6.0.min.js"></script>
     <script src="assets/js/script.js"></script>
 </body>
+
 </html>

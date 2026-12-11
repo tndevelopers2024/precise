@@ -64,7 +64,7 @@ RewriteRule ^3d-printing-$ https://www.precise3dm.com/3d-printing-service-in-ind
 RewriteRule ^event-bangalore-landing-page\.php$ https://www.precise3dm.com/ [R=301,L]
 RewriteRule ^Einscan-hx\.php$ https://www.precise3dm.com/einscan-hx-3d-scanner-in-india.php [R=301,L]
 RewriteRule ^Geomagic-solidworks\.php$ https://www.precise3dm.com [R=301,L]
-
+RewriteRule ^3d-scan-to-hybrid-modelling-new\.php$ https://www.precise3dm.com/3d-scan-to-hybrid-modelling.php [R=301,L]
 
 # -------------------------------------------------
 # ADDITIONAL PAGE 404 REDIRECTS

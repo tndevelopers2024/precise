@@ -4,27 +4,53 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
 ?>
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo $page_title; ?></title>
-    <meta name="title" content="<?php echo $page_title; ?>"/>
-    <meta name="description" content="<?php echo $meta_description; ?>"/>
-    
+    <title>3D Scan to 2D Cutting Pattern Services | Precise3DM</title>
+    <meta name="title" content="3D Scan to 2D Cutting Pattern Services | Precise3DM" />
+    <meta name="description"
+        content="Convert complex 3D scans into accurate 2D cutting patterns with Precise3DM's digital pattern making, surface flattening and reverse engineering services" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.precise3dm.com/3d-scan-to-2d-cutting-pattern.php" />
+    <meta property="og:title" content="3D Scan to 2D Cutting Pattern Services | Precise3DM" />
+    <meta property="og:description"
+        content="Convert complex 3D scans into accurate 2D cutting patterns with Precise3DM's digital pattern making, surface flattening and reverse engineering services" />
+    <meta property="og:image"
+        content="https://www.precise3dm.com/assets/images/3d-scan-to-2d-cutting-pattern/tp-img1.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.precise3dm.com/3d-scan-to-2d-cutting-pattern.php" />
+    <meta property="twitter:title" content="3D Scan to 2D Cutting Pattern Services | Precise3DM" />
+    <meta property="twitter:description"
+        content="Convert complex 3D scans into accurate 2D cutting patterns with Precise3DM's digital pattern making, surface flattening and reverse engineering services" />
+    <meta property="twitter:image"
+        content="https://www.precise3dm.com/assets/images/3d-scan-to-2d-cutting-pattern/tp-img1.png" />
+
+    <link rel="canonical" href="https://www.precise3dm.com/3d-scan-to-2d-cutting-pattern.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
+
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
-    
+
     <!-- font awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-       
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
     <!--custom css-->
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="assets/css/index.css">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
-    
+
     <!-- page specific css -->
     <link rel="stylesheet" href="assets/css/3d-scan-to-2d-cutting-pattern.css?v=1.0">
 </head>
+
 <body>
     <!-- header start -->
     <?php include('includes/header.php'); ?>
@@ -33,17 +59,18 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
     <!-- hero section -->
     <section class="cutting-hero-section">
         <div class="cutting-hero-container">
-            
+
             <!-- Left Info -->
             <div class="cutting-hero-left">
-                <h1><span class="text-orange">3D Scan to 2D</span> <span class="text-white">Cutting<br>Pattern</span></h1>
-                
+                <h1><span class="text-orange">3D Scan to 2D</span> <span class="text-white">Cutting<br>Pattern</span>
+                </h1>
+
                 <p class="hero-subtitle">Convert Complex 3D Shapes into<br>Accurate 2D Manufacturing<br>Patterns</p>
-                
+
                 <div class="hero-features-list">
                     <p>Reverse Engineering Services |<br>
-                    ExactFlat Software |<br>
-                    Professional 3D Scanners</p>
+                        ExactFlat Software |<br>
+                        Professional 3D Scanners</p>
                 </div>
 
                 <div class="hero-cta-buttons">
@@ -57,8 +84,10 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                     </div>
                     <div class="email-info">
                         <span class="email-label">Email us</span>
-                        <p class="text-black"><a href="mailto:sm@precise3dm.com" class="email-link">sm@precise3dm.com</a> | <a class="email-link" href="mailto:sales@precise3dm.com">sales@precise3dm.com</a>
-                    </p>
+                        <p class="text-black"><a href="mailto:sm@precise3dm.com"
+                                class="email-link">sm@precise3dm.com</a> | <a class="email-link"
+                                href="mailto:sales@precise3dm.com">sales@precise3dm.com</a>
+                        </p>
                     </div>
                 </div>
             </div>
@@ -71,44 +100,50 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                         <div class="process-step">
                             <span class="step-label text-white">3D SCAN</span>
                             <div class="step-img-box">
-                                <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-center-img1.png" alt="3D Scan">
+                                <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-center-img1.png"
+                                    alt="3D Scan">
                             </div>
                             <div class="step-bottom-info">
-                                <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-center-bottom-icon1.png" alt="High Accuracy Scan Data">
+                                <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-center-bottom-icon1.png"
+                                    alt="High Accuracy Scan Data">
                                 <span>High Accuracy<br>Scan Data</span>
                             </div>
                         </div>
-                        
+
                         <!-- Arrow -->
                         <div class="process-arrow text-orange">
                             <i class="fa-solid fa-arrow-right-long"></i>
                         </div>
-                        
+
                         <!-- Step 2 -->
                         <div class="process-step">
                             <span class="step-label text-white">3D MESH</span>
                             <div class="step-img-box">
-                                <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-center-img2.png" alt="3D Mesh">
+                                <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-center-img2.png"
+                                    alt="3D Mesh">
                             </div>
                             <div class="step-bottom-info">
-                                <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-center-bottom-icon2.png" alt="Mesh">
+                                <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-center-bottom-icon2.png"
+                                    alt="Mesh">
                                 <span>Mesh</span>
                             </div>
                         </div>
-                        
+
                         <!-- Arrow -->
                         <div class="process-arrow text-orange">
                             <i class="fa-solid fa-arrow-right-long"></i>
                         </div>
-                        
+
                         <!-- Step 3 -->
                         <div class="process-step">
                             <span class="step-label text-white">FLATTEN WITH<br>EXACTFLAT</span>
                             <div class="step-img-box">
-                                <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-center-img3.png" alt="Flatten with ExactFlat">
+                                <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-center-img3.png"
+                                    alt="Flatten with ExactFlat">
                             </div>
                             <div class="step-bottom-info">
-                                <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-center-bottom-icon3.png" alt="Flatten & Production Ready 2D Pattern">
+                                <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-center-bottom-icon3.png"
+                                    alt="Flatten & Production Ready 2D Pattern">
                                 <span>Flatten & Production<br>Ready 2D Pattern</span>
                             </div>
                         </div>
@@ -149,7 +184,8 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                     </div>
                     <div class="feature-item">
                         <div class="feature-icon">
-                            <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-right-icon3.png" alt="Easy to Use">
+                            <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-right-icon3.png"
+                                alt="Easy to Use">
                         </div>
                         <div class="feature-text">
                             <h4>Easy to Use</h4>
@@ -167,7 +203,8 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                     </div>
                     <div class="feature-item">
                         <div class="feature-icon">
-                            <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-right-icon5.png" alt="Production Ready">
+                            <img src="assets/images/3d-scan-to-2d-cutting-pattern/hero-right-icon5.png"
+                                alt="Production Ready">
                         </div>
                         <div class="feature-text">
                             <h4>Production<br>Ready</h4>
@@ -176,27 +213,31 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                     </div>
                 </div>
             </div>
-            
+
         </div>
     </section>
-    
+
     <!-- What is 3D Scan to 2D Cutting Pattern Section -->
     <section class="what-is-cp-section">
         <div class="what-is-cp-container">
             <h2 class="what-is-cp-title">What is 3D Scan to 2D Cutting Pattern?</h2>
-            
+
             <div class="what-is-cp-grid">
                 <div class="what-is-cp-left">
                     <div class="cp-text-card">
-                        <p>When a physical object is scanned, the result is a highly accurate 3D mesh model representing its shape.</p>
-                        <p>Using advanced flattening software such as ExactFlat, this 3D geometry can be unfolded into precise 2D cutting patterns suitable for manufacturing.</p>
-                        <p>This workflow eliminates manual pattern creation and significantly reduces product development time.</p>
+                        <p>When a physical object is scanned, the result is a highly accurate 3D mesh model representing
+                            its shape.</p>
+                        <p>Using advanced flattening software such as ExactFlat, this 3D geometry can be unfolded into
+                            precise 2D cutting patterns suitable for manufacturing.</p>
+                        <p>This workflow eliminates manual pattern creation and significantly reduces product
+                            development time.</p>
                     </div>
                 </div>
-                
+
                 <div class="what-is-cp-right">
                     <div class="cp-img-box">
-                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/cp-right-img.png" alt="3D Scan to 2D Cutting Pattern using exactflat">
+                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/cp-right-img.png"
+                            alt="3D Scan to 2D Cutting Pattern using exactflat">
                     </div>
                 </div>
             </div>
@@ -207,54 +248,66 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
     <section class="pattern-dev-section">
         <div class="pattern-dev-container">
             <h2 class="pattern-dev-title">Why Use 3D Scanning for Pattern Development?</h2>
-            
+
             <div class="traditional-dev-block">
                 <h3 class="dev-subtitle">Traditional pattern development often relies on:</h3>
                 <div class="dev-grid traditional-grid">
                     <div class="dev-item">
-                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/tp-img1.png" alt="Manual measurements"></div>
+                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/tp-img1.png"
+                                alt="Manual measurements"></div>
                         <p>Manual measurements</p>
                     </div>
                     <div class="dev-item">
-                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/tp-img2.png" alt="Trial-and-error fitting"></div>
+                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/tp-img2.png"
+                                alt="Trial-and-error fitting"></div>
                         <p>Trial-and-error fitting</p>
                     </div>
                     <div class="dev-item">
-                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/tp-img3.png" alt="Physical templates"></div>
+                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/tp-img3.png"
+                                alt="Physical templates"></div>
                         <p>Physical templates</p>
                     </div>
                     <div class="dev-item">
-                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/tp-img4.png" alt="Multiple prototype iterations"></div>
+                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/tp-img4.png"
+                                alt="Multiple prototype iterations"></div>
                         <p>Multiple prototype iterations</p>
                     </div>
                 </div>
             </div>
 
             <div class="modern-dev-block">
-                <h3 class="dev-subtitle">Using <span class="text-orange">3D Scan</span> and <img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-heading-img.png" alt="ExactFlat" class="sa-heading-logo"> software allows engineers and designers to:</h3>
+                <h3 class="dev-subtitle">Using <span class="text-orange">3D Scan</span> and <img
+                        src="assets/images/3d-scan-to-2d-cutting-pattern/sa-heading-img.png" alt="ExactFlat"
+                        class="sa-heading-logo"> software allows engineers and designers to:</h3>
                 <div class="dev-grid modern-grid">
                     <div class="dev-item">
-                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-img1.png" alt="Capture exact geometry"></div>
+                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-img1.png"
+                                alt="Capture exact geometry"></div>
                         <p>Capture exact geometry</p>
                     </div>
                     <div class="dev-item">
-                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-img2.png" alt="Reduce development time"></div>
+                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-img2.png"
+                                alt="Reduce development time"></div>
                         <p>Reduce development time</p>
                     </div>
                     <div class="dev-item">
-                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-img3.png" alt="Improve fitment accuracy"></div>
+                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-img3.png"
+                                alt="Improve fitment accuracy"></div>
                         <p>Improve fitment accuracy</p>
                     </div>
                     <div class="dev-item">
-                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-img4.png" alt="Minimize material waste"></div>
+                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-img4.png"
+                                alt="Minimize material waste"></div>
                         <p>Minimize material waste</p>
                     </div>
                     <div class="dev-item">
-                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-img5.png" alt="Reduce prototype cycles"></div>
+                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-img5.png"
+                                alt="Reduce prototype cycles"></div>
                         <p>Reduce prototype cycles</p>
                     </div>
                     <div class="dev-item">
-                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-img6.png" alt="Generate repeatable digital patterns"></div>
+                        <div class="dev-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-img6.png"
+                                alt="Generate repeatable digital patterns"></div>
                         <p>Generate repeatable digital patterns</p>
                     </div>
                 </div>
@@ -266,13 +319,14 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
     <section class="workflow-works-section">
         <div class="workflow-works-container">
             <h2 class="workflow-title">How the Workflow Works</h2>
-            
+
             <div class="workflow-grid">
                 <!-- Step 1 -->
                 <div class="workflow-step">
                     <div class="wf-img-box">
                         <div class="wf-step-num">1</div>
-                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/htww-card1-img.png" alt="Scan the Physical Object">
+                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/htww-card1-img.png"
+                            alt="Scan the Physical Object">
                     </div>
                     <div class="wf-text-card">
                         <h4>Scan the<br>Physical Object</h4>
@@ -292,14 +346,15 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
-                
+
                 <!-- Step 2 -->
                 <div class="workflow-step">
                     <div class="wf-img-box">
                         <div class="wf-step-num">2</div>
-                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/htww-card2-img.png" alt="Generate High-Quality Mesh Data">
+                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/htww-card2-img.png"
+                            alt="Generate High-Quality Mesh Data">
                     </div>
                     <div class="wf-text-card">
                         <h4>Generate High-<br>Quality Mesh<br>Data</h4>
@@ -316,14 +371,15 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
 
                 <!-- Step 3 -->
                 <div class="workflow-step">
                     <div class="wf-img-box">
                         <div class="wf-step-num">3</div>
-                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/htww-card3-img.png" alt="Import into ExactFlat">
+                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/htww-card3-img.png"
+                            alt="Import into ExactFlat">
                     </div>
                     <div class="wf-text-card">
                         <h4>Import into<br>ExactFlat</h4>
@@ -369,7 +425,8 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                 <div class="workflow-step">
                     <div class="wf-img-box">
                         <div class="wf-step-num">5</div>
-                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/htww-card5-img.png" alt="Export Production Files">
+                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/htww-card5-img.png"
+                            alt="Export Production Files">
                     </div>
                     <div class="wf-text-card">
                         <h4>Export<br>Production Files</h4>
@@ -396,13 +453,14 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
     <section class="sample-apps-section">
         <div class="sample-apps-container">
             <h2 class="sample-apps-title">Sample Applications</h2>
-            
+
             <div class="apps-grid apps-grid-top">
                 <!-- Card 1 -->
                 <div class="app-card">
                     <h4>Automotive Interior Trim<br>Development</h4>
                     <p class="app-subtitle">Convert scanned interiors into<br>flat manufacturing patterns.</p>
-                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card1-img.png" alt="Automotive Interior Trim"></div>
+                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card1-img.png"
+                            alt="Automotive Interior Trim"></div>
                     <p class="app-list-title">Applications include:</p>
                     <div class="app-list-container">
                         <ul>
@@ -419,7 +477,8 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                 <!-- Card 2 -->
                 <div class="app-card">
                     <h4>Leather Industry</h4>
-                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card2-img.png" alt="Leather Industry"></div>
+                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card2-img.png"
+                            alt="Leather Industry"></div>
                     <p class="app-list-title">Generate accurate cutting<br>patterns for:</p>
                     <div class="app-list-container">
                         <ul>
@@ -435,7 +494,8 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                 <!-- Card 3 -->
                 <div class="app-card">
                     <h4>Marine Upholstery</h4>
-                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card3-img.png" alt="Marine Upholstery"></div>
+                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card3-img.png"
+                            alt="Marine Upholstery"></div>
                     <p class="app-list-title">Develop patterns for:</p>
                     <div class="app-list-container">
                         <ul>
@@ -450,7 +510,8 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                 <!-- Card 4 -->
                 <div class="app-card">
                     <h4>Composite<br>Manufacturing</h4>
-                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card4-img.png" alt="Composite Manufacturing"></div>
+                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card4-img.png"
+                            alt="Composite Manufacturing"></div>
                     <p class="app-list-title">Generate flat patterns for:</p>
                     <div class="app-list-container">
                         <ul>
@@ -467,7 +528,8 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                 <!-- Card 5 -->
                 <div class="app-card">
                     <h4>Textile & Garment<br>Industry</h4>
-                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card5-img.png" alt="Textile and Garment"></div>
+                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card5-img.png"
+                            alt="Textile and Garment"></div>
                     <p class="app-list-title">Applications include:</p>
                     <div class="app-list-container">
                         <ul>
@@ -483,7 +545,8 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                 <!-- Card 6 -->
                 <div class="app-card">
                     <h4>Foam and Insulation<br>Products</h4>
-                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card6-img.png" alt="Foam and Insulation"></div>
+                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card6-img.png"
+                            alt="Foam and Insulation"></div>
                     <p class="app-list-title">Create cutting patterns for:</p>
                     <div class="app-list-container">
                         <ul>
@@ -498,8 +561,10 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                 <!-- Card 7 -->
                 <div class="app-card">
                     <h4>Packaging Development</h4>
-                    <p class="app-subtitle">Convert physical packaging<br>prototypes into production-<br>ready 2D layouts.</p>
-                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card7-img.png" alt="Packaging Development"></div>
+                    <p class="app-subtitle">Convert physical packaging<br>prototypes into production-<br>ready 2D
+                        layouts.</p>
+                    <div class="app-img-box"><img src="assets/images/3d-scan-to-2d-cutting-pattern/sa-card7-img.png"
+                            alt="Packaging Development"></div>
                     <p class="app-list-title">Suitable for:</p>
                     <div class="app-list-container">
                         <ul>
@@ -522,9 +587,10 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                 <div class="wuef-left">
                     <h2 class="wuef-title">Why Use ExactFlat?</h2>
                     <p class="wuef-desc">
-                        ExactFlat is one of the world's leading flattening and pattern-development solutions. It enables engineers and manufacturers to convert complex 3D surfaces into highly accurate flat patterns.
+                        ExactFlat is one of the world's leading flattening and pattern-development solutions. It enables
+                        engineers and manufacturers to convert complex 3D surfaces into highly accurate flat patterns.
                     </p>
-                    
+
                     <div class="wuef-details">
                         <div class="wuef-formats">
                             <h4>Output Formats</h4>
@@ -533,11 +599,13 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                                 <li><span class="wuef-check"><i class="fa-solid fa-check"></i></span> DWG</li>
                                 <li><span class="wuef-check"><i class="fa-solid fa-check"></i></span> PDF</li>
                                 <li><span class="wuef-check"><i class="fa-solid fa-check"></i></span> SVG</li>
-                                <li><span class="wuef-check"><i class="fa-solid fa-check"></i></span> CNC Cutting Files</li>
+                                <li><span class="wuef-check"><i class="fa-solid fa-check"></i></span> CNC Cutting Files
+                                </li>
                             </ul>
                         </div>
                         <div class="wuef-logo-box">
-                            <img src="assets/images/3d-scan-to-2d-cutting-pattern/wuef-left-img.png" alt="ExactFlat" class="img-fluid">
+                            <img src="assets/images/3d-scan-to-2d-cutting-pattern/wuef-left-img.png" alt="ExactFlat"
+                                class="img-fluid">
                         </div>
                     </div>
                 </div>
@@ -545,7 +613,8 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                 <!-- Right Column -->
                 <div class="wuef-right">
                     <div class="text-center">
-                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/wuef-right-img.png" alt="ExactFlat Software Features" class="img-fluid">
+                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/wuef-right-img.png"
+                            alt="ExactFlat Software Features" class="img-fluid">
                         <div class="wuef-btn-wrap">
                             <a href="exactflat.php" class="btn-know-more">Know More</a>
                         </div>
@@ -559,24 +628,26 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
     <section class="p3ds-section">
         <div class="p3ds-container">
             <h2 class="p3ds-title">Professional 3D Scanners for Pattern Development</h2>
-            
+
             <div class="p3ds-row">
                 <!-- Card 1 -->
                 <div class="p3ds-card">
                     <div class="p3ds-card-content">
                         <h3>EinScan Rigil Lite + ExactFlat</h3>
-                        <p class="p3ds-desc">Ideal for small businesses,<br>designers,<br>upholstery studios and education.</p>
-                        
+                        <p class="p3ds-desc">Ideal for small businesses,<br>designers,<br>upholstery studios and
+                            education.</p>
+
                         <ul class="p3ds-list">
                             <li><i class="fa-solid fa-check p3ds-check"></i> Lightweight & Easy to Use</li>
                             <li><i class="fa-solid fa-check p3ds-check"></i> Cost-Effective Solution</li>
                             <li><i class="fa-solid fa-check p3ds-check"></i> Perfect for Everyday Scanning Needs</li>
                         </ul>
-                        
+
                         <a href="tri-mode-wireless-laser-3d-scanner.php" class="p3ds-btn">Know More</a>
                     </div>
                     <div class="p3ds-card-img">
-                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/p3ds-card-left-img.png" alt="EinScan Rigil Lite">
+                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/p3ds-card-left-img.png"
+                            alt="EinScan Rigil Lite">
                     </div>
                 </div>
 
@@ -584,18 +655,20 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                 <div class="p3ds-card">
                     <div class="p3ds-card-content">
                         <h3>EinScan Rigil + ExactFlat</h3>
-                        <p class="p3ds-desc">Ideal for demanding industrial<br>applications<br>and high-precision requirements.</p>
-                        
+                        <p class="p3ds-desc">Ideal for demanding industrial<br>applications<br>and high-precision
+                            requirements.</p>
+
                         <ul class="p3ds-list">
                             <li><i class="fa-solid fa-check p3ds-check"></i> Higher Accuracy & Detail</li>
                             <li><i class="fa-solid fa-check p3ds-check"></i> Faster Scanning Performance</li>
                             <li><i class="fa-solid fa-check p3ds-check"></i> Built for Professional Workflows</li>
                         </ul>
-                        
+
                         <a href="einscan-rigil.php" class="p3ds-btn">Know More</a>
                     </div>
                     <div class="p3ds-card-img">
-                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/p3ds-card-right-img.png" alt="EinScan Rigil">
+                        <img src="assets/images/3d-scan-to-2d-cutting-pattern/p3ds-card-right-img.png"
+                            alt="EinScan Rigil">
                     </div>
                 </div>
             </div>
@@ -609,8 +682,9 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                 <!-- OPEX Card -->
                 <div class="oc-card oc-bg-blue">
                     <h2 class="oc-title">Scan to Pattern Service<br>(OPEX)</h2>
-                    <p class="oc-desc">Need cutting patterns but don't want to invest in software and equipment?<br>Our engineering team can complete the entire project for you.</p>
-                    
+                    <p class="oc-desc">Need cutting patterns but don't want to invest in software and equipment?<br>Our
+                        engineering team can complete the entire project for you.</p>
+
                     <div class="oc-lists-wrap">
                         <div class="oc-list-col">
                             <h4>Deliverables</h4>
@@ -622,7 +696,8 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                                 <li><i class="fa-solid fa-circle-check oc-check"></i> DWG Files</li>
                                 <li><i class="fa-solid fa-circle-check oc-check"></i> PDF Files</li>
                                 <li><i class="fa-solid fa-circle-check oc-check"></i> Manufacturing Drawings</li>
-                                <li><i class="fa-solid fa-circle-check oc-check"></i> Production-Ready Cutting Files</li>
+                                <li><i class="fa-solid fa-circle-check oc-check"></i> Production-Ready Cutting Files
+                                </li>
                             </ul>
                         </div>
                         <div class="oc-list-col">
@@ -644,8 +719,9 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                 <!-- CAPEX Card -->
                 <div class="oc-card oc-bg-green">
                     <h2 class="oc-title">Build Your Own Scan-to-<br>Pattern Workflow (CAPEX)</h2>
-                    <p class="oc-desc">For companies developing patterns regularly, Precise3DM provides complete<br>implementation solutions.</p>
-                    
+                    <p class="oc-desc">For companies developing patterns regularly, Precise3DM provides
+                        complete<br>implementation solutions.</p>
+
                     <div class="oc-lists-wrap">
                         <div class="oc-list-col">
                             <h4>Deliverables</h4>
@@ -685,12 +761,13 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
     <section class="p2d-cta-section">
         <div class="p2d-cta-container">
             <div class="p2d-cta-row">
-                
+
                 <!-- Left Text Column -->
                 <div class="p2d-cta-left">
                     <h2>Ready to Convert Complex 3D Shapes into Accurate 2D Cutting Patterns?</h2>
-                    <p>Whether you need outsourced pattern development services or want to establish a complete in-house scan-to-pattern workflow using ExactFlat and professional 3D scanners, Precise3DM can help.</p>
-                    
+                    <p>Whether you need outsourced pattern development services or want to establish a complete in-house
+                        scan-to-pattern workflow using ExactFlat and professional 3D scanners, Precise3DM can help.</p>
+
                     <div class="p2d-cta-contact-box">
                         <div class="p2d-cta-contact-item">
                             <div class="p2d-cta-icon">
@@ -698,17 +775,19 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                             </div>
                             <div class="p2d-cta-info">
                                 <span class="p2d-cta-label">Call us now</span>
-                                <span class="p2d-cta-val">+91 98404 78347 <span class="p2d-sep">|</span> +91 63744 06179</span>
+                                <span class="p2d-cta-val">+91 98404 78347 <span class="p2d-sep">|</span> +91 63744
+                                    06179</span>
                             </div>
                         </div>
-                        
+
                         <div class="p2d-cta-contact-item">
                             <div class="p2d-cta-icon">
                                 <i class="fa-solid fa-envelope"></i>
                             </div>
                             <div class="p2d-cta-info">
                                 <span class="p2d-cta-label">Email us</span>
-                                <span class="p2d-cta-val">sm@precise3dm.com <span class="p2d-sep">|</span> sales@precise3dm.com</span>
+                                <span class="p2d-cta-val">sm@precise3dm.com <span class="p2d-sep">|</span>
+                                    sales@precise3dm.com</span>
                             </div>
                         </div>
                     </div>
@@ -728,7 +807,7 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
     <section class="faq-static-section">
         <div class="faq-static-container">
             <h2 class="faq-static-title">FREQUENTLY ASKED QUESTIONS</h2>
-            
+
             <div class="faq-grid">
                 <!-- Left Column -->
                 <div class="faq-col">
@@ -737,7 +816,8 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                             <h4><span class="faq-icon">-</span> What is 3D Scan to 2D Cutting Pattern?</h4>
                         </div>
                         <div class="faq-card-body">
-                            <p>It is the process of converting a physical 3D object into a flat 2D manufacturing pattern using 3D scanning and flattening software.</p>
+                            <p>It is the process of converting a physical 3D object into a flat 2D manufacturing pattern
+                                using 3D scanning and flattening software.</p>
                         </div>
                     </div>
 
@@ -746,16 +826,19 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                             <h4><span class="faq-icon">+</span> What software is used?</h4>
                         </div>
                         <div class="faq-card-body" style="display: none;">
-                            <p>ExactFlat is one of the most widely used software solutions for scan-to-pattern applications.</p>
+                            <p>ExactFlat is one of the most widely used software solutions for scan-to-pattern
+                                applications.</p>
                         </div>
                     </div>
 
                     <div class="faq-card">
                         <div class="faq-card-header">
-                            <h4><span class="faq-icon">+</span> Can leather products be converted into flat patterns?</h4>
+                            <h4><span class="faq-icon">+</span> Can leather products be converted into flat patterns?
+                            </h4>
                         </div>
                         <div class="faq-card-body" style="display: none;">
-                            <p>Yes. Leather seats, bags, upholstery, and many other products can be converted into accurate cutting patterns.</p>
+                            <p>Yes. Leather seats, bags, upholstery, and many other products can be converted into
+                                accurate cutting patterns.</p>
                         </div>
                     </div>
 
@@ -764,7 +847,8 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                             <h4><span class="faq-icon">+</span> Can automotive interiors be scanned and flattened?</h4>
                         </div>
                         <div class="faq-card-body" style="display: none;">
-                            <p>Yes. Seat covers, door trims, dashboards, and headliners can all be converted into manufacturing-ready patterns.</p>
+                            <p>Yes. Seat covers, door trims, dashboards, and headliners can all be converted into
+                                manufacturing-ready patterns.</p>
                         </div>
                     </div>
                 </div>
@@ -785,16 +869,19 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
                             <h4><span class="faq-icon">+</span> Can composite parts be flattened?</h4>
                         </div>
                         <div class="faq-card-body" style="display: none;">
-                            <p>Yes. Composite surfaces and carbon-fiber components can be converted into flat layup patterns.</p>
+                            <p>Yes. Composite surfaces and carbon-fiber components can be converted into flat layup
+                                patterns.</p>
                         </div>
                     </div>
 
                     <div class="faq-card">
                         <div class="faq-card-header">
-                            <h4><span class="faq-icon">+</span> Which scanner is best for scan-to-pattern applications?</h4>
+                            <h4><span class="faq-icon">+</span> Which scanner is best for scan-to-pattern applications?
+                            </h4>
                         </div>
                         <div class="faq-card-body" style="display: none;">
-                            <p>The answer depends on part size, material, and required accuracy. Precise3DM helps customers select the right scanner and workflow.</p>
+                            <p>The answer depends on part size, material, and required accuracy. Precise3DM helps
+                                customers select the right scanner and workflow.</p>
                         </div>
                     </div>
                 </div>
@@ -806,12 +893,12 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             var faqHeaders = document.querySelectorAll('.faq-card-header');
-            faqHeaders.forEach(function(header) {
-                header.addEventListener('click', function() {
+            faqHeaders.forEach(function (header) {
+                header.addEventListener('click', function () {
                     var card = this.parentElement;
                     var body = card.querySelector('.faq-card-body');
                     var icon = card.querySelector('.faq-icon');
-                    
+
                     if (card.classList.contains('active')) {
                         card.classList.remove('active');
                         body.style.display = 'none';
@@ -832,9 +919,10 @@ $meta_description = "Convert Complex 3D Shapes into Accurate 2D Manufacturing Pa
     <!-- footer start -->
     <?php include('includes/footer.php'); ?>
     <!-- footer end -->
-    
+
     <!-- bootstrap js -->
     <script src="assets/js/bootstrap.bundle.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
+
 </html>

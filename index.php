@@ -3,32 +3,30 @@
 
 <head>
    <meta charset="UTF-8">
-   <meta name text-white="viewport" content="width=device-width, initial-scale=1.0">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
    <title>Precise3DM - Global Leading 3D Scan Based Solution Providers</title>
+   <meta name="title" content="Precise3DM - Global Leading 3D Scan Based Solution Providers" />
    <meta name="description"
-      content="Precise3DM offers 3D Scanners and 3D Software for manufacturing CAPEX investments, with 3D Scanning Services to evaluate technology before investing.">
-   <meta name="keywords"
-      content="Precise3DM offers 3D Scanners and 3D Software for manufacturing CAPEX investments, with 3D Scanning Services to evaluate technology before investing.">
-   <meta name="robots" content="index, follow" />
-   <meta name="googlebot" content="index, follow" />
-   <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-   <meta name="revisit-after" content="7 days" />
-   <meta name="twitter:image" content="https:www.precise3dm.com/assets/images/about-logo.png" />
-   <meta name="twitter:card" content="Precise3dm" />
-   <meta name="twitter:site" content="@precise3d_m" />
-   <meta property="twitter:title" content="Precise3DM - Global Leading 3D Scan Based Solution Providers" />
-   <meta name="twitter:description"
-      content="Precise3DM offers 3D Scanners and 3D Software for manufacturing CAPEX investments, with 3D Scanning Services to evaluate technology before investing." />
-   <meta property="og:type" content="3D Scanning" />
-   <meta property="og:title" content="Precise3DM - Global Leading 3D Scan Based Solution Providers" />
-   <meta property="og:url" content="https:www.precise3dm.com/" />
-   <meta property="og:image" content="https:www.precise3dm.com/assets/images/about-logo.png" />
-   <meta property="og:description"
-      content="Precise3DM offers 3D Scanners and 3D Software for manufacturing CAPEX investments, with 3D Scanning Services to evaluate technology before investing." />
-   <meta property="twitter:url" content="https:www.precise3dm.com/" />
+      content="Precise3DM offers 3D Scanners and 3D Software for manufacturing CAPEX investments, with 3D Scanning Services to evaluate technology before investing" />
 
+   <meta property="og:type" content="website" />
+   <meta property="og:url" content="https://www.precise3dm.com/" />
+   <meta property="og:title" content="Precise3DM - Global Leading 3D Scan Based Solution Providers" />
+   <meta property="og:description"
+      content="Precise3DM offers 3D Scanners and 3D Software for manufacturing CAPEX investments, with 3D Scanning Services to evaluate technology before investing" />
+   <meta property="og:image" content="https://www.precise3dm.com/assets/images/home-new/ete-card1-img2.png" />
+   <meta property="og:image:width" content="1200" />
+   <meta property="og:image:height" content="630" />
+
+   <meta property="twitter:card" content="summary_large_image" />
+   <meta property="twitter:url" content="https://www.precise3dm.com/" />
+   <meta property="twitter:title" content="Precise3DM - Global Leading 3D Scan Based Solution Providers" />
+   <meta property="twitter:description"
+      content="Precise3DM offers 3D Scanners and 3D Software for manufacturing CAPEX investments, with 3D Scanning Services to evaluate technology before investing" />
+   <meta property="twitter:image" content="https://www.precise3dm.com/assets/images/home-new/ete-card1-img2.png" />
+
+   <link rel="canonical" href="https://www.precise3dm.com/">
+   <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
    <!-- Bootstrap CSS -->
    <link rel="stylesheet" href="assets/css/bootstrap.css">
    <!-- Font Awesome 6 -->
@@ -38,12 +36,15 @@
    <!-- Google Fonts -->
    <link rel="preconnect" href="https://fonts.googleapis.com">
    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet">
 
    <!-- Sliders CSS -->
    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
-   <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
-   <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+   <link rel="stylesheet" type="text/css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+   <link rel="stylesheet" type="text/css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
 
    <!-- Core Base Styles -->
    <link rel="stylesheet" href="assets/css/styles.css">
@@ -310,13 +311,15 @@
                            <i class="fa-solid fa-arrow-right nh-flow-arrow"></i>
                            <a href="3d-Reverse-Engineering-Services-in-india.php" class="nh-flow-pill">Design</a>
                            <i class="fa-solid fa-arrow-right nh-flow-arrow"></i>
-                           <a href="industrial-3d-printers-for-real-world-manufacturing.php" class="nh-flow-pill">3D Print</a>
+                           <a href="industrial-3d-printers-for-real-world-manufacturing.php" class="nh-flow-pill">3D
+                              Print</a>
                            <i class="fa-solid fa-arrow-right nh-flow-arrow"></i>
                            <a href="3d-inspection-service.php" class="nh-flow-pill">3D Inspect</a>
                         </div>
 
                         <p class="nh-hero-desc">
-                           Empowering manufacturers with metrology-grade 3D scanners, reverse engineering, inspection and 3D printing solutions.
+                           Empowering manufacturers with metrology-grade 3D scanners, reverse engineering, inspection
+                           and 3D printing solutions.
                         </p>
 
                         <!-- Action Buttons -->
@@ -359,7 +362,9 @@
                      <!-- Right Image Column -->
                      <div class="col-lg-5 col-md-12 nh-hero-right-col">
                         <div class="nh-hero-image-wrap">
-                           <img src="assets/images/home-new/nh-banner1-right-img.png" alt="Industrial 3D Scanning & Digital Manufacturing Solutions" class="nh-hero-img img-fluid">
+                           <img src="assets/images/home-new/nh-banner1-right-img.png"
+                              alt="Industrial 3D Scanning & Digital Manufacturing Solutions"
+                              class="nh-hero-img img-fluid">
                         </div>
                      </div>
                   </div>
@@ -449,7 +454,8 @@
                      <!-- Right Image Column -->
                      <div class="col-lg-6 col-md-12 nh-hero-right-col">
                         <div class="nh-hero-image-wrap">
-                           <img src="assets/images/home-new/nh-banner2-right-img.png" alt="Shaping Ideas Building the Future" class="nh-hero-img img-fluid">
+                           <img src="assets/images/home-new/nh-banner2-right-img.png"
+                              alt="Shaping Ideas Building the Future" class="nh-hero-img img-fluid">
                         </div>
                      </div>
                   </div>
@@ -496,7 +502,8 @@
                         </h2>
 
                         <p class="nh-hero-desc">
-                           Empowering Innovators Worldwide with Advanced 3D Scanning, Inspection &amp; Additive Manufacturing Solutions.
+                           Empowering Innovators Worldwide with Advanced 3D Scanning, Inspection &amp; Additive
+                           Manufacturing Solutions.
                         </p>
 
                         <!-- Action Buttons -->
@@ -509,7 +516,8 @@
                         <div class="nh-features-grid">
                            <!-- Feature 1: Precision -->
                            <div class="nh-feature-item">
-                              <img src="assets/images/home-new/nh-banner3-left-icon1-img.png" alt="Precision" class="nh-feature-icon">
+                              <img src="assets/images/home-new/nh-banner3-left-icon1-img.png" alt="Precision"
+                                 class="nh-feature-icon">
                               <div class="nh-feature-text">
                                  <span class="nh-feature-title">Precision</span>
                                  <span class="nh-feature-sub">You Can Trust</span>
@@ -518,7 +526,8 @@
 
                            <!-- Feature 2: Global Service Network -->
                            <div class="nh-feature-item">
-                              <img src="assets/images/home-new/nh-banner3-left-icon2-img.png" alt="Global Network" class="nh-feature-icon">
+                              <img src="assets/images/home-new/nh-banner3-left-icon2-img.png" alt="Global Network"
+                                 class="nh-feature-icon">
                               <div class="nh-feature-text">
                                  <span class="nh-feature-title">Global</span>
                                  <span class="nh-feature-sub">Service Network</span>
@@ -527,7 +536,8 @@
 
                            <!-- Feature 3: Advanced Technology -->
                            <div class="nh-feature-item">
-                              <img src="assets/images/home-new/nh-banner3-left-icon3-img.png" alt="Advanced Technology" class="nh-feature-icon">
+                              <img src="assets/images/home-new/nh-banner3-left-icon3-img.png" alt="Advanced Technology"
+                                 class="nh-feature-icon">
                               <div class="nh-feature-text">
                                  <span class="nh-feature-title">Advanced</span>
                                  <span class="nh-feature-sub">Technology</span>
@@ -536,7 +546,8 @@
 
                            <!-- Feature 4: Dedicated Support -->
                            <div class="nh-feature-item">
-                              <img src="assets/images/home-new/nh-banner3-left-icon4-img.png" alt="Dedicated Support" class="nh-feature-icon">
+                              <img src="assets/images/home-new/nh-banner3-left-icon4-img.png" alt="Dedicated Support"
+                                 class="nh-feature-icon">
                               <div class="nh-feature-text">
                                  <span class="nh-feature-title">Dedicated</span>
                                  <span class="nh-feature-sub">Support</span>
@@ -578,7 +589,8 @@
                      <!-- Right Image Column -->
                      <div class="col-lg-6 col-md-12 nh-hero-right-col">
                         <div class="nh-hero-image-wrap">
-                           <img src="assets/images/home-new/nh-banner3-right-img.png" alt="Welcome to Precise3DM Worldwide" class="nh-hero-img img-fluid">
+                           <img src="assets/images/home-new/nh-banner3-right-img.png"
+                              alt="Welcome to Precise3DM Worldwide" class="nh-hero-img img-fluid">
                         </div>
                      </div>
                   </div>
@@ -620,12 +632,14 @@
                      <div class="col-lg-6 col-md-12 nh-hero-left-col">
                         <!-- SHINING 3D Logo -->
                         <div class="nh-shining-logo-wrap">
-                           <img src="assets/images/home-new/shining-3d-image.png" alt="SHINING 3D" class="nh-shining-logo">
+                           <img src="assets/images/home-new/shining-3d-image.png" alt="SHINING 3D"
+                              class="nh-shining-logo">
                         </div>
 
                         <!-- Main Title Logo Image -->
                         <h2 class="nh-hero-title-logo-wrap">
-                           <img src="assets/images/home-new/einscan-trak-logo.png" alt="EinScan TRAK" class="nh-hero-title-logo nh-trak-title-logo">
+                           <img src="assets/images/home-new/einscan-trak-logo.png" alt="EinScan TRAK"
+                              class="nh-hero-title-logo nh-trak-title-logo">
                         </h2>
 
                         <!-- Subheading & Tagline -->
@@ -638,36 +652,46 @@
 
                         <!-- Action Buttons -->
                         <div class="nh-hero-actions">
-                           <a href="Book-demo-get-quote-for-3D-scanner.php" class="nh-btn-primary">Request a Live Demo &rarr;</a>
-                           <a href="brochures/EinScan-Trak-Brochure.pdf" download target="_blank" class="nh-btn-outline-orange">Download Brochure &darr;</a>
-                           <a href="einscan-trak-3d-scanner-in-india.php" download target="_blank" class="nh-btn-outline-orange">Know More</a>
+                           <a href="Book-demo-get-quote-for-3D-scanner.php" class="nh-btn-primary">Request a Live Demo
+                              &rarr;</a>
+                           <a href="brochures/EinScan-Trak-Brochure.pdf" download target="_blank"
+                              class="nh-btn-outline-orange">Download Brochure &darr;</a>
+                           <a href="einscan-trak-3d-scanner-in-india.php" download target="_blank"
+                              class="nh-btn-outline-orange">Know More</a>
                         </div>
 
                         <!-- 6 Feature Icons Row -->
                         <div class="nh-features-banner-row nh-features-trak-row">
                            <div class="nh-feature-card">
-                              <img src="assets/images/home-new/einscan-icon-1.png" alt="Tracking & Handheld Dual Modes" class="nh-feature-card-icon">
+                              <img src="assets/images/home-new/einscan-icon-1.png" alt="Tracking & Handheld Dual Modes"
+                                 class="nh-feature-card-icon">
                               <span class="nh-feature-card-text">Tracking &amp; Handheld<br>Dual Modes</span>
                            </div>
                            <div class="nh-feature-card">
-                              <img src="assets/images/home-new/einscan-icon-2.png" alt="Marker Free Wireless 3D Scanning" class="nh-feature-card-icon">
+                              <img src="assets/images/home-new/einscan-icon-2.png"
+                                 alt="Marker Free Wireless 3D Scanning" class="nh-feature-card-icon">
                               <span class="nh-feature-card-text">Marker Free<br>Wireless 3D<br>Scanning</span>
                            </div>
                            <div class="nh-feature-card">
-                              <img src="assets/images/home-new/einscan-icon-3.png" alt="38+7+1 Laser Lines" class="nh-feature-card-icon">
+                              <img src="assets/images/home-new/einscan-icon-3.png" alt="38+7+1 Laser Lines"
+                                 class="nh-feature-card-icon">
                               <span class="nh-feature-card-text">38+7+ 1<br>Laser Lines</span>
                            </div>
                            <div class="nh-feature-card">
-                              <img src="assets/images/home-new/einscan-icon-4.png" alt="Full Color 3D Scanning" class="nh-feature-card-icon">
+                              <img src="assets/images/home-new/einscan-icon-4.png" alt="Full Color 3D Scanning"
+                                 class="nh-feature-card-icon">
                               <span class="nh-feature-card-text">Full Color<br>3D<br>Scanning</span>
                            </div>
                            <div class="nh-feature-card">
-                              <img src="assets/images/home-new/einscan-icon-5.svg" alt="Scan large & Complex Components" class="nh-feature-card-icon">
+                              <img src="assets/images/home-new/einscan-icon-5.svg" alt="Scan large & Complex Components"
+                                 class="nh-feature-card-icon">
                               <span class="nh-feature-card-text">Scan large &amp;<br>Complex<br>Components</span>
                            </div>
                            <div class="nh-feature-card">
-                              <img src="assets/images/home-new/einscan-icon-6.svg" alt="Ideal for Reverse Engineering & Inspection" class="nh-feature-card-icon">
-                              <span class="nh-feature-card-text">Ideal for<br>Reverse Engineering<br>&amp; Inspection</span>
+                              <img src="assets/images/home-new/einscan-icon-6.svg"
+                                 alt="Ideal for Reverse Engineering & Inspection" class="nh-feature-card-icon">
+                              <span class="nh-feature-card-text">Ideal for<br>Reverse Engineering<br>&amp;
+                                 Inspection</span>
                            </div>
                         </div>
 
@@ -705,7 +729,8 @@
                      <!-- Right Image Column (Mobile / Tablet) -->
                      <div class="col-lg-6 col-md-12 nh-hero-right-col">
                         <div class="nh-hero-image-wrap">
-                           <img src="assets/images/home-new/einscan-trak-right-bg.png" alt="EinScan TRAK Wireless Tracking & 3D Scanning System" class="nh-hero-img img-fluid">
+                           <img src="assets/images/home-new/einscan-trak-right-bg.png"
+                              alt="EinScan TRAK Wireless Tracking & 3D Scanning System" class="nh-hero-img img-fluid">
                         </div>
                      </div>
                   </div>
@@ -724,7 +749,7 @@
                         <span>LAUNCHING FREESCAN COMBO+ WIRELESS</span>
                         <img src="assets/images/home-new/india-flag.svg" alt="India Flag" class="nh-flag-icon">
                         <span>NOW IN INDIA</span>
-                      </div>
+                     </div>
 
                      <!-- Call Us Now Contact (Desktop) -->
                      <div class="nh-top-contact">
@@ -748,12 +773,14 @@
                      <div class="col-lg-6 col-md-12 nh-hero-left-col">
                         <!-- SHINING 3D Logo -->
                         <div class="nh-shining-logo-wrap">
-                           <img src="assets/images/home-new/shining-3d-image.png" alt="SHINING 3D" class="nh-shining-logo">
+                           <img src="assets/images/home-new/shining-3d-image.png" alt="SHINING 3D"
+                              class="nh-shining-logo">
                         </div>
 
                         <!-- Main Title Logo Image & Wireless -->
                         <h2 class="nh-hero-title-logo-wrap nh-freescan-title-wrap">
-                           <img src="assets/images/home-new/freescan-combo-plus-logo.png" alt="FREESCAN COMBO+" class="nh-hero-title-logo nh-freescan-title-logo">
+                           <img src="assets/images/home-new/freescan-combo-plus-logo.png" alt="FREESCAN COMBO+"
+                              class="nh-hero-title-logo nh-freescan-title-logo">
                            <span class="nh-wireless-text">Wireless</span>
                         </h2>
 
@@ -765,27 +792,34 @@
 
                         <!-- Action Buttons -->
                         <div class="nh-hero-actions">
-                           <a href="Book-demo-get-quote-for-3D-scanner.php" class="nh-btn-primary">Request a Live Demo &rarr;</a>
-                           <a href="brochures/FreeScan Combo+ Wireless.pdf" download target="_blank" class="nh-btn-outline-orange">Download Brochure &darr;</a>
-                           <a href="freescan-combo-plus.php" download target="_blank" class="nh-btn-outline-orange">Know More</a>
+                           <a href="Book-demo-get-quote-for-3D-scanner.php" class="nh-btn-primary">Request a Live Demo
+                              &rarr;</a>
+                           <a href="brochures/FreeScan Combo+ Wireless.pdf" download target="_blank"
+                              class="nh-btn-outline-orange">Download Brochure &darr;</a>
+                           <a href="freescan-combo-plus.php" download target="_blank" class="nh-btn-outline-orange">Know
+                              More</a>
                         </div>
 
                         <!-- 4 Feature Icons Row -->
                         <div class="nh-features-banner-row nh-features-combo-row">
                            <div class="nh-feature-card nh-feature-card-wide">
-                              <img src="assets/images/home-new/freescan-icon-1.svg" alt="Integrated Video Photogrammetry (VPG)" class="nh-feature-card-icon">
+                              <img src="assets/images/home-new/freescan-icon-1.svg"
+                                 alt="Integrated Video Photogrammetry (VPG)" class="nh-feature-card-icon">
                               <span class="nh-feature-card-text">Integrated Video<br>Photogrammetry<br>(VPG)</span>
                            </div>
                            <div class="nh-feature-card nh-feature-card-wide">
-                              <img src="assets/images/home-new/freescan-icon-2.svg" alt="Faster speed & Higher performance" class="nh-feature-card-icon">
+                              <img src="assets/images/home-new/freescan-icon-2.svg"
+                                 alt="Faster speed & Higher performance" class="nh-feature-card-icon">
                               <span class="nh-feature-card-text">Faster speed &amp;<br>Higher<br>performance</span>
                            </div>
                            <div class="nh-feature-card nh-feature-card-wide">
-                              <img src="assets/images/home-new/freescan-icon-3.svg" alt="Metrology - Grade Accuracy" class="nh-feature-card-icon">
+                              <img src="assets/images/home-new/freescan-icon-3.svg" alt="Metrology - Grade Accuracy"
+                                 class="nh-feature-card-icon">
                               <span class="nh-feature-card-text">Metrology -<br>Grade<br>Accuracy</span>
                            </div>
                            <div class="nh-feature-card nh-feature-card-wide">
-                              <img src="assets/images/home-new/freescan-icon-4.svg" alt="Wireless Freedom" class="nh-feature-card-icon">
+                              <img src="assets/images/home-new/freescan-icon-4.svg" alt="Wireless Freedom"
+                                 class="nh-feature-card-icon">
                               <span class="nh-feature-card-text">Wireless<br>Freedom</span>
                            </div>
                         </div>
@@ -824,7 +858,8 @@
                      <!-- Right Image Column (Mobile / Tablet) -->
                      <div class="col-lg-6 col-md-12 nh-hero-right-col">
                         <div class="nh-hero-image-wrap">
-                           <img src="assets/images/home-new/freescan-combo-right-bg.png" alt="FREESCAN COMBO+ Wireless Handheld 3D Scanner" class="nh-hero-img img-fluid">
+                           <img src="assets/images/home-new/freescan-combo-right-bg.png"
+                              alt="FREESCAN COMBO+ Wireless Handheld 3D Scanner" class="nh-hero-img img-fluid">
                         </div>
                      </div>
                   </div>
@@ -883,28 +918,32 @@
                         3D Scanners, Software and Printers<br class="d-none d-sm-block">for Your Business
                      </h3>
                      <p class="wwp-card-desc">
-                        Invest in the right 3D scanning, metrology and 3D printing solutions and build your in-house capability.
+                        Invest in the right 3D scanning, metrology and 3D printing solutions and build your in-house
+                        capability.
                      </p>
 
                      <!-- 3 Image Gallery Grid -->
                      <div class="wwp-gallery-grid">
                         <div class="wwp-gallery-item">
                            <div class="wwp-gallery-img-wrap">
-                              <img src="assets/images/home-new/wwp-card1-img1.png" alt="On-Site Demo" class="wwp-gallery-img">
+                              <img src="assets/images/home-new/wwp-card1-img1.png" alt="On-Site Demo"
+                                 class="wwp-gallery-img">
                            </div>
                            <div class="wwp-gallery-label wwp-label-orange">ON-SITE DEMO</div>
                         </div>
 
                         <div class="wwp-gallery-item">
                            <div class="wwp-gallery-img-wrap">
-                              <img src="assets/images/home-new/wwp-card1-img2.png" alt="Training & Installation" class="wwp-gallery-img">
+                              <img src="assets/images/home-new/wwp-card1-img2.png" alt="Training & Installation"
+                                 class="wwp-gallery-img">
                            </div>
                            <div class="wwp-gallery-label wwp-label-orange">TRAINING &amp; INSTALLATION</div>
                         </div>
 
                         <div class="wwp-gallery-item">
                            <div class="wwp-gallery-img-wrap">
-                              <img src="assets/images/home-new/wwp-card1-img3.png" alt="Our Technology Your Asset" class="wwp-gallery-img">
+                              <img src="assets/images/home-new/wwp-card1-img3.png" alt="Our Technology Your Asset"
+                                 class="wwp-gallery-img">
                            </div>
                            <div class="wwp-gallery-label wwp-label-orange">OUR TECHNOLOGY YOUR ASSET</div>
                         </div>
@@ -928,7 +967,8 @@
                         <!-- Step 2 -->
                         <div class="wwp-step-item">
                            <div class="wwp-step-icon-wrap wwp-icon-orange">
-                              <img src="assets/images/home-new/wwp-card1-icon2.png" alt="Post-Sales Training & SOP Support">
+                              <img src="assets/images/home-new/wwp-card1-icon2.png"
+                                 alt="Post-Sales Training & SOP Support">
                            </div>
                            <h4 class="wwp-step-title">2. POST-SALES TRAINING &amp; SOP SUPPORT</h4>
                            <p class="wwp-step-desc">Complete installation, hands-on training and ongoing support.</p>
@@ -976,7 +1016,8 @@
                            <span>Software</span>
                            <span class="wwp-subpill-arrow"><i class="fa-solid fa-arrow-right"></i></span>
                         </a>
-                        <a href="industrial-3d-printers-for-real-world-manufacturing.php" class="wwp-subpill wwp-subpill-orange">
+                        <a href="industrial-3d-printers-for-real-world-manufacturing.php"
+                           class="wwp-subpill wwp-subpill-orange">
                            <span>3D Printers</span>
                            <span class="wwp-subpill-arrow"><i class="fa-solid fa-arrow-right"></i></span>
                         </a>
@@ -1002,28 +1043,32 @@
                         3D Scanning, Reverse Engineering, Inspection<br class="d-none d-sm-block">&amp; CAD Services
                      </h3>
                      <p class="wwp-card-desc">
-                        Get our 3D services, and you pay us per project.<br class="d-none d-md-block">No equipment investment required.
+                        Get our 3D services, and you pay us per project.<br class="d-none d-md-block">No equipment
+                        investment required.
                      </p>
 
                      <!-- 3 Image Gallery Grid -->
                      <div class="wwp-gallery-grid">
                         <div class="wwp-gallery-item">
                            <div class="wwp-gallery-img-wrap">
-                              <img src="assets/images/home-new/wwp-card2-img1.png" alt="On-Site 3D Scanning" class="wwp-gallery-img">
+                              <img src="assets/images/home-new/wwp-card2-img1.png" alt="On-Site 3D Scanning"
+                                 class="wwp-gallery-img">
                            </div>
                            <div class="wwp-gallery-label wwp-label-navy">ON-SITE 3D SCANNING</div>
                         </div>
 
                         <div class="wwp-gallery-item">
                            <div class="wwp-gallery-img-wrap">
-                              <img src="assets/images/home-new/wwp-card2-img2.png" alt="In-House/Walk-In Scanning" class="wwp-gallery-img">
+                              <img src="assets/images/home-new/wwp-card2-img2.png" alt="In-House/Walk-In Scanning"
+                                 class="wwp-gallery-img">
                            </div>
                            <div class="wwp-gallery-label wwp-label-navy">IN-HOUSE/WALK-IN SCANNING</div>
                         </div>
 
                         <div class="wwp-gallery-item">
                            <div class="wwp-gallery-img-wrap">
-                              <img src="assets/images/home-new/wwp-card2-img3.png" alt="Project Engineering Services" class="wwp-gallery-img">
+                              <img src="assets/images/home-new/wwp-card2-img3.png" alt="Project Engineering Services"
+                                 class="wwp-gallery-img">
                            </div>
                            <div class="wwp-gallery-label wwp-label-navy">PROJECT ENGINEERING SERVICES</div>
                         </div>
@@ -1037,7 +1082,8 @@
                               <img src="assets/images/home-new/wwp-card2-icon1.png" alt="We Choose The Right Solution">
                            </div>
                            <h4 class="wwp-step-title">1. WE CHOOSE THE RIGHT SOLUTION</h4>
-                           <p class="wwp-step-desc">We select the best 3D scanner and software to execute your project.</p>
+                           <p class="wwp-step-desc">We select the best 3D scanner and software to execute your project.
+                           </p>
                         </div>
 
                         <div class="wwp-step-arrow wwp-arrow-blue">
@@ -1047,7 +1093,8 @@
                         <!-- Step 2 -->
                         <div class="wwp-step-item">
                            <div class="wwp-step-icon-wrap wwp-icon-blue">
-                              <img src="assets/images/home-new/wwp-card2-icon2.png" alt="3D Scanning On-Site or In-House">
+                              <img src="assets/images/home-new/wwp-card2-icon2.png"
+                                 alt="3D Scanning On-Site or In-House">
                            </div>
                            <h4 class="wwp-step-title">2. 3D SCANNING ON-SITE OR IN-HOUSE</h4>
                            <p class="wwp-step-desc">We perform 3D scanning at your site or at our facility.</p>
@@ -1063,7 +1110,8 @@
                               <img src="assets/images/home-new/wwp-card2-icon3.png" alt="Quality Check & Processing">
                            </div>
                            <h4 class="wwp-step-title">3. QUALITY CHECK &amp; PROCESSING</h4>
-                           <p class="wwp-step-desc">Data cleaning, inspection and engineering analysis by our experts.</p>
+                           <p class="wwp-step-desc">Data cleaning, inspection and engineering analysis by our experts.
+                           </p>
                         </div>
 
                         <div class="wwp-step-arrow wwp-arrow-blue">
@@ -1082,7 +1130,8 @@
 
                      <!-- Primary CTA Button -->
                      <a href="3d-services.php" class="wwp-main-btn wwp-btn-navy">
-                        Explore Our 3D Services &amp; Engineering Project Done <i class="fa-solid fa-arrow-right ms-2"></i>
+                        Explore Our 3D Services &amp; Engineering Project Done <i
+                           class="fa-solid fa-arrow-right ms-2"></i>
                      </a>
 
                      <!-- Sub-pills Quick Links -->
@@ -1128,7 +1177,8 @@
             </h2>
             <h3 class="eg-subheading">India’s Leading 3D Scanner Master Reseller</h3>
             <p class="eg-desc">
-               From affordable entry-level scanning to high-accuracy metrology systems, we help you choose the right scanner for your application.
+               From affordable entry-level scanning to high-accuracy metrology systems, we help you choose the right
+               scanner for your application.
             </p>
          </div>
 
@@ -1158,7 +1208,8 @@
 
                      <!-- Main Product Image -->
                      <div class="eg-img-wrapper">
-                        <img src="assets/images/home-new/eg-card1-img.png" alt="Entry-Level 3D Scanners" class="eg-product-img">
+                        <img src="assets/images/home-new/eg-card1-img.png" alt="Entry-Level 3D Scanners"
+                           class="eg-product-img">
                      </div>
                   </div>
 
@@ -1177,7 +1228,8 @@
                            <div class="eg-metric-icon">
                               <img src="assets/images/home-new/eg-card1-icon2.png" alt="Price Icon">
                            </div>
-                           <span class="eg-metric-label">Price starting<br>from<br><strong class="eg-price-val">₹1,30,000</strong></span>
+                           <span class="eg-metric-label">Price starting<br>from<br><strong
+                                 class="eg-price-val">₹1,30,000</strong></span>
                         </div>
                         <div class="eg-metric-divider"></div>
                         <div class="eg-metric-col">
@@ -1219,7 +1271,8 @@
 
                      <!-- Main Product Image -->
                      <div class="eg-img-wrapper">
-                        <img src="assets/images/home-new/eg-card2-img.png" alt="Professional 3D Scanners" class="eg-product-img">
+                        <img src="assets/images/home-new/eg-card2-img.png" alt="Professional 3D Scanners"
+                           class="eg-product-img">
                      </div>
                   </div>
 
@@ -1275,12 +1328,14 @@
 
                      <!-- Description -->
                      <p class="eg-card-desc">
-                        High-accuracy, reliable scanners for industrial inspection, quality control and automated measurement.
+                        High-accuracy, reliable scanners for industrial inspection, quality control and automated
+                        measurement.
                      </p>
 
                      <!-- Main Product Image -->
                      <div class="eg-img-wrapper eg-img-framed">
-                        <img src="assets/images/home-new/eg-card3-img.png" alt="Metrology-Grade 3D Scanners" class="eg-product-img">
+                        <img src="assets/images/home-new/eg-card3-img.png" alt="Metrology-Grade 3D Scanners"
+                           class="eg-product-img">
                      </div>
                   </div>
 
@@ -1299,7 +1354,8 @@
                            <div class="eg-metric-icon">
                               <img src="assets/images/home-new/eg-card3-icon2.png" alt="Quality Control">
                            </div>
-                           <span class="eg-metric-label">For Quality<br>Control,<br>Inspection<br>&amp; Automation</span>
+                           <span class="eg-metric-label">For Quality<br>Control,<br>Inspection<br>&amp;
+                              Automation</span>
                         </div>
                         <div class="eg-metric-divider"></div>
                         <div class="eg-metric-col">
@@ -1338,7 +1394,8 @@
                From Requirement to Productivity in 7 Simple Steps
             </h2>
             <p class="sss-subtitle">
-               Our experts help you choose the right 3D scanning solution, validate it with your components, and support you long-term for maximum success.
+               Our experts help you choose the right 3D scanning solution, validate it with your components, and support
+               you long-term for maximum success.
             </p>
          </div>
 
@@ -1358,49 +1415,57 @@
 
                   <!-- Stationary Center Circle -->
                   <div class="sss-center-circle">
-                     <img src="assets/images/home-new/sss-left-center-img.png" alt="Your 3D Scanning Investment Journey" class="sss-center-img">
+                     <img src="assets/images/home-new/sss-left-center-img.png" alt="Your 3D Scanning Investment Journey"
+                        class="sss-center-img">
                   </div>
 
                   <!-- Rotating Satellite Orbit Ring (anticlockwise) -->
                   <div class="sss-orbit-ring" id="sssOrbitRing">
                      <!-- Node 1 -->
-                     <button type="button" class="sss-node-btn active" data-step="1" id="sssNode1" aria-label="Step 1: Submit Requirement">
+                     <button type="button" class="sss-node-btn active" data-step="1" id="sssNode1"
+                        aria-label="Step 1: Submit Requirement">
                         <div class="sss-node-inner">
                            <img src="assets/images/home-new/sss-card1-img.png" alt="Submit Requirement">
                         </div>
                      </button>
                      <!-- Node 2 -->
-                     <button type="button" class="sss-node-btn" data-step="2" id="sssNode2" aria-label="Step 2: Expert Recommendation">
+                     <button type="button" class="sss-node-btn" data-step="2" id="sssNode2"
+                        aria-label="Step 2: Expert Recommendation">
                         <div class="sss-node-inner">
                            <img src="assets/images/home-new/sss-card2-img.png" alt="Expert Recommendation">
                         </div>
                      </button>
                      <!-- Node 3 -->
-                     <button type="button" class="sss-node-btn" data-step="3" id="sssNode3" aria-label="Step 3: Online Demo">
+                     <button type="button" class="sss-node-btn" data-step="3" id="sssNode3"
+                        aria-label="Step 3: Online Demo">
                         <div class="sss-node-inner">
                            <img src="assets/images/home-new/sss-card3-img.png" alt="Online Demo">
                         </div>
                      </button>
                      <!-- Node 4 -->
-                     <button type="button" class="sss-node-btn" data-step="4" id="sssNode4" aria-label="Step 4: Onsite Demo & POC">
+                     <button type="button" class="sss-node-btn" data-step="4" id="sssNode4"
+                        aria-label="Step 4: Onsite Demo & POC">
                         <div class="sss-node-inner">
                            <img src="assets/images/home-new/sss-card4-img.png" alt="Onsite Demo & POC">
                         </div>
                      </button>
                      <!-- Node 5 -->
-                     <button type="button" class="sss-node-btn" data-step="5" id="sssNode5" aria-label="Step 5: Quotation & Order">
+                     <button type="button" class="sss-node-btn" data-step="5" id="sssNode5"
+                        aria-label="Step 5: Quotation & Order">
                         <div class="sss-node-inner">
                            <img src="assets/images/home-new/sss-card5-img.png" alt="Quotation & Order">
                         </div>
                      </button>
                      <!-- Node 6 -->
-                     <button type="button" class="sss-node-btn" data-step="6" id="sssNode6" aria-label="Step 6: Training & Installation">
+                     <button type="button" class="sss-node-btn" data-step="6" id="sssNode6"
+                        aria-label="Step 6: Training & Installation">
                         <div class="sss-node-inner">
                            <img src="assets/images/home-new/sss-card6-img.png" alt="Training & Installation">
                         </div>
                      </button>
                      <!-- Node 7 -->
-                     <button type="button" class="sss-node-btn" data-step="7" id="sssNode7" aria-label="Step 7: Lifetime Support">
+                     <button type="button" class="sss-node-btn" data-step="7" id="sssNode7"
+                        aria-label="Step 7: Lifetime Support">
                         <div class="sss-node-inner">
                            <img src="assets/images/home-new/sss-card7-img.png" alt="Lifetime Support">
                         </div>
@@ -1417,7 +1482,8 @@
                   <!-- Step Dots Navigation -->
                   <div class="sss-step-nav-bar">
                      <div class="sss-step-dots" id="sssStepDots">
-                        <button type="button" class="sss-step-dot active" data-step="1" aria-label="Go to step 1">1</button>
+                        <button type="button" class="sss-step-dot active" data-step="1"
+                           aria-label="Go to step 1">1</button>
                         <button type="button" class="sss-step-dot" data-step="2" aria-label="Go to step 2">2</button>
                         <button type="button" class="sss-step-dot" data-step="3" aria-label="Go to step 3">3</button>
                         <button type="button" class="sss-step-dot" data-step="4" aria-label="Go to step 4">4</button>
@@ -1461,7 +1527,9 @@
                3D Scanning for Every Manufacturing Need
             </h3>
             <p class="ete-desc">
-               From tiny screws to large machines, Vehicles, aircraft, and entire factories—we have the right 3D scanning technology to scan it all, then deliver 3D CAD models or 3D inspection reports based on your needs.
+               From tiny screws to large machines, Vehicles, aircraft, and entire factories—we have the right 3D
+               scanning technology to scan it all, then deliver 3D CAD models or 3D inspection reports based on your
+               needs.
             </p>
          </div>
 
@@ -1489,7 +1557,8 @@
                   <!-- Col 3: Center Hero (Tall) -->
                   <div class="ete-col ete-col-hero">
                      <div class="ete-img-wrap ete-h-hero">
-                        <img src="assets/images/home-new/ete-card1-img4.png" alt="Turntable 3D Scanning" class="ete-img">
+                        <img src="assets/images/home-new/ete-card1-img4.png" alt="Turntable 3D Scanning"
+                           class="ete-img">
                      </div>
                   </div>
                   <!-- Col 4: Mid Right (2 Stacked) -->
@@ -1498,7 +1567,8 @@
                         <img src="assets/images/home-new/ete-card1-img5.png" alt="Component Fixture" class="ete-img">
                      </div>
                      <div class="ete-img-wrap ete-h-half">
-                        <img src="assets/images/home-new/ete-card1-img6.png" alt="Rotary Table Scanning" class="ete-img">
+                        <img src="assets/images/home-new/ete-card1-img6.png" alt="Rotary Table Scanning"
+                           class="ete-img">
                      </div>
                   </div>
                   <!-- Col 5: Right Outer -->
@@ -1573,7 +1643,8 @@
                   <!-- Col 3: Center Hero (Tall) -->
                   <div class="ete-col ete-col-hero">
                      <div class="ete-img-wrap ete-h-hero">
-                        <img src="assets/images/home-new/ete-card3-img4.png" alt="Factory Pipeline Laser Scanning" class="ete-img">
+                        <img src="assets/images/home-new/ete-card3-img4.png" alt="Factory Pipeline Laser Scanning"
+                           class="ete-img">
                      </div>
                   </div>
                   <!-- Col 4: Mid Right (2 Stacked) -->
@@ -1588,7 +1659,8 @@
                   <!-- Col 5: Right Outer -->
                   <div class="ete-col ete-col-outer-right">
                      <div class="ete-img-wrap ete-h-sm">
-                        <img src="assets/images/home-new/ete-card3-img7.png" alt="Facility Infrastructure" class="ete-img">
+                        <img src="assets/images/home-new/ete-card3-img7.png" alt="Facility Infrastructure"
+                           class="ete-img">
                      </div>
                   </div>
                </div>
@@ -1638,64 +1710,84 @@
             <div class="ete-ruler-wrapper">
                <div class="ete-ruler-track">
                   <!-- Vector Ruler Scale matching reference design -->
-                  <svg class="ete-ruler-svg" viewBox="0 0 1200 22" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <!-- Orange Scale Line -->
-                    <line x1="80" y1="2" x2="1120" y2="2" stroke="#f7931e" stroke-width="2.5" />
-                    <!-- Orange Arrow Tip -->
-                    <polygon points="1124,2 1114,-2.5 1114,6.5" fill="#f7931e" />
-                    <!-- Hanging Scale Ticks -->
-                    <line x1="80" y1="2" x2="80" y2="10" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="100" y1="2" x2="100" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="120" y1="2" x2="120" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="140" y1="2" x2="140" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="160" y1="2" x2="160" y2="10" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="180" y1="2" x2="180" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="200" y1="2" x2="200" y2="12" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="220" y1="2" x2="220" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="240" y1="2" x2="240" y2="10" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="260" y1="2" x2="260" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="280" y1="2" x2="280" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="300" y1="2" x2="300" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="320" y1="2" x2="320" y2="10" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="340" y1="2" x2="340" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="360" y1="2" x2="360" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="380" y1="2" x2="380" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="400" y1="2" x2="400" y2="15" stroke="#94a3b8" stroke-width="1.75" stroke-linecap="round" />
-                    <line x1="420" y1="2" x2="420" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="440" y1="2" x2="440" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="460" y1="2" x2="460" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="480" y1="2" x2="480" y2="10" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="500" y1="2" x2="500" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="520" y1="2" x2="520" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="540" y1="2" x2="540" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="560" y1="2" x2="560" y2="10" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="580" y1="2" x2="580" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="600" y1="2" x2="600" y2="12" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="620" y1="2" x2="620" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="640" y1="2" x2="640" y2="10" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="660" y1="2" x2="660" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="680" y1="2" x2="680" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="700" y1="2" x2="700" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="720" y1="2" x2="720" y2="10" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="740" y1="2" x2="740" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="760" y1="2" x2="760" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="780" y1="2" x2="780" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="800" y1="2" x2="800" y2="15" stroke="#94a3b8" stroke-width="1.75" stroke-linecap="round" />
-                    <line x1="820" y1="2" x2="820" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="840" y1="2" x2="840" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="860" y1="2" x2="860" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="880" y1="2" x2="880" y2="10" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="900" y1="2" x2="900" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="920" y1="2" x2="920" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="940" y1="2" x2="940" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="960" y1="2" x2="960" y2="10" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="980" y1="2" x2="980" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="1000" y1="2" x2="1000" y2="12" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="1020" y1="2" x2="1020" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="1040" y1="2" x2="1040" y2="10" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="1060" y1="2" x2="1060" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="1080" y1="2" x2="1080" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
-                    <line x1="1100" y1="2" x2="1100" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                  <svg class="ete-ruler-svg" viewBox="0 0 1200 22" preserveAspectRatio="none" fill="none"
+                     xmlns="http://www.w3.org/2000/svg">
+                     <!-- Orange Scale Line -->
+                     <line x1="80" y1="2" x2="1120" y2="2" stroke="#f7931e" stroke-width="2.5" />
+                     <!-- Orange Arrow Tip -->
+                     <polygon points="1124,2 1114,-2.5 1114,6.5" fill="#f7931e" />
+                     <!-- Hanging Scale Ticks -->
+                     <line x1="80" y1="2" x2="80" y2="10" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="100" y1="2" x2="100" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="120" y1="2" x2="120" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="140" y1="2" x2="140" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="160" y1="2" x2="160" y2="10" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="180" y1="2" x2="180" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="200" y1="2" x2="200" y2="12" stroke="#94a3b8" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="220" y1="2" x2="220" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="240" y1="2" x2="240" y2="10" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="260" y1="2" x2="260" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="280" y1="2" x2="280" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="300" y1="2" x2="300" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="320" y1="2" x2="320" y2="10" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="340" y1="2" x2="340" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="360" y1="2" x2="360" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="380" y1="2" x2="380" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="400" y1="2" x2="400" y2="15" stroke="#94a3b8" stroke-width="1.75"
+                        stroke-linecap="round" />
+                     <line x1="420" y1="2" x2="420" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="440" y1="2" x2="440" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="460" y1="2" x2="460" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="480" y1="2" x2="480" y2="10" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="500" y1="2" x2="500" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="520" y1="2" x2="520" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="540" y1="2" x2="540" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="560" y1="2" x2="560" y2="10" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="580" y1="2" x2="580" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="600" y1="2" x2="600" y2="12" stroke="#94a3b8" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="620" y1="2" x2="620" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="640" y1="2" x2="640" y2="10" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="660" y1="2" x2="660" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="680" y1="2" x2="680" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="700" y1="2" x2="700" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="720" y1="2" x2="720" y2="10" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="740" y1="2" x2="740" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="760" y1="2" x2="760" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="780" y1="2" x2="780" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="800" y1="2" x2="800" y2="15" stroke="#94a3b8" stroke-width="1.75"
+                        stroke-linecap="round" />
+                     <line x1="820" y1="2" x2="820" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="840" y1="2" x2="840" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="860" y1="2" x2="860" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="880" y1="2" x2="880" y2="10" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="900" y1="2" x2="900" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="920" y1="2" x2="920" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="940" y1="2" x2="940" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="960" y1="2" x2="960" y2="10" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="980" y1="2" x2="980" y2="7" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" />
+                     <line x1="1000" y1="2" x2="1000" y2="12" stroke="#94a3b8" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="1020" y1="2" x2="1020" y2="7" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="1040" y1="2" x2="1040" y2="10" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="1060" y1="2" x2="1060" y2="7" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="1080" y1="2" x2="1080" y2="7" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
+                     <line x1="1100" y1="2" x2="1100" y2="7" stroke="#cbd5e1" stroke-width="1.5"
+                        stroke-linecap="round" />
                   </svg>
                </div>
 
@@ -1753,49 +1845,57 @@
 
                   <!-- Stationary Center Circle -->
                   <div class="wf-center-circle">
-                     <img src="assets/images/home-new/wf-left-center-img.png" alt="End-to-end 3D Scanning Service" class="wf-center-img">
+                     <img src="assets/images/home-new/wf-left-center-img.png" alt="End-to-end 3D Scanning Service"
+                        class="wf-center-img">
                   </div>
 
                   <!-- Rotating Satellite Orbit Ring (anticlockwise) -->
                   <div class="wf-orbit-ring" id="wfOrbitRing">
                      <!-- Node 1 -->
-                     <button type="button" class="wf-node-btn active" data-step="1" id="wfNode1" aria-label="Step 1: Tell Us What You Need to Scan">
+                     <button type="button" class="wf-node-btn active" data-step="1" id="wfNode1"
+                        aria-label="Step 1: Tell Us What You Need to Scan">
                         <div class="wf-node-inner">
                            <img src="assets/images/home-new/wf-card1-img.png" alt="Tell Us What You Need to Scan">
                         </div>
                      </button>
                      <!-- Node 2 -->
-                     <button type="button" class="wf-node-btn" data-step="2" id="wfNode2" aria-label="Step 2: Choose How We Scan">
+                     <button type="button" class="wf-node-btn" data-step="2" id="wfNode2"
+                        aria-label="Step 2: Choose How We Scan">
                         <div class="wf-node-inner">
                            <img src="assets/images/home-new/wf-card2-img.png" alt="Choose How We Scan">
                         </div>
                      </button>
                      <!-- Node 3 -->
-                     <button type="button" class="wf-node-btn" data-step="3" id="wfNode3" aria-label="Step 3: 3D Scanning Process">
+                     <button type="button" class="wf-node-btn" data-step="3" id="wfNode3"
+                        aria-label="Step 3: 3D Scanning Process">
                         <div class="wf-node-inner">
                            <img src="assets/images/home-new/wf-card3-img.png" alt="3D Scanning Process">
                         </div>
                      </button>
                      <!-- Node 4 -->
-                     <button type="button" class="wf-node-btn" data-step="4" id="wfNode4" aria-label="Step 4: Data Processing">
+                     <button type="button" class="wf-node-btn" data-step="4" id="wfNode4"
+                        aria-label="Step 4: Data Processing">
                         <div class="wf-node-inner">
                            <img src="assets/images/home-new/wf-card4-img.png" alt="Data Processing">
                         </div>
                      </button>
                      <!-- Node 5 -->
-                     <button type="button" class="wf-node-btn" data-step="5" id="wfNode5" aria-label="Step 5: Reverse Engineering & CAD Modelling">
+                     <button type="button" class="wf-node-btn" data-step="5" id="wfNode5"
+                        aria-label="Step 5: Reverse Engineering & CAD Modelling">
                         <div class="wf-node-inner">
                            <img src="assets/images/home-new/wf-card5-img.png" alt="Reverse Engineering & CAD Modelling">
                         </div>
                      </button>
                      <!-- Node 6 -->
-                     <button type="button" class="wf-node-btn" data-step="6" id="wfNode6" aria-label="Step 6: Inspection Analysis">
+                     <button type="button" class="wf-node-btn" data-step="6" id="wfNode6"
+                        aria-label="Step 6: Inspection Analysis">
                         <div class="wf-node-inner">
                            <img src="assets/images/home-new/wf-card6-img.png" alt="Inspection Analysis">
                         </div>
                      </button>
                      <!-- Node 7 -->
-                     <button type="button" class="wf-node-btn" data-step="7" id="wfNode7" aria-label="Step 7: Final Deliverables & Support">
+                     <button type="button" class="wf-node-btn" data-step="7" id="wfNode7"
+                        aria-label="Step 7: Final Deliverables & Support">
                         <div class="wf-node-inner">
                            <img src="assets/images/home-new/wf-card7-img.png" alt="Final Deliverables & Support">
                         </div>
@@ -1812,7 +1912,8 @@
                   <!-- Step Dots Navigation -->
                   <div class="wf-step-nav-bar">
                      <div class="wf-step-dots" id="wfStepDots">
-                        <button type="button" class="wf-step-dot active" data-step="1" aria-label="Go to step 1">1</button>
+                        <button type="button" class="wf-step-dot active" data-step="1"
+                           aria-label="Go to step 1">1</button>
                         <button type="button" class="wf-step-dot" data-step="2" aria-label="Go to step 2">2</button>
                         <button type="button" class="wf-step-dot" data-step="3" aria-label="Go to step 3">3</button>
                         <button type="button" class="wf-step-dot" data-step="4" aria-label="Go to step 4">4</button>
@@ -1852,10 +1953,16 @@
                   <div class="about-left-content">
                      <h2 class="about-title">About Us</h2>
                      <p class="about-desc">
-                        At <span class="about-orange">Precise3DM</span>, we provide manufacturing companies with a comprehensive package, including <span class="about-orange">3D Scanners, 3D Printers, 3D Reverse Engineering, and 3D Inspection software</span>, tailored for their unique requirements as part of their <span class="about-orange">CAPEX investments</span>.
+                        At <span class="about-orange">Precise3DM</span>, we provide manufacturing companies with a
+                        comprehensive package, including <span class="about-orange">3D Scanners, 3D Printers, 3D Reverse
+                           Engineering, and 3D Inspection software</span>, tailored for their unique requirements as
+                        part of their <span class="about-orange">CAPEX investments</span>.
                      </p>
                      <p class="about-desc">
-                        For those looking to incorporate this technology into their OPEX model or assess the technology and its benefits before investing, we also offer value-driven advanced <span class="about-orange">3D services, encompassing 3D scanning, Reverse Engineering, printing, and inspection solutions</span>.
+                        For those looking to incorporate this technology into their OPEX model or assess the technology
+                        and its benefits before investing, we also offer value-driven advanced <span
+                           class="about-orange">3D services, encompassing 3D scanning, Reverse Engineering, printing,
+                           and inspection solutions</span>.
                      </p>
                      <div class="about-btn-wrap">
                         <a href="About_us.php" class="about-btn">Know More About Us</a>
@@ -1867,7 +1974,8 @@
                <div class="col-lg-6 col-12 about-right-col">
                   <div class="about-right-content">
                      <div class="about-logo-wrap">
-                        <img src="assets/images/home-new/about-right-logo.png" alt="Precise3DM Logo" class="about-logo-img">
+                        <img src="assets/images/home-new/about-right-logo.png" alt="Precise3DM Logo"
+                           class="about-logo-img">
                      </div>
 
                      <div class="about-stats-grid">
@@ -1940,7 +2048,8 @@
             <!-- Card 2 -->
             <a href="digital-manufacturing-solutions-for-auto-components-and-tier-suppliers.php" class="iws-card">
                <div class="iws-card-img-wrap">
-                  <img src="assets/images/home-new/iws-img2.png" alt="Auto Components &amp; Tier Suppliers" class="iws-card-img">
+                  <img src="assets/images/home-new/iws-img2.png" alt="Auto Components &amp; Tier Suppliers"
+                     class="iws-card-img">
                   <div class="iws-badge">
                      <img src="assets/images/home-new/iws-icon2.png" alt="Auto Components Icon" class="iws-badge-icon">
                   </div>
@@ -2033,7 +2142,8 @@
                <div class="iws-card-img-wrap">
                   <img src="assets/images/home-new/iws-img9.png" alt="Orthopaedic Implant" class="iws-card-img">
                   <div class="iws-badge">
-                     <img src="assets/images/home-new/iws-icon9.png" alt="Orthopaedic Implant Icon" class="iws-badge-icon">
+                     <img src="assets/images/home-new/iws-icon9.png" alt="Orthopaedic Implant Icon"
+                        class="iws-badge-icon">
                   </div>
                </div>
                <div class="iws-card-body">
@@ -2046,7 +2156,8 @@
                <div class="iws-card-img-wrap">
                   <img src="assets/images/home-new/iws-img10.png" alt="Industrial Machinery" class="iws-card-img">
                   <div class="iws-badge">
-                     <img src="assets/images/home-new/iws-icon10.png" alt="Industrial Machinery Icon" class="iws-badge-icon">
+                     <img src="assets/images/home-new/iws-icon10.png" alt="Industrial Machinery Icon"
+                        class="iws-badge-icon">
                   </div>
                </div>
                <div class="iws-card-body">
@@ -2059,7 +2170,8 @@
                <div class="iws-card-img-wrap">
                   <img src="assets/images/home-new/iws-img11.png" alt="Heavy Engineering" class="iws-card-img">
                   <div class="iws-badge">
-                     <img src="assets/images/home-new/iws-icon11.png" alt="Heavy Engineering Icon" class="iws-badge-icon">
+                     <img src="assets/images/home-new/iws-icon11.png" alt="Heavy Engineering Icon"
+                        class="iws-badge-icon">
                   </div>
                </div>
                <div class="iws-card-body">
@@ -2068,9 +2180,11 @@
             </a>
 
             <!-- Card 12 -->
-            <a href="digital-manufacturing-solution-for-construction-earthmoving-equipment-manufacturing.php" class="iws-card">
+            <a href="digital-manufacturing-solution-for-construction-earthmoving-equipment-manufacturing.php"
+               class="iws-card">
                <div class="iws-card-img-wrap">
-                  <img src="assets/images/home-new/iws-img12.png" alt="Construction &amp; Earthmoving Equipment" class="iws-card-img">
+                  <img src="assets/images/home-new/iws-img12.png" alt="Construction &amp; Earthmoving Equipment"
+                     class="iws-card-img">
                   <div class="iws-badge">
                      <img src="assets/images/home-new/iws-icon12.png" alt="Construction Icon" class="iws-badge-icon">
                   </div>
@@ -2094,11 +2208,14 @@
             </a>
 
             <!-- Card 14 -->
-            <a href="digital-manufacturing-solutions-for-material-handling-equipment-manufacturing.php" class="iws-card">
+            <a href="digital-manufacturing-solutions-for-material-handling-equipment-manufacturing.php"
+               class="iws-card">
                <div class="iws-card-img-wrap">
-                  <img src="assets/images/home-new/iws-img14.png" alt="Material Handling Equipment Manufacturing" class="iws-card-img">
+                  <img src="assets/images/home-new/iws-img14.png" alt="Material Handling Equipment Manufacturing"
+                     class="iws-card-img">
                   <div class="iws-badge">
-                     <img src="assets/images/home-new/iws-icon14.png" alt="Material Handling Icon" class="iws-badge-icon">
+                     <img src="assets/images/home-new/iws-icon14.png" alt="Material Handling Icon"
+                        class="iws-badge-icon">
                   </div>
                </div>
                <div class="iws-card-body">
@@ -2137,7 +2254,8 @@
                <div class="iws-card-img-wrap">
                   <img src="assets/images/home-new/iws-img17.png" alt="Foundry &amp; Casting" class="iws-card-img">
                   <div class="iws-badge">
-                     <img src="assets/images/home-new/iws-icon17.png" alt="Foundry &amp; Casting Icon" class="iws-badge-icon">
+                     <img src="assets/images/home-new/iws-icon17.png" alt="Foundry &amp; Casting Icon"
+                        class="iws-badge-icon">
                   </div>
                </div>
                <div class="iws-card-body">
@@ -2174,7 +2292,8 @@
             <!-- Card 20 -->
             <a href="sheet-metal-springback.php" class="iws-card">
                <div class="iws-card-img-wrap">
-                  <img src="assets/images/home-new/iws-img20.png" alt="Sheet Metal &amp; Metal Fabrication" class="iws-card-img">
+                  <img src="assets/images/home-new/iws-img20.png" alt="Sheet Metal &amp; Metal Fabrication"
+                     class="iws-card-img">
                   <div class="iws-badge">
                      <img src="assets/images/home-new/iws-icon20.png" alt="Sheet Metal Icon" class="iws-badge-icon">
                   </div>
@@ -2189,7 +2308,8 @@
                <div class="iws-card-img-wrap">
                   <img src="assets/images/home-new/iws-img21.png" alt="Electrical Equipment" class="iws-card-img">
                   <div class="iws-badge">
-                     <img src="assets/images/home-new/iws-icon21.png" alt="Electrical Equipment Icon" class="iws-badge-icon">
+                     <img src="assets/images/home-new/iws-icon21.png" alt="Electrical Equipment Icon"
+                        class="iws-badge-icon">
                   </div>
                </div>
                <div class="iws-card-body">
@@ -2213,9 +2333,11 @@
             <!-- Card 23 -->
             <a href="pumps-valves-manufacturing.php" class="iws-card">
                <div class="iws-card-img-wrap">
-                  <img src="assets/images/home-new/iws-img23.png" alt="Pumps, Valves &amp; Flow Control Equipment Manufacturing" class="iws-card-img">
+                  <img src="assets/images/home-new/iws-img23.png"
+                     alt="Pumps, Valves &amp; Flow Control Equipment Manufacturing" class="iws-card-img">
                   <div class="iws-badge">
-                     <img src="assets/images/home-new/iws-icon23.png" alt="Pumps &amp; Valves Icon" class="iws-badge-icon">
+                     <img src="assets/images/home-new/iws-icon23.png" alt="Pumps &amp; Valves Icon"
+                        class="iws-badge-icon">
                   </div>
                </div>
                <div class="iws-card-body">
@@ -2226,9 +2348,11 @@
             <!-- Card 24 -->
             <a href="digital-manufacturing-solutions-for-energy-equipment.php" class="iws-card">
                <div class="iws-card-img-wrap">
-                  <img src="assets/images/home-new/iws-img24.png" alt="Energy Equipment — Wind, Solar &amp; Power Equipment" class="iws-card-img">
+                  <img src="assets/images/home-new/iws-img24.png"
+                     alt="Energy Equipment — Wind, Solar &amp; Power Equipment" class="iws-card-img">
                   <div class="iws-badge">
-                     <img src="assets/images/home-new/iws-icon24.png" alt="Energy Equipment Icon" class="iws-badge-icon">
+                     <img src="assets/images/home-new/iws-icon24.png" alt="Energy Equipment Icon"
+                        class="iws-badge-icon">
                   </div>
                </div>
                <div class="iws-card-body">
@@ -2263,7 +2387,8 @@
                   </div>
                   <div class="fc-card-body">
                      <h3 class="fc-card-title">3D Scanning Services</h3>
-                     <p class="fc-card-desc">Have physical parts or machines but unable to measure for design or quality control</p>
+                     <p class="fc-card-desc">Have physical parts or machines but unable to measure for design or quality
+                        control</p>
                      <div class="fc-card-btn-wrap">
                         <a href="3d-scanning-services-in-india.php" class="fc-btn">Explore Scanning Service</a>
                      </div>
@@ -2276,16 +2401,20 @@
                <div class="fc-card">
                   <div class="fc-badge-num">2</div>
                   <div class="fc-card-img-wrap">
-                     <img src="assets/images/home-new/fc-img2.png" alt="3D Reverse Engineering Services" class="fc-card-img">
+                     <img src="assets/images/home-new/fc-img2.png" alt="3D Reverse Engineering Services"
+                        class="fc-card-img">
                      <div class="fc-icon-badge">
-                        <img src="assets/images/home-new/fc-icon2.png" alt="Reverse Engineering Icon" class="fc-icon-img">
+                        <img src="assets/images/home-new/fc-icon2.png" alt="Reverse Engineering Icon"
+                           class="fc-icon-img">
                      </div>
                   </div>
                   <div class="fc-card-body">
                      <h3 class="fc-card-title">3D Reverse Engineering Services</h3>
-                     <p class="fc-card-desc">Want to create CAD models from physical objects for manufacturing or benchmarking?</p>
+                     <p class="fc-card-desc">Want to create CAD models from physical objects for manufacturing or
+                        benchmarking?</p>
                      <div class="fc-card-btn-wrap">
-                        <a href="3d-Reverse-Engineering-Services-in-india.php" class="fc-btn">Explore Reverse Engineering Service</a>
+                        <a href="3d-Reverse-Engineering-Services-in-india.php" class="fc-btn">Explore Reverse
+                           Engineering Service</a>
                      </div>
                   </div>
                </div>
@@ -2303,7 +2432,8 @@
                   </div>
                   <div class="fc-card-body">
                      <h3 class="fc-card-title">3D Scanners</h3>
-                     <p class="fc-card-desc">Planning to invest in 3D scanners to set up an in-house scanning facility for reverse engineering and inspection?</p>
+                     <p class="fc-card-desc">Planning to invest in 3D scanners to set up an in-house scanning facility
+                        for reverse engineering and inspection?</p>
                      <div class="fc-card-btn-wrap">
                         <a href="3d-scanners-in-india.php" class="fc-btn">Explore 3D Scanners</a>
                      </div>
@@ -2316,14 +2446,16 @@
                <div class="fc-card">
                   <div class="fc-badge-num">4</div>
                   <div class="fc-card-img-wrap">
-                     <img src="assets/images/home-new/fc-img4.png" alt="3D Reverse Engineering &amp; Inspection Software" class="fc-card-img">
+                     <img src="assets/images/home-new/fc-img4.png"
+                        alt="3D Reverse Engineering &amp; Inspection Software" class="fc-card-img">
                      <div class="fc-icon-badge">
                         <img src="assets/images/home-new/fc-icon4.png" alt="Software Icon" class="fc-icon-img">
                      </div>
                   </div>
                   <div class="fc-card-body">
                      <h3 class="fc-card-title">3D Reverse Engineering &amp; Inspection Software</h3>
-                     <p class="fc-card-desc">Already have 3D scanners? Looking to add inspection or reverse engineering software such as Geomagic(Hexagon) to your workflow?</p>
+                     <p class="fc-card-desc">Already have 3D scanners? Looking to add inspection or reverse engineering
+                        software such as Geomagic(Hexagon) to your workflow?</p>
                      <div class="fc-card-btn-wrap">
                         <a href="3d-inspection-service.php" class="fc-btn">Explore Inspection Software</a>
                      </div>
@@ -2345,7 +2477,7 @@
 
    <!-- Hero Slider Interactive Controller -->
    <script>
-      (function() {
+      (function () {
          const slides = document.querySelectorAll('.nh-slide');
          const indicators = document.querySelectorAll('.nh-indicator-dot');
          const prevBtn = document.getElementById('nhPrevBtn');
@@ -2389,7 +2521,7 @@
          }
 
          if (nextBtn) {
-            nextBtn.addEventListener('click', function(e) {
+            nextBtn.addEventListener('click', function (e) {
                e.preventDefault();
                nextSlide();
                startAutoPlay();
@@ -2397,15 +2529,15 @@
          }
 
          if (prevBtn) {
-            prevBtn.addEventListener('click', function(e) {
+            prevBtn.addEventListener('click', function (e) {
                e.preventDefault();
                prevSlide();
                startAutoPlay();
             });
          }
 
-         indicators.forEach(function(dot) {
-            dot.addEventListener('click', function() {
+         indicators.forEach(function (dot) {
+            dot.addEventListener('click', function () {
                const slideIndex = parseInt(this.getAttribute('data-slide-to'), 10);
                goToSlide(slideIndex);
                startAutoPlay();
@@ -2418,11 +2550,11 @@
 
             // Touch swipe support
             let startX = 0;
-            heroSection.addEventListener('touchstart', function(e) {
+            heroSection.addEventListener('touchstart', function (e) {
                startX = e.touches[0].clientX;
             }, { passive: true });
 
-            heroSection.addEventListener('touchend', function(e) {
+            heroSection.addEventListener('touchend', function (e) {
                const endX = e.changedTouches[0].clientX;
                const diff = startX - endX;
                if (Math.abs(diff) > 40) {
@@ -2443,7 +2575,7 @@
 
    <!-- 7 Simple Steps Rotating Stepper Interactive Script -->
    <script>
-      (function() {
+      (function () {
          const SSS_DATA = [
             {
                step: 1,
@@ -2713,7 +2845,7 @@
 
          // Event Listeners for Orbit Nodes
          nodeButtons.forEach((node, idx) => {
-            node.addEventListener('click', function(e) {
+            node.addEventListener('click', function (e) {
                e.preventDefault();
                rotateToStep(idx);
                startAuto();
@@ -2722,7 +2854,7 @@
 
          // Event Listeners for Step Dots
          stepDots.forEach((dot, idx) => {
-            dot.addEventListener('click', function(e) {
+            dot.addEventListener('click', function (e) {
                e.preventDefault();
                rotateToStep(idx);
                startAuto();
@@ -2731,7 +2863,7 @@
 
          // Event Listener for Next Card click
          if (nextSlot) {
-            nextSlot.addEventListener('click', function() {
+            nextSlot.addEventListener('click', function () {
                nextStep();
                startAuto();
             });
@@ -2752,7 +2884,7 @@
 
    <!-- End-To-End 3D Scanning Portfolio Controller Script -->
    <script>
-      (function() {
+      (function () {
          const tabs = document.querySelectorAll('.ete-tab-item');
          const markers = document.querySelectorAll('.ete-marker-col');
          const sets = document.querySelectorAll('.ete-gallery-set');
@@ -2808,7 +2940,7 @@
          }
 
          tabs.forEach((tab, i) => {
-            tab.addEventListener('click', function(e) {
+            tab.addEventListener('click', function (e) {
                e.preventDefault();
                switchSet(i);
                startAuto();
@@ -2816,7 +2948,7 @@
          });
 
          markers.forEach((m, i) => {
-            m.addEventListener('click', function(e) {
+            m.addEventListener('click', function (e) {
                e.preventDefault();
                switchSet(i);
                startAuto();
@@ -2835,7 +2967,7 @@
 
    <!-- Workflow of End-to-End 3D Scanning Service Interactive Controller -->
    <script>
-      (function() {
+      (function () {
          const WF_DATA = [
             {
                step: 1,
@@ -3162,7 +3294,7 @@
 
          // Event Listeners
          nodeButtons.forEach((btn, i) => {
-            btn.addEventListener('click', function(e) {
+            btn.addEventListener('click', function (e) {
                e.preventDefault();
                goToStep(i);
                startAuto();
@@ -3170,7 +3302,7 @@
          });
 
          stepDots.forEach((dot, i) => {
-            dot.addEventListener('click', function(e) {
+            dot.addEventListener('click', function (e) {
                e.preventDefault();
                goToStep(i);
                startAuto();
@@ -3178,7 +3310,7 @@
          });
 
          if (nextSlot) {
-            nextSlot.addEventListener('click', function(e) {
+            nextSlot.addEventListener('click', function (e) {
                e.preventDefault();
                nextStep();
                startAuto();
@@ -3199,7 +3331,7 @@
 
    <!-- About Us Statistics Animated Synchronized Counter -->
    <script>
-      (function() {
+      (function () {
          const statsGrid = document.querySelector('.about-stats-grid');
          const statEls = document.querySelectorAll('.about-stat-num');
          if (!statEls.length) return;

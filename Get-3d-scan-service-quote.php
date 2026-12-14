@@ -134,6 +134,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <!-- Left Side -->
                         <div class="col-lg-5 left-side" style="background-image: url('assets/images/3d-service-request/hero-left-bg.png');">
                             <div class="left-content">
+                                <h1 style="display:none">Get 3D Scanning Services Quote</h1>
                                 <h2 class="left-title">3D Service Request</h2>
                                 <p class="left-text">Please provide your contact details. We will get in touch with you regarding your requirement.</p>
 

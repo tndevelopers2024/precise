@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Explore the Tri-Mode Wireless Laser 3D Scanner for fast, accurate, and flexible industrial 3D scanning. Contact Precise3DM for expert solutions.">
     <title>EinScan Rigil Tri-Mode Wireless Laser 3D Scanner | Precise3DM</title>
+    <link rel="canonical" href="https://www.precise3dm.com/tri-mode-wireless-laser-3d-scanner.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">

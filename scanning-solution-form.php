@@ -1,15 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>3D Scanning Solution Form</title>
-    
+    <title>Book 3D Scanner Demo & Request Quote | Precise3DM</title>
+    <meta name="title" content="Book 3D Scanner Demo & Request Quote | Precise3DM" />
+    <meta name="description"
+        content="Book a live 3D scanner demo, request a quotation and get expert consultation from Precise3DM. Find the right 3D scanning solution for your business" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.precise3dm.com/scanning-solution-form.php" />
+    <meta property="og:title" content="Book 3D Scanner Demo & Request Quote | Precise3DM" />
+    <meta property="og:description"
+        content="Book a live 3D scanner demo, request a quotation and get expert consultation from Precise3DM. Find the right 3D scanning solution for your business" />
+    <meta property="og:image" content="https://www.precise3dm.com/assets/images/scanning-solution-form/left-img.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.precise3dm.com/scanning-solution-form.php" />
+    <meta property="twitter:title" content="Book 3D Scanner Demo & Request Quote | Precise3DM" />
+    <meta property="twitter:description"
+        content="Book a live 3D scanner demo, request a quotation and get expert consultation from Precise3DM. Find the right 3D scanning solution for your business" />
+    <meta property="twitter:image"
+        content="https://www.precise3dm.com/assets/images/scanning-solution-form/left-img.png" />
+
+    <link rel="canonical" href="https://www.precise3dm.com/scanning-solution-form.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
+
+
     <!-- Site Dependencies -->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
     <link rel="stylesheet" href="assets/css/styles.css">
-    
+
     <!-- Form Dependencies -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,20 +43,20 @@
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
 
     <style>
-        .lp-stats-box{
-            gap:20px;
+        .lp-stats-box {
+            gap: 20px;
         }
     </style>
 </head>
 
 <body>
-   <?php include('includes/header.php'); ?>
+    <?php include('includes/header.php'); ?>
     <div class="form-layout-wrapper">
         <!-- LEFT PANEL -->
         <div class="left-panel">
             <h1 class="lp-title">Get the Right 3D<br>Scanning Solution</h1>
             <p class="lp-subtitle">Book a Live Demo, Request a Quote, or Both &ndash; All in One Place.</p>
-            
+
             <ul class="lp-benefits">
                 <li><i class="fa-solid fa-circle-check"></i> Live Demo (Online / Onsite)</li>
                 <li><i class="fa-solid fa-circle-check"></i> Commercial Proposal</li>
@@ -42,26 +67,30 @@
 
             <div class="lp-stats-box">
                 <div class="stat-item">
-                    <img src="assets/images/scanning-solution-form/icon1.png" alt="Customers" class="stat-icon" onerror="this.src=''; this.className='fa-solid fa-users stat-fa-fallback';">
+                    <img src="assets/images/scanning-solution-form/icon1.png" alt="Customers" class="stat-icon"
+                        onerror="this.src=''; this.className='fa-solid fa-users stat-fa-fallback';">
                     <div class="stat-number">300+</div>
                     <div class="stat-text">Industrial<br>Customers</div>
                 </div>
                 <div class="stat-divider"></div>
                 <div class="stat-item">
-                    <img src="assets/images/scanning-solution-form/icon2.png" alt="Experience" class="stat-icon" onerror="this.src=''; this.className='fa-solid fa-star stat-fa-fallback';">
+                    <img src="assets/images/scanning-solution-form/icon2.png" alt="Experience" class="stat-icon"
+                        onerror="this.src=''; this.className='fa-solid fa-star stat-fa-fallback';">
                     <div class="stat-number">10+</div>
                     <div class="stat-text">Years of<br>Experience</div>
                 </div>
                 <div class="stat-divider"></div>
                 <div class="stat-item">
-                    <img src="assets/images/scanning-solution-form/icon3.png" alt="Geomagic" class="stat-icon" onerror="this.src=''; this.className='fa-solid fa-cube stat-fa-fallback';">
+                    <img src="assets/images/scanning-solution-form/icon3.png" alt="Geomagic" class="stat-icon"
+                        onerror="this.src=''; this.className='fa-solid fa-cube stat-fa-fallback';">
                     <div class="stat-number">50+</div>
                     <div class="stat-text">Geomagic<br>installations</div>
                 </div>
             </div>
 
             <div class="lp-image-wrapper">
-                <img src="assets/images/scanning-solution-form/left-img.png" alt="Scanning Process" class="lp-image" onerror="this.style.display='none'">
+                <img src="assets/images/scanning-solution-form/left-img.png" alt="Scanning Process" class="lp-image"
+                    onerror="this.style.display='none'">
             </div>
         </div>
 
@@ -73,22 +102,29 @@
                     <div class="stepper-header">
                         <span class="step-count-text">Step 1 of 6</span>
                         <div class="stepper-dots">
-                            <div class="dot active">1</div><div class="line"></div>
-                            <div class="dot">2</div><div class="line"></div>
-                            <div class="dot">3</div><div class="line"></div>
-                            <div class="dot">4</div><div class="line"></div>
-                            <div class="dot">5</div><div class="line"></div>
+                            <div class="dot active">1</div>
+                            <div class="line"></div>
+                            <div class="dot">2</div>
+                            <div class="line"></div>
+                            <div class="dot">3</div>
+                            <div class="line"></div>
+                            <div class="dot">4</div>
+                            <div class="line"></div>
+                            <div class="dot">5</div>
+                            <div class="line"></div>
                             <div class="dot">6</div>
                         </div>
                     </div>
 
                     <h2 class="form-section-title">Your Contact Information</h2>
-                    <p class="form-mandatory-text">All field marked with <span class="text-danger">*</span> are mandatory</p>
+                    <p class="form-mandatory-text">All field marked with <span class="text-danger">*</span> are
+                        mandatory</p>
 
                     <div class="form-grid">
                         <div class="form-group full-width">
                             <label>Full Name <span class="text-danger">*</span></label>
-                            <input type="text" name="full_name" id="full_name" placeholder="Enter your full name" required>
+                            <input type="text" name="full_name" id="full_name" placeholder="Enter your full name"
+                                required>
                         </div>
                         <div class="form-group full-width">
                             <label>Company Name</label>
@@ -100,16 +136,18 @@
                         </div>
                         <div class="form-group full-width">
                             <label>Business Email <span class="text-danger">*</span></label>
-                            <input type="email" name="business_email" id="business_email" placeholder="Enter your Business Email" required>
+                            <input type="email" name="business_email" id="business_email"
+                                placeholder="Enter your Business Email" required>
                         </div>
-                        
+
                         <div class="form-group full-width">
                             <label>Mobile Number <span class="text-danger">*</span></label>
                             <div class="phone-input-group">
                                 <select id="phoneCodeSelect" name="phone_code">
                                     <option value="" disabled selected>Code</option>
                                 </select>
-                                <input type="tel" id="mobile_number" name="mobile_number" placeholder="Enter mobile number" required>
+                                <input type="tel" id="mobile_number" name="mobile_number"
+                                    placeholder="Enter mobile number" required>
                             </div>
                         </div>
 
@@ -160,7 +198,9 @@
                         <label class="action-card">
                             <input type="radio" name="intent" value="quote" style="display: none;">
                             <div class="action-card-content">
-                                <img src="assets/images/scanning-solution-form/what-icon1.png" alt="Quote" class="action-icon" onerror="this.src=''; this.className='fa-solid fa-file-invoice-dollar action-icon';">
+                                <img src="assets/images/scanning-solution-form/what-icon1.png" alt="Quote"
+                                    class="action-icon"
+                                    onerror="this.src=''; this.className='fa-solid fa-file-invoice-dollar action-icon';">
                                 <h4>Request Commercial<br>Proposal</h4>
                                 <p>Get a detailed<br>quotation</p>
                             </div>
@@ -168,7 +208,9 @@
                         <label class="action-card">
                             <input type="radio" name="intent" value="demo_quote" style="display: none;">
                             <div class="action-card-content">
-                                <img src="assets/images/scanning-solution-form/what-icon2.png" alt="Demo and Quote" class="action-icon" onerror="this.src=''; this.className='fa-solid fa-calendar-check action-icon';">
+                                <img src="assets/images/scanning-solution-form/what-icon2.png" alt="Demo and Quote"
+                                    class="action-icon"
+                                    onerror="this.src=''; this.className='fa-solid fa-calendar-check action-icon';">
                                 <h4>Both Demo &<br>Commercial Proposal</h4>
                                 <p>I'd like both demo<br>and quotation</p>
                             </div>
@@ -181,33 +223,43 @@
                         Continue <i class="fa-solid fa-arrow-right"></i>
                     </button>
                 </div>
-                
+
                 <!-- STEP 2 -->
                 <div id="step2" class="step-container">
                     <div class="stepper-header">
                         <span class="step-count-text">Step 2 of 6</span>
                         <div class="stepper-dots">
-                            <div class="dot completed">1</div><div class="line completed-line"></div>
-                            <div class="dot active">2</div><div class="line"></div>
-                            <div class="dot">3</div><div class="line"></div>
-                            <div class="dot">4</div><div class="line"></div>
-                            <div class="dot">5</div><div class="line"></div>
+                            <div class="dot completed">1</div>
+                            <div class="line completed-line"></div>
+                            <div class="dot active">2</div>
+                            <div class="line"></div>
+                            <div class="dot">3</div>
+                            <div class="line"></div>
+                            <div class="dot">4</div>
+                            <div class="line"></div>
+                            <div class="dot">5</div>
+                            <div class="line"></div>
                             <div class="dot">6</div>
                         </div>
                     </div>
 
                     <h2 class="form-section-title">Tell Us About Your Application</h2>
-                    <p class="form-mandatory-text" style="color: var(--text-muted); margin-bottom: 30px;">Help us understand your application better.</p>
+                    <p class="form-mandatory-text" style="color: var(--text-muted); margin-bottom: 30px;">Help us
+                        understand your application better.</p>
 
                     <!-- Usage Cards -->
                     <div class="form-group full-width" style="margin-bottom: 30px;">
-                        <label style="margin-bottom: 15px; font-size: 0.95rem; font-weight: 700; color: #111827;">Post Scan Application Usage <span style="font-weight: 400; color: var(--text-muted);">(Select all that apply)</span></label>
+                        <label style="margin-bottom: 15px; font-size: 0.95rem; font-weight: 700; color: #111827;">Post
+                            Scan Application Usage <span style="font-weight: 400; color: var(--text-muted);">(Select all
+                                that apply)</span></label>
                         <div class="usage-grid">
                             <label class="usage-card">
-                                <input type="checkbox" name="usage[]" value="reverse_engineering" style="display: none;">
+                                <input type="checkbox" name="usage[]" value="reverse_engineering"
+                                    style="display: none;">
                                 <div class="usage-card-inner">
                                     <div class="usage-title">Reverse<br>Engineering</div>
-                                    <img src="assets/images/scanning-solution-form/usage1.png" alt="Reverse Engineering">
+                                    <img src="assets/images/scanning-solution-form/usage1.png"
+                                        alt="Reverse Engineering">
                                 </div>
                             </label>
                             <label class="usage-card">
@@ -267,20 +319,23 @@
                                 </div>
                             </label>
                             <label class="usage-card others-card">
-                                <input type="checkbox" name="usage[]" value="others" style="display: none;" onchange="document.getElementById('other_usage_container').style.display = this.checked ? 'block' : 'none';">
+                                <input type="checkbox" name="usage[]" value="others" style="display: none;"
+                                    onchange="document.getElementById('other_usage_container').style.display = this.checked ? 'block' : 'none';">
                                 <div class="usage-card-inner">
                                     <div class="usage-title" style="margin-top: auto; margin-bottom: auto;">Others</div>
                                 </div>
                             </label>
                         </div>
                         <div id="other_usage_container" style="display: none; margin-top: 15px;">
-                            <input type="text" name="other_usage" placeholder="Other" style="width: 100%; padding: 12px 16px; border: 1px solid var(--border-color); border-radius: 8px; font-size: 0.95rem;">
+                            <input type="text" name="other_usage" placeholder="Other"
+                                style="width: 100%; padding: 12px 16px; border: 1px solid var(--border-color); border-radius: 8px; font-size: 0.95rem;">
                         </div>
                     </div>
 
                     <!-- Size Parts -->
                     <div class="form-group full-width" style="margin-bottom: 30px;">
-                        <label style="margin-bottom: 15px; font-size: 0.95rem; font-weight: 700; color: #111827;">What size parts do you work with?</label>
+                        <label style="margin-bottom: 15px; font-size: 0.95rem; font-weight: 700; color: #111827;">What
+                            size parts do you work with?</label>
                         <div class="pill-grid size-grid">
                             <label class="pill-card">
                                 <input type="radio" name="part_size" value="xs" style="display: none;">
@@ -322,7 +377,9 @@
 
                     <!-- Accuracy -->
                     <div class="form-group full-width" style="margin-bottom: 30px;">
-                        <label style="margin-bottom: 15px; font-size: 0.95rem; font-weight: 700; color: #111827;">Required Accuracy</label>
+                        <label
+                            style="margin-bottom: 15px; font-size: 0.95rem; font-weight: 700; color: #111827;">Required
+                            Accuracy</label>
                         <div class="pill-grid accuracy-grid">
                             <label class="pill-card">
                                 <input type="radio" name="accuracy" value="standard" style="display: none;">
@@ -353,7 +410,9 @@
 
                     <!-- Current Process -->
                     <div class="form-group full-width" style="margin-bottom: 30px;">
-                        <label style="margin-bottom: 15px; font-size: 0.95rem; font-weight: 700; color: #111827;">Current Process</label>
+                        <label
+                            style="margin-bottom: 15px; font-size: 0.95rem; font-weight: 700; color: #111827;">Current
+                            Process</label>
                         <div class="pill-grid process-grid">
                             <label class="pill-card">
                                 <input type="radio" name="process" value="manual" style="display: none;">
@@ -390,14 +449,20 @@
 
                     <!-- Upload Files -->
                     <div class="form-group full-width" style="margin-bottom: 30px;">
-                        <label style="margin-bottom: 15px; font-size: 0.95rem; font-weight: 700; color: #111827;">Upload Files <span style="font-weight: 400; color: var(--text-muted);">(Images, CAD, PDF, Drawings, Inspection Reports)</span></label>
+                        <label style="margin-bottom: 15px; font-size: 0.95rem; font-weight: 700; color: #111827;">Upload
+                            Files <span style="font-weight: 400; color: var(--text-muted);">(Images, CAD, PDF, Drawings,
+                                Inspection Reports)</span></label>
                         <div class="upload-zone-v2" onclick="document.getElementById('fileUpload').click();">
                             <div class="upload-text-v2">Drag & drop files here or click to browse</div>
-                            <div class="upload-formats-v2">JPG, PNG, PDF, STL, STP, STEP, IGES, X_T, PRT, SLDPRT, IPT, DWG</div>
+                            <div class="upload-formats-v2">JPG, PNG, PDF, STL, STP, STEP, IGES, X_T, PRT, SLDPRT, IPT,
+                                DWG</div>
                             <div class="upload-limit-v2">Max file size 100MB per file</div>
-                            <input type="file" name="uploadscan[]" multiple style="display: none;" id="fileUpload" accept=".jpg,.jpeg,.png,.pdf,.stl,.stp,.step,.iges,.x_t,.prt,.sldprt,.ipt,.dwg">
+                            <input type="file" name="uploadscan[]" multiple style="display: none;" id="fileUpload"
+                                accept=".jpg,.jpeg,.png,.pdf,.stl,.stp,.step,.iges,.x_t,.prt,.sldprt,.ipt,.dwg">
                         </div>
-                        <div id="fileList" style="margin-top: 15px; font-size: 0.85rem; color: var(--text-dark); display: flex; flex-direction: column; gap: 8px;"></div>
+                        <div id="fileList"
+                            style="margin-top: 15px; font-size: 0.85rem; color: var(--text-dark); display: flex; flex-direction: column; gap: 8px;">
+                        </div>
                     </div>
 
                     <p class="next-step-hint">You can select more details in the next steps.</p>
@@ -418,24 +483,32 @@
                     <div class="stepper-header">
                         <span class="step-count-text">Step 3 of 6</span>
                         <div class="stepper-dots">
-                            <div class="dot completed">1</div><div class="line completed-line"></div>
-                            <div class="dot completed">2</div><div class="line completed-line"></div>
-                            <div class="dot active">3</div><div class="line"></div>
-                            <div class="dot">4</div><div class="line"></div>
-                            <div class="dot">5</div><div class="line"></div>
+                            <div class="dot completed">1</div>
+                            <div class="line completed-line"></div>
+                            <div class="dot completed">2</div>
+                            <div class="line completed-line"></div>
+                            <div class="dot active">3</div>
+                            <div class="line"></div>
+                            <div class="dot">4</div>
+                            <div class="line"></div>
+                            <div class="dot">5</div>
+                            <div class="line"></div>
                             <div class="dot">6</div>
                         </div>
                     </div>
 
                     <h2 class="form-section-title">Product Interest</h2>
-                    <p class="form-mandatory-text" style="color: var(--text-muted); margin-bottom: 30px;">Which products are you interested in?</p>
+                    <p class="form-mandatory-text" style="color: var(--text-muted); margin-bottom: 30px;">Which products
+                        are you interested in?</p>
 
                     <!-- Entry Level Solutions -->
                     <div class="form-group full-width">
-                        <label style="font-size: 1.05rem; font-weight: 700; color: #111827; margin-bottom: 15px;">Entry Level Solutions</label>
+                        <label style="font-size: 1.05rem; font-weight: 700; color: #111827; margin-bottom: 15px;">Entry
+                            Level Solutions</label>
                         <div class="product-grid">
                             <label class="product-card">
-                                <input type="checkbox" name="product_interest[]" value="einstar_2" class="product-checkbox">
+                                <input type="checkbox" name="product_interest[]" value="einstar_2"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
@@ -445,7 +518,8 @@
                                 </div>
                             </label>
                             <label class="product-card">
-                                <input type="checkbox" name="product_interest[]" value="einstar_rockit" class="product-checkbox">
+                                <input type="checkbox" name="product_interest[]" value="einstar_rockit"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
@@ -455,7 +529,8 @@
                                 </div>
                             </label>
                             <label class="product-card">
-                                <input type="checkbox" name="product_interest[]" value="einstar_vega" class="product-checkbox">
+                                <input type="checkbox" name="product_interest[]" value="einstar_vega"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
@@ -469,10 +544,13 @@
 
                     <!-- Professional Solutions -->
                     <div class="form-group full-width">
-                        <label style="font-size: 1.05rem; font-weight: 700; color: #111827; margin-bottom: 15px;">Professional Solutions</label>
+                        <label
+                            style="font-size: 1.05rem; font-weight: 700; color: #111827; margin-bottom: 15px;">Professional
+                            Solutions</label>
                         <div class="product-grid">
                             <label class="product-card">
-                                <input type="checkbox" name="product_interest[]" value="einscan_libre" class="product-checkbox">
+                                <input type="checkbox" name="product_interest[]" value="einscan_libre"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
@@ -482,13 +560,15 @@
                                 </div>
                             </label>
                             <label class="product-card">
-                                <input type="checkbox" name="product_interest[]" value="einscan_rigil" class="product-checkbox">
+                                <input type="checkbox" name="product_interest[]" value="einscan_rigil"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
                                         <span class="product-title">EinScan Rigil Series</span>
                                     </div>
-                                    <img src="assets/images/scanning-solution-form/product5.png" alt="EinScan Rigil Series">
+                                    <img src="assets/images/scanning-solution-form/product5.png"
+                                        alt="EinScan Rigil Series">
                                 </div>
                             </label>
                         </div>
@@ -496,10 +576,13 @@
 
                     <!-- Metrology Solutions -->
                     <div class="form-group full-width">
-                        <label style="font-size: 1.05rem; font-weight: 700; color: #111827; margin-bottom: 15px;">Metrology Solutions</label>
+                        <label
+                            style="font-size: 1.05rem; font-weight: 700; color: #111827; margin-bottom: 15px;">Metrology
+                            Solutions</label>
                         <div class="product-grid">
                             <label class="product-card">
-                                <input type="checkbox" name="product_interest[]" value="freescan_combo" class="product-checkbox">
+                                <input type="checkbox" name="product_interest[]" value="freescan_combo"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
@@ -509,17 +592,20 @@
                                 </div>
                             </label>
                             <label class="product-card">
-                                <input type="checkbox" name="product_interest[]" value="freescan_ue_pro_2" class="product-checkbox">
+                                <input type="checkbox" name="product_interest[]" value="freescan_ue_pro_2"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
                                         <span class="product-title">FreeScan UE Pro 2</span>
                                     </div>
-                                    <img src="assets/images/scanning-solution-form/product7.png" alt="FreeScan UE Pro 2">
+                                    <img src="assets/images/scanning-solution-form/product7.png"
+                                        alt="FreeScan UE Pro 2">
                                 </div>
                             </label>
                             <label class="product-card">
-                                <input type="checkbox" name="product_interest[]" value="freescan_omni" class="product-checkbox">
+                                <input type="checkbox" name="product_interest[]" value="freescan_omni"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
@@ -529,17 +615,20 @@
                                 </div>
                             </label>
                             <label class="product-card">
-                                <input type="checkbox" name="product_interest[]" value="freescan_trak_nova" class="product-checkbox">
+                                <input type="checkbox" name="product_interest[]" value="freescan_trak_nova"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
                                         <span class="product-title">FreeScan Trak Nova</span>
                                     </div>
-                                    <img src="assets/images/scanning-solution-form/product9.png" alt="FreeScan Trak Nova">
+                                    <img src="assets/images/scanning-solution-form/product9.png"
+                                        alt="FreeScan Trak Nova">
                                 </div>
                             </label>
                             <label class="product-card">
-                                <input type="checkbox" name="product_interest[]" value="optimscan_q12" class="product-checkbox">
+                                <input type="checkbox" name="product_interest[]" value="optimscan_q12"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
@@ -549,7 +638,8 @@
                                 </div>
                             </label>
                             <label class="product-card">
-                                <input type="checkbox" name="product_interest[]" value="auto_inspect_2" class="product-checkbox">
+                                <input type="checkbox" name="product_interest[]" value="auto_inspect_2"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
@@ -559,20 +649,24 @@
                                 </div>
                             </label>
                         </div>
-                        
+
                         <div class="product-grid-bottom">
                             <label class="product-card consultation-card">
-                                <input type="checkbox" name="product_interest[]" value="not_sure" class="product-checkbox" onchange="document.querySelectorAll('.product-checkbox').forEach(cb => { if(cb !== this) cb.checked = false; });">
+                                <input type="checkbox" name="product_interest[]" value="not_sure"
+                                    class="product-checkbox"
+                                    onchange="document.querySelectorAll('.product-checkbox').forEach(cb => { if(cb !== this) cb.checked = false; });">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
                                         <span class="product-title">I am not sure, Need Consultation</span>
                                     </div>
-                                    <img src="assets/images/scanning-solution-form/product12.png" alt="Need Consultation">
+                                    <img src="assets/images/scanning-solution-form/product12.png"
+                                        alt="Need Consultation">
                                 </div>
                             </label>
                             <label class="product-card others-card">
-                                <input type="checkbox" name="product_interest[]" value="others" class="product-checkbox">
+                                <input type="checkbox" name="product_interest[]" value="others"
+                                    class="product-checkbox">
                                 <div class="product-card-inner" style="justify-content: center;">
                                     <span class="product-title" style="margin: 0; font-size: 1rem;">Others</span>
                                 </div>
@@ -582,17 +676,26 @@
 
                     <!-- Software Alert -->
                     <div class="software-alert-box">
-                        <h3 style="font-size: 1.05rem; font-weight: 700; color: #111827; margin: 0 0 10px 0;">Do You Need 3D Software Along with the Scanner?</h3>
-                        <p style="font-size: 0.9rem; color: #111827; line-height: 1.5; margin: 0 0 15px 0;">Most 3D scanners generate 3D mesh data in formats such as STL, OBJ, or PLY. These files are ideal for visualisation but are not directly editable CAD models. If your application involves Reverse Engineering, CAD Modeling, Inspection, GD&T Analysis, or Quality Control, you may require specialised 3D software along with the scanner.</p>
-                        <p style="font-size: 0.9rem; color: #111827; line-height: 1.5; font-weight: 600; margin: 0;">Please select below if you would like to bundle software with your 3D scanner:</p>
+                        <h3 style="font-size: 1.05rem; font-weight: 700; color: #111827; margin: 0 0 10px 0;">Do You
+                            Need 3D Software Along with the Scanner?</h3>
+                        <p style="font-size: 0.9rem; color: #111827; line-height: 1.5; margin: 0 0 15px 0;">Most 3D
+                            scanners generate 3D mesh data in formats such as STL, OBJ, or PLY. These files are ideal
+                            for visualisation but are not directly editable CAD models. If your application involves
+                            Reverse Engineering, CAD Modeling, Inspection, GD&T Analysis, or Quality Control, you may
+                            require specialised 3D software along with the scanner.</p>
+                        <p style="font-size: 0.9rem; color: #111827; line-height: 1.5; font-weight: 600; margin: 0;">
+                            Please select below if you would like to bundle software with your 3D scanner:</p>
                     </div>
 
                     <!-- Software Solutions -->
                     <div class="form-group full-width" style="margin-bottom: 30px;">
-                        <label style="font-size: 1.05rem; font-weight: 700; color: #111827; margin-bottom: 15px;">Software Solutions</label>
+                        <label
+                            style="font-size: 1.05rem; font-weight: 700; color: #111827; margin-bottom: 15px;">Software
+                            Solutions</label>
                         <div class="product-grid">
                             <label class="product-card">
-                                <input type="checkbox" name="software_interest[]" value="geomagic_design_x" class="product-checkbox">
+                                <input type="checkbox" name="software_interest[]" value="geomagic_design_x"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
@@ -602,7 +705,8 @@
                                 </div>
                             </label>
                             <label class="product-card">
-                                <input type="checkbox" name="software_interest[]" value="geomagic_control_x" class="product-checkbox">
+                                <input type="checkbox" name="software_interest[]" value="geomagic_control_x"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
@@ -612,7 +716,8 @@
                                 </div>
                             </label>
                             <label class="product-card">
-                                <input type="checkbox" name="software_interest[]" value="shining3d_inspect" class="product-checkbox">
+                                <input type="checkbox" name="software_interest[]" value="shining3d_inspect"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
@@ -622,7 +727,8 @@
                                 </div>
                             </label>
                             <label class="product-card">
-                                <input type="checkbox" name="software_interest[]" value="exactflat" class="product-checkbox">
+                                <input type="checkbox" name="software_interest[]" value="exactflat"
+                                    class="product-checkbox">
                                 <div class="product-card-inner">
                                     <div class="product-card-header">
                                         <div class="fake-checkbox"></div>
@@ -649,17 +755,23 @@
                     <div class="stepper-header">
                         <span class="step-count-text">Step 4 of 6</span>
                         <div class="stepper-dots">
-                            <div class="dot completed">1</div><div class="line completed-line"></div>
-                            <div class="dot completed">2</div><div class="line completed-line"></div>
-                            <div class="dot completed">3</div><div class="line completed-line"></div>
-                            <div class="dot active">4</div><div class="line"></div>
-                            <div class="dot">5</div><div class="line"></div>
+                            <div class="dot completed">1</div>
+                            <div class="line completed-line"></div>
+                            <div class="dot completed">2</div>
+                            <div class="line completed-line"></div>
+                            <div class="dot completed">3</div>
+                            <div class="line completed-line"></div>
+                            <div class="dot active">4</div>
+                            <div class="line"></div>
+                            <div class="dot">5</div>
+                            <div class="line"></div>
                             <div class="dot">6</div>
                         </div>
                     </div>
 
                     <h2 class="form-section-title">Commercial Qualification</h2>
-                    <p class="form-mandatory-text" style="color: var(--text-muted); margin-bottom: 30px;">This helps us prepare the best proposal for you.</p>
+                    <p class="form-mandatory-text" style="color: var(--text-muted); margin-bottom: 30px;">This helps us
+                        prepare the best proposal for you.</p>
 
                     <div class="commercial-grid">
                         <!-- Budget Range -->
@@ -747,9 +859,12 @@
                         <div class="additional-notes-box">
                             <div class="notes-header">
                                 <span class="notes-title">Additional Notes</span>
-                                <span class="notes-subtitle">Tell us anything else we should know about your requirement</span>
+                                <span class="notes-subtitle">Tell us anything else we should know about your
+                                    requirement</span>
                             </div>
-                            <textarea name="additional_notes" rows="4" style="border: none; width: 100%; outline: none; resize: vertical; background: transparent; padding-top: 15px; font-family: 'Inter', sans-serif; font-size: 0.95rem; color: var(--text-dark);" placeholder="Type your notes here..."></textarea>
+                            <textarea name="additional_notes" rows="4"
+                                style="border: none; width: 100%; outline: none; resize: vertical; background: transparent; padding-top: 15px; font-family: 'Inter', sans-serif; font-size: 0.95rem; color: var(--text-dark);"
+                                placeholder="Type your notes here..."></textarea>
                         </div>
                     </div>
 
@@ -769,16 +884,21 @@
                     <div class="stepper-header">
                         <span class="step-count-text">Step 5 of 5</span>
                         <div class="stepper-dots">
-                            <div class="dot completed">1</div><div class="line completed-line"></div>
-                            <div class="dot completed">2</div><div class="line completed-line"></div>
-                            <div class="dot completed">3</div><div class="line completed-line"></div>
-                            <div class="dot completed">4</div><div class="line completed-line"></div>
+                            <div class="dot completed">1</div>
+                            <div class="line completed-line"></div>
+                            <div class="dot completed">2</div>
+                            <div class="line completed-line"></div>
+                            <div class="dot completed">3</div>
+                            <div class="line completed-line"></div>
+                            <div class="dot completed">4</div>
+                            <div class="line completed-line"></div>
                             <div class="dot active">5</div>
                         </div>
                     </div>
 
                     <h2 class="form-section-title">Review & Submit</h2>
-                    <p class="form-mandatory-text" style="color: var(--text-muted); margin-bottom: 30px;">Please review your information before submitting.</p>
+                    <p class="form-mandatory-text" style="color: var(--text-muted); margin-bottom: 30px;">Please review
+                        your information before submitting.</p>
 
                     <div class="review-cards-container">
                         <div class="review-card">
@@ -862,7 +982,8 @@
                         <button type="button" class="btn-back" onclick="prevStep(4)">
                             <i class="fa-solid fa-arrow-left"></i> Back
                         </button>
-                        <button type="submit" class="btn-continue-main" style="flex: 2; background-color: var(--primary-orange);">
+                        <button type="submit" class="btn-continue-main"
+                            style="flex: 2; background-color: var(--primary-orange);">
                             Submit & Get My Recommendation <i class="fa-solid fa-arrow-right"></i>
                         </button>
                     </div>
@@ -871,30 +992,39 @@
             </form>
         </div>
     </div>
-    
+
     <!-- Loader Overlay -->
-    <div id="loaderOverlay" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 9999; justify-content: center; align-items: center; flex-direction: column; color: white; font-family: 'Inter', sans-serif;">
-        <div style="width: 300px; background: #fff; padding: 30px; border-radius: 12px; text-align: center; color: #333; box-shadow: 0 4px 20px rgba(0,0,0,0.15);">
-            <i class="fa-solid fa-spinner fa-spin" style="font-size: 48px; color: var(--primary-orange, #ea580c); margin-bottom: 20px;"></i>
-            <h3 style="margin-top: 0; margin-bottom: 10px; font-size: 1.2rem; font-weight: 600;">Submitting Request...</h3>
+    <div id="loaderOverlay"
+        style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 9999; justify-content: center; align-items: center; flex-direction: column; color: white; font-family: 'Inter', sans-serif;">
+        <div
+            style="width: 300px; background: #fff; padding: 30px; border-radius: 12px; text-align: center; color: #333; box-shadow: 0 4px 20px rgba(0,0,0,0.15);">
+            <i class="fa-solid fa-spinner fa-spin"
+                style="font-size: 48px; color: var(--primary-orange, #ea580c); margin-bottom: 20px;"></i>
+            <h3 style="margin-top: 0; margin-bottom: 10px; font-size: 1.2rem; font-weight: 600;">Submitting Request...
+            </h3>
             <p style="font-size: 0.9rem; color: #6b7280; margin-bottom: 20px;">Please do not close this window.</p>
-            <div style="width: 100%; background: #f3f4f6; border-radius: 10px; height: 10px; overflow: hidden; display: none;" id="progressContainer">
-                <div id="progressBar" style="width: 0%; height: 100%; background: var(--primary-orange, #ea580c); transition: width 0.3s ease;"></div>
+            <div style="width: 100%; background: #f3f4f6; border-radius: 10px; height: 10px; overflow: hidden; display: none;"
+                id="progressContainer">
+                <div id="progressBar"
+                    style="width: 0%; height: 100%; background: var(--primary-orange, #ea580c); transition: width 0.3s ease;">
+                </div>
             </div>
-            <div id="progressText" style="margin-top: 15px; font-weight: 600; font-size: 0.95rem; color: var(--primary-orange, #ea580c);"></div>
+            <div id="progressText"
+                style="margin-top: 15px; font-weight: 600; font-size: 0.95rem; color: var(--primary-orange, #ea580c);">
+            </div>
         </div>
     </div>
 
     <script>
         // Handle selectable cards styling
         document.querySelectorAll('.action-card input[type="radio"], .radio-card input[type="radio"]').forEach(radio => {
-            radio.addEventListener('change', function() {
+            radio.addEventListener('change', function () {
                 const name = this.name;
                 document.querySelectorAll(`input[name="${name}"]`).forEach(r => {
                     const card = r.closest('.action-card') || r.closest('.radio-card');
                     if (card) card.classList.remove('selected');
                 });
-                if(this.checked) {
+                if (this.checked) {
                     const card = this.closest('.action-card') || this.closest('.radio-card');
                     if (card) card.classList.add('selected');
                 }
@@ -903,7 +1033,7 @@
 
         // Navigation logic
         function getTextWithoutBr(el) {
-            if(!el) return '';
+            if (!el) return '';
             return el.innerHTML.replace(/<br\s*[\/]?>/gi, ' ').replace(/(<([^>]+)>)/gi, "").replace(/\s+/g, ' ').trim();
         }
 
@@ -913,21 +1043,21 @@
             let company = document.getElementById('company_name')?.value || '';
             let phone = document.getElementById('mobile_number')?.value || '';
             let code = document.getElementById('phoneCodeSelect')?.value || '';
-            
+
             let contactString = '';
-            if(name || company) contactString += `${name}${name && company ? ', ' : ''}${company}`;
-            if(phone) contactString += `${contactString ? ' | ' : ''}${code} ${phone}`;
+            if (name || company) contactString += `${name}${name && company ? ', ' : ''}${company}`;
+            if (phone) contactString += `${contactString ? ' | ' : ''}${code} ${phone}`;
             document.getElementById('rev-contact').textContent = contactString || 'N/A';
 
             // Application Details
             let usages = Array.from(document.querySelectorAll('input[name="usage[]"]:checked'))
                 .map(el => getTextWithoutBr(el.closest('.usage-card').querySelector('.usage-title')))
                 .join(', ');
-            if(!usages) usages = 'N/A';
-            
+            if (!usages) usages = 'N/A';
+
             let sizeEl = document.querySelector('input[name="part_size"]:checked');
             let size = sizeEl ? getTextWithoutBr(sizeEl.closest('.pill-card').querySelector('.pill-title')) : 'N/A';
-            
+
             let accEl = document.querySelector('input[name="accuracy"]:checked');
             let acc = accEl ? getTextWithoutBr(accEl.closest('.pill-card').querySelector('.pill-title')) : 'N/A';
 
@@ -946,10 +1076,10 @@
             // Commercial
             let budgetEl = document.querySelector('input[name="budget_range"]:checked');
             let budget = budgetEl ? getTextWithoutBr(budgetEl.closest('.radio-card').querySelector('.radio-card-content')) : 'N/A';
-            
+
             let timelineEl = document.querySelector('input[name="purchase_timeline"]:checked');
             let timeline = timelineEl ? getTextWithoutBr(timelineEl.closest('.radio-card').querySelector('.radio-card-content')) : 'N/A';
-            
+
             document.getElementById('rev-commercial').textContent = `Budget: ${budget} | Timeline: ${timeline}`;
 
             // Demo Details
@@ -960,7 +1090,7 @@
             let filesCountElem = document.getElementById('rev-files-count');
             if (fileInput && fileInput.files.length > 0) {
                 filesCountElem.textContent = `(${fileInput.files.length})`;
-                let filesText = Array.from(fileInput.files).map(f => `${f.name} - ${(f.size/(1024*1024)).toFixed(1)} MB`).join(' | ');
+                let filesText = Array.from(fileInput.files).map(f => `${f.name} - ${(f.size / (1024 * 1024)).toFixed(1)} MB`).join(' | ');
                 document.getElementById('rev-files').textContent = filesText;
             } else {
                 filesCountElem.textContent = '';
@@ -1002,19 +1132,19 @@
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify(payload)
                 })
-                .then(res => res.json())
-                .then(data => {
-                    btn.innerHTML = origText;
-                    btn.disabled = false;
-                    proceedToStep(2);
-                })
-                .catch(err => {
-                    console.error('Step 1 submit error:', err);
-                    btn.innerHTML = origText;
-                    btn.disabled = false;
-                    proceedToStep(2);
-                });
-                
+                    .then(res => res.json())
+                    .then(data => {
+                        btn.innerHTML = origText;
+                        btn.disabled = false;
+                        proceedToStep(2);
+                    })
+                    .catch(err => {
+                        console.error('Step 1 submit error:', err);
+                        btn.innerHTML = origText;
+                        btn.disabled = false;
+                        proceedToStep(2);
+                    });
+
                 return;
             }
 
@@ -1022,8 +1152,8 @@
         }
 
         function proceedToStep(stepNumber) {
-            if(stepNumber === 5) populateReview();
-            
+            if (stepNumber === 5) populateReview();
+
             document.querySelectorAll('.step-container').forEach(step => step.classList.remove('active'));
             const nextStepEl = document.getElementById('step' + stepNumber);
             if (nextStepEl) {
@@ -1032,28 +1162,28 @@
                 alert("Step " + stepNumber + " complete!");
             }
         }
-        
+
         function prevStep(stepNumber) {
             document.querySelectorAll('.step-container').forEach(step => step.classList.remove('active'));
             document.getElementById('step' + stepNumber).classList.add('active');
         }
 
         // Fetch Countries and Phone Codes
-        document.addEventListener("DOMContentLoaded", function() {
+        document.addEventListener("DOMContentLoaded", function () {
             fetch("https://countriesnow.space/api/v0.1/countries/codes")
                 .then(res => res.json())
                 .then(data => {
                     if (!data.error) {
                         const countrySelect = document.getElementById("countrySelect");
                         const phoneCodeSelect = document.getElementById("phoneCodeSelect");
-                        
+
                         const countries = data.data.sort((a, b) => a.name.localeCompare(b.name));
-                        
+
                         countries.forEach(country => {
                             const codeOption = document.createElement("option");
                             codeOption.value = country.dial_code;
                             codeOption.textContent = `${country.code} ${country.dial_code}`;
-                            if(country.name === "India") codeOption.selected = true;
+                            if (country.name === "India") codeOption.selected = true;
                             phoneCodeSelect.appendChild(codeOption);
 
                             const countryOption = document.createElement("option");
@@ -1066,10 +1196,10 @@
         });
 
         // Fetch States
-        document.getElementById("countrySelect").addEventListener("change", function() {
+        document.getElementById("countrySelect").addEventListener("change", function () {
             const stateSelect = document.getElementById("stateSelect");
             const citySelect = document.getElementById("citySelect");
-            
+
             stateSelect.innerHTML = '<option value="" disabled selected>Loading...</option>';
             stateSelect.disabled = true;
             citySelect.innerHTML = '<option value="" disabled selected>Select city</option>';
@@ -1080,35 +1210,35 @@
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ country: this.value })
             })
-            .then(res => res.json())
-            .then(data => {
-                stateSelect.innerHTML = '<option value="" disabled selected>Select state</option>';
-                if (!data.error && data.data.states.length > 0) {
-                    stateSelect.disabled = false;
-                    data.data.states.forEach(state => {
-                        const option = document.createElement("option");
-                        option.value = state.name;
-                        option.textContent = state.name;
-                        stateSelect.appendChild(option);
-                    });
-                } else {
+                .then(res => res.json())
+                .then(data => {
+                    stateSelect.innerHTML = '<option value="" disabled selected>Select state</option>';
+                    if (!data.error && data.data.states.length > 0) {
+                        stateSelect.disabled = false;
+                        data.data.states.forEach(state => {
+                            const option = document.createElement("option");
+                            option.value = state.name;
+                            option.textContent = state.name;
+                            stateSelect.appendChild(option);
+                        });
+                    } else {
+                        stateSelect.innerHTML = '<option value="N/A">Not Applicable</option>';
+                        stateSelect.disabled = false;
+                        citySelect.disabled = false;
+                    }
+                }).catch(err => {
+                    console.error("Error fetching states:", err);
                     stateSelect.innerHTML = '<option value="N/A">Not Applicable</option>';
                     stateSelect.disabled = false;
                     citySelect.disabled = false;
-                }
-            }).catch(err => {
-                console.error("Error fetching states:", err);
-                stateSelect.innerHTML = '<option value="N/A">Not Applicable</option>';
-                stateSelect.disabled = false;
-                citySelect.disabled = false;
-            });
+                });
         });
 
         // Fetch Cities
-        document.getElementById("stateSelect").addEventListener("change", function() {
+        document.getElementById("stateSelect").addEventListener("change", function () {
             const citySelect = document.getElementById("citySelect");
             const countryName = document.getElementById("countrySelect").value;
-            
+
             citySelect.innerHTML = '<option value="" disabled selected>Loading...</option>';
             citySelect.disabled = true;
 
@@ -1117,33 +1247,33 @@
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ country: countryName, state: this.value })
             })
-            .then(res => res.json())
-            .then(data => {
-                citySelect.innerHTML = '<option value="" disabled selected>Select city</option>';
-                if (!data.error && data.data.length > 0) {
-                    citySelect.disabled = false;
-                    data.data.forEach(city => {
-                        const option = document.createElement("option");
-                        option.value = city;
-                        option.textContent = city;
-                        citySelect.appendChild(option);
-                    });
-                } else {
+                .then(res => res.json())
+                .then(data => {
+                    citySelect.innerHTML = '<option value="" disabled selected>Select city</option>';
+                    if (!data.error && data.data.length > 0) {
+                        citySelect.disabled = false;
+                        data.data.forEach(city => {
+                            const option = document.createElement("option");
+                            option.value = city;
+                            option.textContent = city;
+                            citySelect.appendChild(option);
+                        });
+                    } else {
+                        citySelect.innerHTML = '<option value="N/A">Not Applicable</option>';
+                        citySelect.disabled = false;
+                    }
+                }).catch(err => {
+                    console.error("Error fetching cities:", err);
                     citySelect.innerHTML = '<option value="N/A">Not Applicable</option>';
                     citySelect.disabled = false;
-                }
-            }).catch(err => {
-                console.error("Error fetching cities:", err);
-                citySelect.innerHTML = '<option value="N/A">Not Applicable</option>';
-                citySelect.disabled = false;
-            });
+                });
         });
 
         // Handle file upload display
-        document.getElementById('fileUpload').addEventListener('change', function() {
+        document.getElementById('fileUpload').addEventListener('change', function () {
             const fileList = document.getElementById('fileList');
             fileList.innerHTML = '';
-            
+
             if (this.files.length > 0) {
                 Array.from(this.files).forEach(file => {
                     const fileSize = (file.size / (1024 * 1024)).toFixed(2);
@@ -1155,7 +1285,7 @@
                     fileItem.style.border = '1px solid #fdba74';
                     fileItem.style.padding = '8px 12px';
                     fileItem.style.borderRadius = '6px';
-                    
+
                     fileItem.innerHTML = `
                         <i class="fa-solid fa-file" style="color: var(--primary-orange);"></i>
                         <span style="flex-grow: 1; font-weight: 500; word-break: break-all;">${file.name}</span>
@@ -1167,7 +1297,7 @@
         });
 
         // Form submit with AJAX for progress
-        document.getElementById('mainForm').addEventListener('submit', function(e) {
+        document.getElementById('mainForm').addEventListener('submit', function (e) {
             e.preventDefault();
 
             const loader = document.getElementById('loaderOverlay');
@@ -1175,9 +1305,9 @@
             const progressText = document.getElementById('progressText');
             const progressContainer = document.getElementById('progressContainer');
             const fileInput = document.getElementById('fileUpload');
-            
+
             loader.style.display = 'flex';
-            
+
             if (fileInput.files.length > 0) {
                 progressContainer.style.display = 'block';
                 progressBar.style.width = '0%';
@@ -1186,25 +1316,25 @@
                 progressContainer.style.display = 'none';
                 progressText.textContent = 'Processing request...';
             }
-            
+
             const formData = new FormData(this);
             const xhr = new XMLHttpRequest();
-            
+
             xhr.open('POST', 'scanning-solution-mail.php', true);
-            
-            xhr.upload.onprogress = function(e) {
+
+            xhr.upload.onprogress = function (e) {
                 if (e.lengthComputable && fileInput.files.length > 0) {
                     const percentComplete = Math.round((e.loaded / e.total) * 100);
                     progressBar.style.width = percentComplete + '%';
                     progressText.textContent = percentComplete + '%';
-                    
+
                     if (percentComplete === 100) {
                         progressText.textContent = 'Sending email, please wait...';
                     }
                 }
             };
-            
-            xhr.onload = function() {
+
+            xhr.onload = function () {
                 if (xhr.status === 200) {
                     window.location.href = 'thankyou-page.php';
                 } else {
@@ -1212,14 +1342,15 @@
                     loader.style.display = 'none';
                 }
             };
-            
-            xhr.onerror = function() {
+
+            xhr.onerror = function () {
                 alert('An error occurred during submission. Please try again.');
                 loader.style.display = 'none';
             };
-            
+
             xhr.send(formData);
         });
     </script>
 </body>
+
 </html>

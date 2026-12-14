@@ -4,7 +4,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EinScan TRAK 3D Scanner In India | Precise3DM</title>
+    <title>Buy EinScan Trak 3D Scanner in India | Precise3DM</title>
+    <meta name="title" content="Buy EinScan Trak 3D Scanner in India | Precise3DM" />
+    <meta name="description"
+        content="Buy SHINING 3D EinScan Trak in India with wireless tracking, marker-free scanning and dual-mode laser scanning. Request pricing and a live demo" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.precise3dm.com/einscan-trak-3d-scanner-in-india.php" />
+    <meta property="og:title" content="Buy EinScan Trak 3D Scanner in India | Precise3DM" />
+    <meta property="og:description"
+        content="Buy SHINING 3D EinScan Trak in India with wireless tracking, marker-free scanning and dual-mode laser scanning. Request pricing and a live demo" />
+    <meta property="og:image"
+        content="https://www.precise3dm.com/assets/images/einscan-trak-3d-scanner-in-india/ostsm-banner-img.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.precise3dm.com/einscan-trak-3d-scanner-in-india.php" />
+    <meta property="twitter:title" content="Buy EinScan Trak 3D Scanner in India | Precise3DM" />
+    <meta property="twitter:description"
+        content="Buy SHINING 3D EinScan Trak in India with wireless tracking, marker-free scanning and dual-mode laser scanning. Request pricing and a live demo" />
+    <meta property="twitter:image"
+        content="https://www.precise3dm.com/assets/images/einscan-trak-3d-scanner-in-india/ostsm-banner-img.png" />
+
+    <link rel="canonical" href="https://www.precise3dm.com/einscan-trak-3d-scanner-in-india.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
@@ -61,8 +85,8 @@
                             <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn-orange">Request a Live Demo <i
                                     class="fa-solid fa-arrow-right ml-2"></i></a>
                             <a href="scanning-solution-form.php" class="btn-transparent">Get India Pricing</a>
-                            <a href="brochures/EinScan-Trak-Brochure.pdf" download target="_blank" class="btn-transparent">Download Brochure <i
-                                    class="fa-solid fa-download ml-2"></i></a>
+                            <a href="brochures/EinScan-Trak-Brochure.pdf" download target="_blank"
+                                class="btn-transparent">Download Brochure <i class="fa-solid fa-download ml-2"></i></a>
                         </div>
 
                         <div class="trak-mail-bottom">

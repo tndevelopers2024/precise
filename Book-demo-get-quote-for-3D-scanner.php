@@ -184,7 +184,7 @@ if ($dev_step < 1 || $dev_step > 3) {
           <!-- Mobile Header (Stacking) -->
           <div class="row d-lg-none text-center mb-4 position-relative z-3 pt-4 px-3 px-lg-5">
             <div class="col-12 mb-4">
-              <h1 class="demo-main-title mb-2">Book A Live Demo<br>Meeting & Consultation</h1>
+              <h2 class="demo-main-title mb-2">Book A Live Demo<br>Meeting & Consultation</h2>
               <p class="demo-subtitle mb-0">Choose the way that's convenient for you.<br>
                 <span class="text-orange">Onsite</span> at your facility or <span class="text-orange">Online</span> with
                 our experts.

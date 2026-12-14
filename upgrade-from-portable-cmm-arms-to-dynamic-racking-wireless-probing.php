@@ -10,6 +10,8 @@ $meta_description = "Upgrade from Portable CMM Arms to Dynamic Tracking + Wirele
     <title><?php echo $page_title; ?></title>
     <meta name="title" content="<?php echo $page_title; ?>"/>
     <meta name="description" content="<?php echo $meta_description; ?>"/>
+    <link rel="canonical" href="https://www.precise3dm.com/upgrade-from-portable-cmm-arms-to-dynamic-racking-wireless-probing.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">

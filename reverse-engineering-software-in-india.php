@@ -4,30 +4,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reverse Engineering Software in India | For your 3D scanners and RE Projects</title>
-    <meta name="title" content="Reverse Engineering Software in India | For your 3D scanners and RE Projects" />
-    <meta name="description"
-        content="Discover high-precision 3D scanners for reverse engineering in India at Precise3DM, ideal for accurate CAD modelling, inspection, and product design" />
+<title>Reverse Engineering Software in India | For your 3D scanners and RE Projects</title>
+<meta name="title" content="Reverse Engineering Software in India | For your 3D scanners and RE Projects"/>
+<meta name="description" content="Discover high-precision 3D scanners for reverse engineering in India at Precise3DM, ideal for accurate CAD modelling, inspection, and product design"/>
 
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://www.precise3dm.com/reverse-engineering-software-in-india.php" />
-    <meta property="og:title" content="Reverse Engineering Software in India | For your 3D scanners and RE Projects" />
-    <meta property="og:description"
-        content="Discover high-precision 3D scanners for reverse engineering in India at Precise3DM, ideal for accurate CAD modelling, inspection, and product design" />
-    <meta property="og:image" content="https://www.precise3dm.com/assets/images/3D-software-landing/geox.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+ <meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.precise3dm.com/reverse-engineering-software-in-india.php" />
+<meta property="og:title" content="Reverse Engineering Software in India | For your 3D scanners and RE Projects" />
+<meta property="og:description" content="Discover high-precision 3D scanners for reverse engineering in India at Precise3DM, ideal for accurate CAD modelling, inspection, and product design" />
+<meta property="og:image" content="https://www.precise3dm.com/assets/images/3D-software-landing/geox.png" />
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+ 
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:url" content="https://www.precise3dm.com/reverse-engineering-software-in-india.php" />
+<meta property="twitter:title" content="Reverse Engineering Software in India | For your 3D scanners and RE Projects" />
+<meta property="twitter:description" content="Discover high-precision 3D scanners for reverse engineering in India at Precise3DM, ideal for accurate CAD modelling, inspection, and product design" />
+<meta property="twitter:image" content="https://www.precise3dm.com/assets/images/3D-software-landing/geox.png"/>
+ 
+<link rel="canonical" href="https://www.precise3dm.com/reverse-engineering-software-in-india.php">
+<meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
 
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://www.precise3dm.com/reverse-engineering-software-in-india.php" />
-    <meta property="twitter:title"
-        content="Reverse Engineering Software in India | For your 3D scanners and RE Projects" />
-    <meta property="twitter:description"
-        content="Discover high-precision 3D scanners for reverse engineering in India at Precise3DM, ideal for accurate CAD modelling, inspection, and product design" />
-    <meta property="twitter:image" content="https://www.precise3dm.com/assets/images/3D-software-landing/geox.png" />
-
-    <link rel="canonical" href="https://www.precise3dm.com/reverse-engineering-software-in-india.php">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
 
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="assets/css/optical-blue-light.css">

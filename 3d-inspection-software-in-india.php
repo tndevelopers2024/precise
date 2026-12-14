@@ -3,56 +3,59 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name text-white="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> 3D Inspection Scanner in India: Precise3DM's Cutting-Edge 3D Inspection Software</title>
+    <title>3D Inspection Scanner in India: Precise3DM's Cutting-Edge 3D Inspection Software</title>
+    <meta name="title" content="3D Inspection Scanner in India: Precise3DM's Cutting-Edge 3D Inspection Software" />
+    <meta name="description"
+        content="Explore advanced 3D inspection scanners and software in India at Precise3DM for accurate dimensional measurements, quality control, and industrial inspection" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.precise3dm.com/3d-inspection-software-in-india.php" />
+    <meta property="og:title"
+        content="3D Inspection Scanner in India: Precise3DM's Cutting-Edge 3D Inspection Software" />
+    <meta property="og:description"
+        content="Explore advanced 3D inspection scanners and software in India at Precise3DM for accurate dimensional measurements, quality control, and industrial inspection" />
+    <meta property="og:image" content="https://www.precise3dm.com/assets/images/industrial-3d/live-img.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.precise3dm.com/3d-inspection-software-in-india.php" />
+    <meta property="twitter:title"
+        content="3D Inspection Scanner in India: Precise3DM's Cutting-Edge 3D Inspection Software" />
+    <meta property="twitter:description"
+        content="Explore advanced 3D inspection scanners and software in India at Precise3DM for accurate dimensional measurements, quality control, and industrial inspection" />
+    <meta property="twitter:image" content="https://www.precise3dm.com/assets/images/industrial-3d/live-img.png" />
+
+    <link rel="canonical" href="https://www.precise3dm.com/3d-inspection-software-in-india.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <!-- custom css-->
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="assets/css/optical-blue-light.css">
     <link rel="stylesheet" href="assets/css/scanner-styles.css">
-    <meta name="description" content="Discover the best 3D inspection scanner and software in India with Precise3DM. Experience advanced technology for accurate 3D measurements and quality control in various industries. Explore our innovative solutions today!">
-    <meta name="keywords" content=" geomagic control X, geomagic control X Price, geomagic control X in India, 3D inspection software">
-    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="robots" content="index, follow" />
-    <meta name="googlebot" content="index, follow" />
-    <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-    <meta name="revisit-after" content="7 days" />
-    <meta name="twitter:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
-    <meta name="twitter:card" content="Precise3dm" />
-    <meta name="twitter:site" content="@precise3d_m" />
-    <meta property="twitter:title" content="Best 3D Inspection software in India"/>
-    <meta name="twitter:description" content="Best reverse engineering software, Reseller for Geomagic Design x, Geomagic Solidworks, Geomagic Wrap, Price" />
-    <meta property="og:type" content="3D Scanning" />
-    <meta property="og:title" content="Best 3D Inspection software in India" />
-    <meta property="og:url" content="https://www.precise3dm.com/3d-inspection-software-in-india.php" />
-    <meta property="og:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
-    <meta property="og:description" content="Get 3D inspection software, Reseller of geomagic control X " />
-    <meta property="twitter:url" content="https://www.precise3dm.com/3d-inspection-software-in-india.php" />
-    <link rel="canonical" href="https://www.precise3dm.com/3d-scanning-and-inspection-software.php"/>
-    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
 
-   <!--bootstrap css-->
-   <link rel="stylesheet" href="assets/css/bootstrap.css">
-   <!--owl css-->
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
-   <link rel="stylesheet" type="text/css"
-      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
-   <link rel="stylesheet" type="text/css"
-      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
-      integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
-      crossorigin="anonymous" referrerpolicy="no-referrer" />
-   <!--custom css-->
-   <link rel="stylesheet" href="assets/css/styles.css">
-   <link rel="stylesheet" href="assets/css/index.css">
-   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
-   <link rel="canonical" href="https://www.precise3dm.com/" />
-   
-   <link rel="stylesheet" href="assets/css/industrial-3d-inspection.css">
-  
+
+    <!--bootstrap css-->
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <!--owl css-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!--custom css-->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/index.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
+    <link rel="canonical" href="https://www.precise3dm.com/" />
+
+    <link rel="stylesheet" href="assets/css/industrial-3d-inspection.css">
+
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -95,7 +98,7 @@
   }]
 }
 </script>
-    
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org/", 
@@ -113,7 +116,7 @@
       }]
     }
     </script>
-    
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -144,24 +147,28 @@
     </script>
 
 
-	
-<noscript>
-<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=2283548&fmt=gif" />
-</noscript>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5FX95R9');</script>
-<!-- End Google Tag Manager -->
+
+    <noscript>
+        <img height="1" width="1" style="display:none;" alt=""
+            src="https://px.ads.linkedin.com/collect/?pid=2283548&fmt=gif" />
+    </noscript>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-5FX95R9');</script>
+    <!-- End Google Tag Manager -->
 
 </head>
 
 <body>
     <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FX95R9"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FX95R9" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
     <!-- Header Include -->
@@ -171,20 +178,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section class="ind-hero-section">
         <div class="container">
             <!-- Top-right Phone Contact block -->
-                        <div class="ind-contact-block ind-top-right-call">
-                            <div class="ind-contact-icon">
-                                <i class="fa-solid fa-phone"></i>
-                            </div>
-                            <div class="ind-contact-text">
-                                <span class="label">Call us now</span>
-                                <span class="info">
-                                    <a href="tel:+919840478347">+91 98404 78347</a> | 
-                                    <a href="tel:+916374406179">+91 63744 06179</a>
-                                </span>
-                            </div>
-                        </div>
+            <div class="ind-contact-block ind-top-right-call">
+                <div class="ind-contact-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="ind-contact-text">
+                    <span class="label">Call us now</span>
+                    <span class="info">
+                        <a href="tel:+919840478347">+91 98404 78347</a> |
+                        <a href="tel:+916374406179">+91 63744 06179</a>
+                    </span>
+                </div>
+            </div>
             <div class="row align-items-center">
-                
+
                 <!-- Left Side: Content, Icons, and CTA -->
                 <div class="col-lg-7 col-md-12">
                     <div class="ind-hero-content">
@@ -194,10 +201,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <span class="highlight">Solutions</span>
                         </h1>
                         <p class="ind-hero-subtitle">
-                            Choose the right inspection software for your application. 
+                            Choose the right inspection software for your application.
                             Bundle with your 3D Scanner for powerful, accurate and cost-effective quality control.
                         </p>
-                        
+
                         <!-- Leftside icons: hero-icon1 to hero-icon6 -->
                         <div class="ind-features-row">
                             <div class="ind-feature-item">
@@ -241,7 +248,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <!-- CTA Buttons -->
                         <div class="ind-hero-btns">
                             <a href="contact-us.php" class="btn-ind btn-ind-primary">Talk to Our Experts</a>
-                            <a href="assets/images/industrial-3d/Geomagic-ControlX-Hexagon-Brochure.pdf" download class="btn-ind btn-ind-secondary">Download Brochure</a>
+                            <a href="assets/images/industrial-3d/Geomagic-ControlX-Hexagon-Brochure.pdf" download
+                                class="btn-ind btn-ind-secondary">Download Brochure</a>
                         </div>
 
                         <!-- Bottom-left Email Info -->
@@ -252,7 +260,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <div class="ind-contact-text">
                                 <span class="label">Email Us</span>
                                 <span class="info">
-                                    <a href="mailto:sm@precise3dm.com">sm@precise3dm.com</a> | 
+                                    <a href="mailto:sm@precise3dm.com">sm@precise3dm.com</a> |
                                     <a href="mailto:sales@precise3dm.com">sales@precise3dm.com</a>
                                 </span>
                             </div>
@@ -263,38 +271,39 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <!-- Right Side: Contact overlay and tags -->
                 <div class="col-lg-5 col-md-12">
-                    
+
                 </div>
 
             </div>
         </div>
         <div class="ind-right-column">
-                        
-                        
 
-                        <!-- Rightside brand tags: hero-logo1 to hero-logo3 -->
-                        <div class="ind-logo-stack">
-                            <a href="geomagic-control-x-3d-inspection-software.php" class="ind-logo-card">
-                                <img src="assets/images/industrial-3d/hero-logo1.png" alt="Geomagic Control X">
-                            </a>
-                            <a href="shining-3d-inspect-software.php" class="ind-logo-card">
-                                <img src="assets/images/industrial-3d/hero-logo4.png" alt="SHINING 3D Inspect">
-                            </a>
-                            <a href="trueprop-software.php" class="ind-logo-card">
-                                <img src="assets/images/industrial-3d/hero-logo3.png" alt="TRUEPROP SOFTWARE">
-                            </a>
-                        </div>
 
-                    </div>
+
+            <!-- Rightside brand tags: hero-logo1 to hero-logo3 -->
+            <div class="ind-logo-stack">
+                <a href="geomagic-control-x-3d-inspection-software.php" class="ind-logo-card">
+                    <img src="assets/images/industrial-3d/hero-logo1.png" alt="Geomagic Control X">
+                </a>
+                <a href="shining-3d-inspect-software.php" class="ind-logo-card">
+                    <img src="assets/images/industrial-3d/hero-logo4.png" alt="SHINING 3D Inspect">
+                </a>
+                <a href="trueprop-software.php" class="ind-logo-card">
+                    <img src="assets/images/industrial-3d/hero-logo3.png" alt="TRUEPROP SOFTWARE">
+                </a>
+            </div>
+
+        </div>
     </section>
 
-     <!-- Software Solutions Comparison Section -->
+    <!-- Software Solutions Comparison Section -->
     <section class="ind-solutions-section">
         <div class="container">
             <!-- Section Header -->
             <div class="text-center mb-5">
                 <h2 class="ind-section-title">THREE POWERFUL SOFTWARE SOLUTIONS. ONE COMPLETE ECOSYSTEM</h2>
-                <p class="ind-section-subtitle">From advanced GD&T to on-scanner inspection and marine propeller analysis - we've got you covered.</p>
+                <p class="ind-section-subtitle">From advanced GD&T to on-scanner inspection and marine propeller
+                    analysis - we've got you covered.</p>
             </div>
 
             <!-- Cards Grid -->
@@ -311,8 +320,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
                         <div class="ind-card-body">
-                            <p class="ind-card-desc">Advanced 3D metrology and GD&T inspection software for complex industrial applications.</p>
-                            
+                            <p class="ind-card-desc">Advanced 3D metrology and GD&T inspection software for complex
+                                industrial applications.</p>
+
                             <div class="ind-card-main-img">
                                 <img src="assets/images/industrial-3d/card-img1.png" alt="Geomagic Control X Workflow">
                             </div>
@@ -331,7 +341,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
                         <div class="ind-card-footer">
-                            <a href="geomagic-control-x-3d-inspection-software.php" class="btn-solution btn-green-solid">Explore Geomagic Control X</a>
+                            <a href="geomagic-control-x-3d-inspection-software.php"
+                                class="btn-solution btn-green-solid">Explore Geomagic Control X</a>
                         </div>
                     </div>
                 </div>
@@ -348,14 +359,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
                         <div class="ind-card-body">
-                            <p class="ind-card-desc">Cost-effective and powerful inspection solution for SHINING 3D Scanners. Available in two modes.</p>
-                            
+                            <p class="ind-card-desc">Cost-effective and powerful inspection solution for SHINING 3D
+                                Scanners. Available in two modes.</p>
+
                             <!-- Dual Modes Columns -->
                             <div class="ind-dual-modes">
                                 <div class="ind-mode-col">
-                                    <div class="ind-mode-title">On-Scanner<br>Inspection<br><span class="mode-sub">(Standalone)</span></div>
+                                    <div class="ind-mode-title">On-Scanner<br>Inspection<br><span
+                                            class="mode-sub">(Standalone)</span></div>
                                     <div class="ind-mode-img">
-                                        <img src="assets/images/industrial-3d/scan-inspection.png" alt="On-Scanner Standalone">
+                                        <img src="assets/images/industrial-3d/scan-inspection.png"
+                                            alt="On-Scanner Standalone">
                                     </div>
                                     <ul class="ind-mode-bullets blue-bullets">
                                         <li><i class="fa-solid fa-circle-check"></i> Real-time inspection</li>
@@ -365,9 +379,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                     </ul>
                                 </div>
                                 <div class="ind-mode-col">
-                                    <div class="ind-mode-title">PC Software<br>Inspection<br><span class="mode-sub">(Full Version)</span></div>
+                                    <div class="ind-mode-title">PC Software<br>Inspection<br><span
+                                            class="mode-sub">(Full Version)</span></div>
                                     <div class="ind-mode-img">
-                                        <img src="assets/images/industrial-3d/software-inspection.png" alt="PC Software Inspection">
+                                        <img src="assets/images/industrial-3d/software-inspection.png"
+                                            alt="PC Software Inspection">
                                     </div>
                                     <ul class="ind-mode-bullets blue-bullets">
                                         <li><i class="fa-solid fa-circle-check"></i> Advanced analysis</li>
@@ -388,7 +404,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 <span class="trial-title">2 MONTHS FREE TRIAL</span>
                                 <span class="trial-subtitle">With every SHINING 3D Scanner Purchase</span>
                             </div>
-                            <a href="shining-3d-inspect-software.php" class="btn-solution btn-blue-solid">Explore SHINING 3D Inspect</a>
+                            <a href="shining-3d-inspect-software.php" class="btn-solution btn-blue-solid">Explore
+                                SHINING 3D Inspect</a>
                         </div>
                     </div>
                 </div>
@@ -405,8 +422,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
                         <div class="ind-card-body">
-                            <p class="ind-card-desc">Specialized marine propeller inspection software for ISO compliant propeller analysis.</p>
-                            
+                            <p class="ind-card-desc">Specialized marine propeller inspection software for ISO compliant
+                                propeller analysis.</p>
+
                             <div class="ind-card-main-img">
                                 <img src="assets/images/industrial-3d/card-img3.png" alt="TrueProp Software Layout">
                             </div>
@@ -425,7 +443,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                         </div>
                         <div class="ind-card-footer">
-                            <a href="trueprop-software.php" class="btn-solution btn-orange-solid">Explore TrurProp Inspection</a>
+                            <a href="trueprop-software.php" class="btn-solution btn-orange-solid">Explore TrurProp
+                                Inspection</a>
                         </div>
                     </div>
                 </div>
@@ -441,15 +460,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="text-center mb-4">
                     <h3 class="ind-table-title">WHICH INSPECTION SOFTWARE IS RIGHT FOR YOU?</h3>
                 </div>
-                
+
                 <div class="table-responsive">
                     <table class="table table-bordered align-middle ind-compare-table">
                         <thead>
                             <tr>
                                 <th class="text-start header-req">Application / Requirement</th>
-                                <th class="text-center header-logo"><img src="assets/images/industrial-3d/table-img1.png" alt="Geomagic Control X"></th>
-                                <th class="text-center header-logo"><img src="assets/images/industrial-3d/table-img4.png" alt="SHINING 3D Inspect"></th>
-                                <th class="text-center header-logo"><img src="assets/images/industrial-3d/table-img3.png" alt="TrueProp Software"></th>
+                                <th class="text-center header-logo"><img
+                                        src="assets/images/industrial-3d/table-img1.png" alt="Geomagic Control X"></th>
+                                <th class="text-center header-logo"><img
+                                        src="assets/images/industrial-3d/table-img4.png" alt="SHINING 3D Inspect"></th>
+                                <th class="text-center header-logo"><img
+                                        src="assets/images/industrial-3d/table-img3.png" alt="TrueProp Software"></th>
                             </tr>
                         </thead>
                         <tbody>
@@ -512,7 +534,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section class="ind-workflow-section">
         <div class="container">
             <div class="text-center mb-5">
-                <h2 class="ind-workflow-title">Complete <span class="highlight-orange">3D Inspection</span> Workflow</h2>
+                <h2 class="ind-workflow-title">Complete <span class="highlight-orange">3D Inspection</span> Workflow
+                </h2>
             </div>
 
             <div class="ind-workflow-container">
@@ -564,7 +587,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <!-- Step 4 -->
                 <div class="ind-workflow-card">
                     <div class="ind-workflow-icon">
-                        <img src="assets/images/industrial-3d/workflow4.png" alt="Deviation Analysis Image" class="workflow-img-car">
+                        <img src="assets/images/industrial-3d/workflow4.png" alt="Deviation Analysis Image"
+                            class="workflow-img-car">
                     </div>
                     <span class="ind-workflow-step">STEP 4</span>
                     <h4 class="ind-workflow-step-title">Deviation Analysis</h4>
@@ -594,7 +618,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="container">
             <div class="text-center mb-5">
                 <h2 class="ind-bundles-title">POPULAR SCANNER + SOFTWARE BUNDLES</h2>
-                <p class="ind-bundles-subtitle">Optimize your workflow with our handpicked, pre-configured scanner and software packages.</p>
+                <p class="ind-bundles-subtitle">Optimize your workflow with our handpicked, pre-configured scanner and
+                    software packages.</p>
             </div>
 
             <div class="row g-4">
@@ -617,7 +642,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="ind-bundle-img-wrap">
                             <img src="assets/images/industrial-3d/bundle2.png" alt="FreeScan Combo Bundle">
                         </div>
-                        <div class="ind-bundle-details">                            
+                        <div class="ind-bundle-details">
                             <p class="ind-bundle-desc">Medium-sized parts shop floor inspection</p>
                             <a href="freescan-combo-plus.php" class="btn-bundle btn-bundle-green">Know More</a>
                         </div>
@@ -643,7 +668,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="ind-bundle-img-wrap">
                             <img src="assets/images/industrial-3d/bundle4.png" alt="FreeScan Omni Lite Bundle">
                         </div>
-                        <div class="ind-bundle-details">                            
+                        <div class="ind-bundle-details">
                             <p class="ind-bundle-desc">Propeller inspection solution for marine applications</p>
                             <a href="trueprop-software.php" class="btn-bundle btn-bundle-orange">Know More</a>
                         </div>
@@ -659,15 +684,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <h2 class="ind-download-title">Download Resources</h2>
             <div class="ind-download-wrap">
                 <div class="ind-download-row">
-                    <a href="assets/images/industrial-3d/Geomagic-Cx_Essential_Connect Comparision.pdf" download class="btn-download">
+                    <a href="assets/images/industrial-3d/Geomagic-Cx_Essential_Connect Comparision.pdf" download
+                        class="btn-download">
                         <i class="fa-solid fa-download"></i> Geomagic Control X and essential comparisons
                     </a>
-                   <a href="assets/images/industrial-3d/Truprop-Brochure.pdf" download class="btn-download">
+                    <a href="assets/images/industrial-3d/Truprop-Brochure.pdf" download class="btn-download">
                         <i class="fa-solid fa-download"></i> Trueprop Brochure
                     </a>
                 </div>
                 <div class="ind-download-row mt-3">
-                    <a href="assets/images/industrial-3d/Geomagic+Control+X+2025.0+-+System+Requirements+Guide_en-US.pdf" download class="btn-download">
+                    <a href="assets/images/industrial-3d/Geomagic+Control+X+2025.0+-+System+Requirements+Guide_en-US.pdf"
+                        download class="btn-download">
                         <i class="fa-solid fa-download"></i> Systems requirement guide
                     </a>
                 </div>
@@ -758,9 +785,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="ind-info-card">
                         <h2 class="ind-info-card-title text-center">WHY CHOOSE</h2>
                         <div class="ind-precise-logo-wrap">
-                            <img src="assets/images/industrial-3d/precise-logo.png" alt="Precise3DM Logo" class="ind-precise-logo">
+                            <img src="assets/images/industrial-3d/precise-logo.png" alt="Precise3DM Logo"
+                                class="ind-precise-logo">
                         </div>
-                        
+
                         <div class="ind-stats-grid">
                             <div class="ind-stats-item">
                                 <div class="ind-stats-number">10+</div>
@@ -803,7 +831,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="ind-live-banner">
                             SEE LIVE INSPECTION IN ACTION
                         </div>
-                        
+
                         <div class="row align-items-center">
                             <!-- Left Content -->
                             <div class="col-md-7 col-12">
@@ -814,17 +842,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                     <li><i class="fa-solid fa-circle-check"></i> Marine propeller inspection demo</li>
                                     <li><i class="fa-solid fa-circle-check"></i> free workflow consultation</li>
                                 </ul>
-                                
+
                                 <div class="ind-live-cta">
-                                    <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn-live-demo">Book Live Demo</a>
+                                    <a href="Book-demo-get-quote-for-3D-scanner.php" class="btn-live-demo">Book Live
+                                        Demo</a>
                                     <span class="ind-live-cta-text">No Cost. No Obligation</span>
                                 </div>
                             </div>
-                            
+
                             <!-- Right Image (Laptop Metrology Preview) -->
                             <div class="col-md-5 col-12 mt-4 mt-md-0">
                                 <div class="ind-live-img-wrap">
-                                    <img src="assets/images/industrial-3d/live-img.png" alt="Live Inspection Laptop Preview" class="ind-live-laptop-img">
+                                    <img src="assets/images/industrial-3d/live-img.png"
+                                        alt="Live Inspection Laptop Preview" class="ind-live-laptop-img">
                                 </div>
                             </div>
                         </div>

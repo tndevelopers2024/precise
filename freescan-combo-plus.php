@@ -13,6 +13,8 @@ $img = "assets/images/freescan-combo-plus";
     <title><?= $page_title ?></title>
     <meta name="title" content="<?= $page_title ?>"/>
     <meta name="description" content="<?= $meta_description ?>"/>
+    <link rel="canonical" href="https://www.precise3dm.com/freescan-combo-plus.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap.css">

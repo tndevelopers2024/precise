@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Professional 3D Scanners in India | Industrial & Engineering Scanners</title>
     <meta name="description" content="Discover professional 3D scanners for reverse engineering, product design, quality inspection, and manufacturing applications at Precise3DM.">
+    <link rel="canonical" href="https://www.precise3dm.com/professional-3d-scanners.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />

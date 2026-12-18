@@ -25,7 +25,8 @@ $img = "assets/images/digital-manufacturing-solutions-for-foundry-and-casting";
     <meta name="googlebot" content="index, follow" />
     <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="revisit-after" content="7 days" />
-
+    <link rel="canonical" href="https://www.precise3dm.com/digital-manufacturing-solutions-for-foundry-and-casting.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
 

@@ -6,7 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Industrial 3D Printers for Real-World Manufacturing | Precise3DM</title>
     <meta name="description" content="Precise3DM brings industrial 3D printing technologies to Indian manufacturers, engineering companies, healthcare innovators and product development teams.">
-
+    <link rel="canonical" href="https://www.precise3dm.com/industrial-3d-printers-for-real-world-manufacturing.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <!-- FontAwesome 6 -->

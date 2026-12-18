@@ -25,7 +25,8 @@
     <meta property="og:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
     <meta property="og:description" content="PRECISE3DM Provides all types of 3D inspection & Reverse engineering service done using specific 3D softwares" />
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
-     
+    <link rel="canonical" href="https://www.precise3dm.com/3d-applications.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     

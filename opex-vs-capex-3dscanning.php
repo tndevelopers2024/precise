@@ -28,7 +28,8 @@
    <meta property="og:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
    <meta property="og:description"
       content="Compare OpEx services and CapEx equipment in 3D scanning. Learn which model fits your budget, project size, and long-term needs for digital accuracy." />
-
+   <link rel="canonical" href="https://www.precise3dm.com/opex-vs-capex-3dscanning.php">
+   <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
    <!-- bootstarp -->
    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
       integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">

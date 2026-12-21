@@ -27,7 +27,8 @@
    <meta property="og:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
    <meta property="og:description"
       content="Learn about the GOM Scan 400 3D Scanner for fast, accurate industrial inspection, quality assurance, and reverse engineering with Precise3DM." />
-
+    <link rel="canonical" href="https://www.precise3dm.com/gom-scan-400.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
    <!--bootstrap css-->
    <link rel="stylesheet" href="assets/css/bootstrap.css">
    <!--owl css-->

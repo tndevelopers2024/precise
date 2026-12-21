@@ -7,7 +7,8 @@
     <title>Best 3D Scanners for Automotive in 2026 | Precise3DM</title>
     <meta name="title" content="Best 3D Scanners for Automotive in 2026 | Precise3DM"/>
     <meta name="description" content="Complete Guide to Automotive 3D Scanners, Reverse Engineering Software and Investment Costs. Request a Live Demo today!"/>
-    
+    <link rel="canonical" href="https://www.precise3dm.com/best-3d-scanners-for-automotive.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     

@@ -7,6 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Our expertise team provides 3d optical scanning service for vehicle interior and exterior, We use GOM blue light scanner and photogrammetry to increase high accuracy and to reduce error">
     <meta name="keywords" content="Digital Benchmarking service in india">
+    <link rel="canonical" href="https://www.precise3dm.com/digital-benchmarking-service-in-india.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <!-- custom css-->

@@ -12,17 +12,45 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
     <title><?php echo $title; ?> | Precise3DM</title>
     <meta name="description" content="<?php echo $description; ?>">
     <meta name="keywords" content="<?php echo $keywords; ?>">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Scan to CAD & Reverse Engineering | Precise3DM</title>
+    <meta name="title" content="Vehicle Scan to CAD & Reverse Engineering | Precise3DM" />
+    <meta name="description"
+        content="Precise3DM offers full vehicle 3D scanning, scan-to-CAD conversion, automotive reverse engineering and parametric CAD modeling services in India" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.precise3dm.com/vehicle-scan-to-cad.php" />
+    <meta property="og:title" content="Vehicle Scan to CAD & Reverse Engineering | Precise3DM" />
+    <meta property="og:description"
+        content="Precise3DM offers full vehicle 3D scanning, scan-to-CAD conversion, automotive reverse engineering and parametric CAD modeling services in India" />
+    <meta property="og:image" content="https://www.precise3dm.com/assets/images/vehicle-scan-to-cad/accuracy.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.precise3dm.com/vehicle-scan-to-cad.php" />
+    <meta property="twitter:title" content="Vehicle Scan to CAD & Reverse Engineering | Precise3DM" />
+    <meta property="twitter:description"
+        content="Precise3DM offers full vehicle 3D scanning, scan-to-CAD conversion, automotive reverse engineering and parametric CAD modeling services in India" />
+    <meta property="twitter:image"
+        content="https://www.precise3dm.com/assets/images/vehicle-scan-to-cad/accuracy.png" />
+
+    <link rel="canonical" href="https://www.precise3dm.com/vehicle-scan-to-cad.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
 
     <!-- Owl Carousel CSS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
 
     <!-- Slick Carousel CSS -->
-    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
-    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
 
     <!-- Font Awesome 6 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
@@ -32,7 +60,8 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
     <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
 
     <!-- Site-Wide CSS -->
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -58,13 +87,15 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                 <div class="phone-box text-white">
                     <div class="phone-title">Call us now</div>
                     <div class="phone-number">
-                        <a href="tel:+919840478347">+91 98404 78347</a> <span class="divider">|</span> <a href="tel:+916374406179">+91 63744 06179</a>
+                        <a href="tel:+919840478347">+91 98404 78347</a> <span class="divider">|</span> <a
+                            href="tel:+916374406179">+91 63744 06179</a>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div class="container-fluid hero-container position-relative h-100 d-flex flex-column justify-content-center" style="padding: 0 5%;">
+        <div class="container-fluid hero-container position-relative h-100 d-flex flex-column justify-content-center"
+            style="padding: 0 5%;">
 
             <!-- Main Content Row -->
             <div class="row align-items-center flex-grow-1 mt-5">
@@ -86,7 +117,8 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                     <div class="hero-buttons">
                         <a href="#" type="button" class="hero-btn">Explore Vehicle Scan-to-CAD</a>
                         <a href="#" type="button" class="hero-btn">Request Sample Deliverables</a>
-                        <a href="https://us02web.zoom.us/j/5903189768?pwd=T3VucDArMUY1NGxNRU1NMnJMYnVuQT09" type="button" class="hero-btn">Talk to Engineering Team</a>
+                        <a href="https://us02web.zoom.us/j/5903189768?pwd=T3VucDArMUY1NGxNRU1NMnJMYnVuQT09"
+                            type="button" class="hero-btn">Talk to Engineering Team</a>
                     </div>
                 </div>
             </div>
@@ -136,7 +168,8 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                         <div class="text-start">
                             <div class="email-title">Email Us</div>
                             <div class="email-address">
-                                <a href="mailto:sm@precise3dm.com">sm@precise3dm.com</a> <span class="divider">|</span> <a href="mailto:sales@precise3dm.com">sales@precise3dm.com</a>
+                                <a href="mailto:sm@precise3dm.com">sm@precise3dm.com</a> <span class="divider">|</span>
+                                <a href="mailto:sales@precise3dm.com">sales@precise3dm.com</a>
                             </div>
                         </div>
                     </div>
@@ -154,7 +187,8 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
             <div class="overview-card">
                 <h2 class="overview-title">Overview</h2>
                 <p class="overview-text">
-                    <span class="text-orange">Precise3DM</span> helps automotive OEMs, EV manufacturers, Tier-1 suppliers and product engineering teams convert complete vehicles into engineering-ready CAD models.
+                    <span class="text-orange">Precise3DM</span> helps automotive OEMs, EV manufacturers, Tier-1
+                    suppliers and product engineering teams convert complete vehicles into engineering-ready CAD models.
                 </p>
             </div>
         </div>
@@ -173,8 +207,10 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                     <div class="workflow-card">
                         <div class="workflow-number">1</div>
                         <h3 class="workflow-card-title">FULL VEHICLE<br>SCANNING</h3>
-                        <p class="workflow-card-text">Assembly scanning is the primary stage of the vehicle benchmarking process.</p>
-                        <img src="assets/images/vehicle-scan-to-cad/workflow1.png" alt="Workflow 1" class="workflow-card-img">
+                        <p class="workflow-card-text">Assembly scanning is the primary stage of the vehicle benchmarking
+                            process.</p>
+                        <img src="assets/images/vehicle-scan-to-cad/workflow1.png" alt="Workflow 1"
+                            class="workflow-card-img">
                     </div>
                 </div>
                 <!-- Card 2 -->
@@ -182,8 +218,10 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                     <div class="workflow-card">
                         <div class="workflow-number">2</div>
                         <h3 class="workflow-card-title">VEHICLE<br>TEARDOWN</h3>
-                        <p class="workflow-card-text">Subsystems are dismantled and scanned individually to capture all hidden areas.</p>
-                        <img src="assets/images/vehicle-scan-to-cad/workflow2.png" alt="Workflow 2" class="workflow-card-img">
+                        <p class="workflow-card-text">Subsystems are dismantled and scanned individually to capture all
+                            hidden areas.</p>
+                        <img src="assets/images/vehicle-scan-to-cad/workflow2.png" alt="Workflow 2"
+                            class="workflow-card-img">
                     </div>
                 </div>
                 <!-- Card 3 -->
@@ -191,8 +229,10 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                     <div class="workflow-card">
                         <div class="workflow-number">3</div>
                         <h3 class="workflow-card-title">IMPORT ASSEMBLY<br>3D SCAN FILES</h3>
-                        <p class="workflow-card-text">3D scan data is imported in STL format and quality is verified.</p>
-                        <img src="assets/images/vehicle-scan-to-cad/workflow3.png" alt="Workflow 3" class="workflow-card-img">
+                        <p class="workflow-card-text">3D scan data is imported in STL format and quality is verified.
+                        </p>
+                        <img src="assets/images/vehicle-scan-to-cad/workflow3.png" alt="Workflow 3"
+                            class="workflow-card-img">
                     </div>
                 </div>
                 <!-- Card 4 -->
@@ -200,8 +240,10 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                     <div class="workflow-card">
                         <div class="workflow-number">4</div>
                         <h3 class="workflow-card-title">CREATE COORDINATE<br>SYSTEM</h3>
-                        <p class="workflow-card-text">Scan data is aligned to the global coordinate system using wheel references and symmetry.</p>
-                        <img src="assets/images/vehicle-scan-to-cad/workflow4.png" alt="Workflow 4" class="workflow-card-img">
+                        <p class="workflow-card-text">Scan data is aligned to the global coordinate system using wheel
+                            references and symmetry.</p>
+                        <img src="assets/images/vehicle-scan-to-cad/workflow4.png" alt="Workflow 4"
+                            class="workflow-card-img">
                     </div>
                 </div>
                 <!-- Card 5 -->
@@ -209,8 +251,10 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                     <div class="workflow-card">
                         <div class="workflow-number">5</div>
                         <h3 class="workflow-card-title">DEFINE<br>SUBSYSTEMS</h3>
-                        <p class="workflow-card-text">Vehicle is divided into subsystems for scanning and CAD development of individual parts.</p>
-                        <img src="assets/images/vehicle-scan-to-cad/workflow5.png" alt="Workflow 5" class="workflow-card-img">
+                        <p class="workflow-card-text">Vehicle is divided into subsystems for scanning and CAD
+                            development of individual parts.</p>
+                        <img src="assets/images/vehicle-scan-to-cad/workflow5.png" alt="Workflow 5"
+                            class="workflow-card-img">
                     </div>
                 </div>
                 <!-- Card 6 -->
@@ -218,8 +262,10 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                     <div class="workflow-card">
                         <div class="workflow-number">6</div>
                         <h3 class="workflow-card-title">CAD FOR ASSEMBLY<br>SCAN DATA</h3>
-                        <p class="workflow-card-text">CAD is developed using assembly scan for visible areas with no deformation.</p>
-                        <img src="assets/images/vehicle-scan-to-cad/workflow6.png" alt="Workflow 6" class="workflow-card-img">
+                        <p class="workflow-card-text">CAD is developed using assembly scan for visible areas with no
+                            deformation.</p>
+                        <img src="assets/images/vehicle-scan-to-cad/workflow6.png" alt="Workflow 6"
+                            class="workflow-card-img">
                     </div>
                 </div>
                 <!-- Card 7 -->
@@ -227,8 +273,10 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                     <div class="workflow-card">
                         <div class="workflow-number">7</div>
                         <h3 class="workflow-card-title">CAD FOR INDIVIDUAL<br>PARTS & PANELS</h3>
-                        <p class="workflow-card-text">After teardown, individual parts are scanned and CAD models are created.</p>
-                        <img src="assets/images/vehicle-scan-to-cad/workflow7.png" alt="Workflow 7" class="workflow-card-img">
+                        <p class="workflow-card-text">After teardown, individual parts are scanned and CAD models are
+                            created.</p>
+                        <img src="assets/images/vehicle-scan-to-cad/workflow7.png" alt="Workflow 7"
+                            class="workflow-card-img">
                     </div>
                 </div>
             </div>
@@ -260,10 +308,12 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                         <div class="scan-cad-black-cell">Head Lamp</div>
                     </div>
                     <div class="col-4">
-                        <img src="assets/images/vehicle-scan-to-cad/scan1.png" class="scan-cad-img" alt="Scan Data Head Lamp">
+                        <img src="assets/images/vehicle-scan-to-cad/scan1.png" class="scan-cad-img"
+                            alt="Scan Data Head Lamp">
                     </div>
                     <div class="col-4">
-                        <img src="assets/images/vehicle-scan-to-cad/parametric1.png" class="scan-cad-img" alt="Parametric CAD Head Lamp">
+                        <img src="assets/images/vehicle-scan-to-cad/parametric1.png" class="scan-cad-img"
+                            alt="Parametric CAD Head Lamp">
                     </div>
                 </div>
 
@@ -273,10 +323,12 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                         <div class="scan-cad-black-cell">Interior<br>Panel</div>
                     </div>
                     <div class="col-4">
-                        <img src="assets/images/vehicle-scan-to-cad/scan2.png" class="scan-cad-img" alt="Scan Data Interior Panel">
+                        <img src="assets/images/vehicle-scan-to-cad/scan2.png" class="scan-cad-img"
+                            alt="Scan Data Interior Panel">
                     </div>
                     <div class="col-4">
-                        <img src="assets/images/vehicle-scan-to-cad/parametric2.png" class="scan-cad-img" alt="Parametric CAD Interior Panel">
+                        <img src="assets/images/vehicle-scan-to-cad/parametric2.png" class="scan-cad-img"
+                            alt="Parametric CAD Interior Panel">
                     </div>
                 </div>
 
@@ -286,10 +338,12 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                         <div class="scan-cad-black-cell">Driver<br>Seat</div>
                     </div>
                     <div class="col-4">
-                        <img src="assets/images/vehicle-scan-to-cad/scan3.png" class="scan-cad-img" alt="Scan Data Driver Seat">
+                        <img src="assets/images/vehicle-scan-to-cad/scan3.png" class="scan-cad-img"
+                            alt="Scan Data Driver Seat">
                     </div>
                     <div class="col-4">
-                        <img src="assets/images/vehicle-scan-to-cad/parametric3.png" class="scan-cad-img" alt="Parametric CAD Driver Seat">
+                        <img src="assets/images/vehicle-scan-to-cad/parametric3.png" class="scan-cad-img"
+                            alt="Parametric CAD Driver Seat">
                     </div>
                 </div>
 
@@ -299,10 +353,12 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                         <div class="scan-cad-black-cell">Door<br>Panel</div>
                     </div>
                     <div class="col-4">
-                        <img src="assets/images/vehicle-scan-to-cad/scan4.png" class="scan-cad-img" alt="Scan Data Door Panel">
+                        <img src="assets/images/vehicle-scan-to-cad/scan4.png" class="scan-cad-img"
+                            alt="Scan Data Door Panel">
                     </div>
                     <div class="col-4">
-                        <img src="assets/images/vehicle-scan-to-cad/parametric4.png" class="scan-cad-img" alt="Parametric CAD Door Panel">
+                        <img src="assets/images/vehicle-scan-to-cad/parametric4.png" class="scan-cad-img"
+                            alt="Parametric CAD Door Panel">
                     </div>
                 </div>
 
@@ -312,10 +368,12 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                         <div class="scan-cad-black-cell">Cargo</div>
                     </div>
                     <div class="col-4">
-                        <img src="assets/images/vehicle-scan-to-cad/scan5.png" class="scan-cad-img" alt="Scan Data Cargo">
+                        <img src="assets/images/vehicle-scan-to-cad/scan5.png" class="scan-cad-img"
+                            alt="Scan Data Cargo">
                     </div>
                     <div class="col-4">
-                        <img src="assets/images/vehicle-scan-to-cad/parametric5.png" class="scan-cad-img" alt="Parametric CAD Cargo">
+                        <img src="assets/images/vehicle-scan-to-cad/parametric5.png" class="scan-cad-img"
+                            alt="Parametric CAD Cargo">
                     </div>
                 </div>
 
@@ -325,10 +383,12 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                         <div class="scan-cad-black-cell">Chassis</div>
                     </div>
                     <div class="col-4">
-                        <img src="assets/images/vehicle-scan-to-cad/scan6.png" class="scan-cad-img" alt="Scan Data Chassis">
+                        <img src="assets/images/vehicle-scan-to-cad/scan6.png" class="scan-cad-img"
+                            alt="Scan Data Chassis">
                     </div>
                     <div class="col-4">
-                        <img src="assets/images/vehicle-scan-to-cad/parametric6.png" class="scan-cad-img" alt="Parametric CAD Chassis">
+                        <img src="assets/images/vehicle-scan-to-cad/parametric6.png" class="scan-cad-img"
+                            alt="Parametric CAD Chassis">
                     </div>
                 </div>
 
@@ -349,12 +409,14 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
 
                         <div class="ext-int-img-box">
                             <h4 class="ext-int-img-title">Front & Back Side View</h4>
-                            <img src="assets/images/vehicle-scan-to-cad/exterior1.png" alt="Exterior Front and Back" class="ext-int-img">
+                            <img src="assets/images/vehicle-scan-to-cad/exterior1.png" alt="Exterior Front and Back"
+                                class="ext-int-img">
                         </div>
 
                         <div class="ext-int-img-box mb-0">
                             <h4 class="ext-int-img-title">Top & Left Side View</h4>
-                            <img src="assets/images/vehicle-scan-to-cad/exterior2.png" alt="Exterior Top and Left" class="ext-int-img">
+                            <img src="assets/images/vehicle-scan-to-cad/exterior2.png" alt="Exterior Top and Left"
+                                class="ext-int-img">
                         </div>
                     </div>
                 </div>
@@ -366,12 +428,14 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
 
                         <div class="ext-int-img-box">
                             <h4 class="ext-int-img-title">Front & Back Side View</h4>
-                            <img src="assets/images/vehicle-scan-to-cad/interior1.png" alt="Interior Front and Back" class="ext-int-img">
+                            <img src="assets/images/vehicle-scan-to-cad/interior1.png" alt="Interior Front and Back"
+                                class="ext-int-img">
                         </div>
 
                         <div class="ext-int-img-box mb-0">
                             <h4 class="ext-int-img-title">Top & Left Side View</h4>
-                            <img src="assets/images/vehicle-scan-to-cad/interior2.png" alt="Interior Top and Left" class="ext-int-img">
+                            <img src="assets/images/vehicle-scan-to-cad/interior2.png" alt="Interior Top and Left"
+                                class="ext-int-img">
                         </div>
                     </div>
                 </div>
@@ -388,10 +452,13 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                 <div class="row align-items-center">
                     <div class="col-lg-5">
                         <h2 class="accuracy-title">ACCURACY <span>ANALYSIS</span></h2>
-                        <p class="accuracy-text">CAD is compared with scan data to ensure it meets tolerance requirements. We can match CAD model within a tolerance of 100 microns (0.1 mm) to the scan data.</p>
+                        <p class="accuracy-text">CAD is compared with scan data to ensure it meets tolerance
+                            requirements. We can match CAD model within a tolerance of 100 microns (0.1 mm) to the scan
+                            data.</p>
                     </div>
                     <div class="col-lg-7">
-                        <img src="assets/images/vehicle-scan-to-cad/accuracy.png" alt="Accuracy Analysis" class="accuracy-img">
+                        <img src="assets/images/vehicle-scan-to-cad/accuracy.png" alt="Accuracy Analysis"
+                            class="accuracy-img">
                     </div>
                 </div>
             </div>
@@ -407,10 +474,12 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                 <div class="row align-items-center">
                     <div class="col-lg-5">
                         <h2 class="accuracy-title">INTERFERENCE <span>CHECKING</span></h2>
-                        <p class="accuracy-text">All individual CAD parts are assembled and checked for interference. Any issues are resolved within tolerance limits.</p>
+                        <p class="accuracy-text">All individual CAD parts are assembled and checked for interference.
+                            Any issues are resolved within tolerance limits.</p>
                     </div>
                     <div class="col-lg-7">
-                        <img src="assets/images/vehicle-scan-to-cad/interference.png" alt="Interference Checking" class="accuracy-img">
+                        <img src="assets/images/vehicle-scan-to-cad/interference.png" alt="Interference Checking"
+                            class="accuracy-img">
                     </div>
                 </div>
             </div>
@@ -433,28 +502,34 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                             <li><i class="fa-solid fa-circle-check check-icon"></i> Surface CAD</li>
                             <li><i class="fa-solid fa-circle-check check-icon"></i> Parametric CAD</li>
                             <li><i class="fa-solid fa-circle-check check-icon"></i> Reverse Engineered CAD Models</li>
-                            <li><i class="fa-solid fa-circle-check check-icon"></i> Section Profiles & Engineering References</li>
+                            <li><i class="fa-solid fa-circle-check check-icon"></i> Section Profiles & Engineering
+                                References</li>
                         </ul>
                     </div>
                     <!-- Right Side: Grid of Images -->
                     <div class="col-lg-7">
                         <div class="row g-2 mb-2">
                             <div class="col-4">
-                                <img src="assets/images/vehicle-scan-to-cad/deliverables1.png" alt="Exterior CAD" class="deliverables-img">
+                                <img src="assets/images/vehicle-scan-to-cad/deliverables1.png" alt="Exterior CAD"
+                                    class="deliverables-img">
                             </div>
                             <div class="col-4">
-                                <img src="assets/images/vehicle-scan-to-cad/deliverables2.png" alt="Interior CAD" class="deliverables-img">
+                                <img src="assets/images/vehicle-scan-to-cad/deliverables2.png" alt="Interior CAD"
+                                    class="deliverables-img">
                             </div>
                             <div class="col-4">
-                                <img src="assets/images/vehicle-scan-to-cad/deliverables3.png" alt="Underbody CAD" class="deliverables-img">
+                                <img src="assets/images/vehicle-scan-to-cad/deliverables3.png" alt="Underbody CAD"
+                                    class="deliverables-img">
                             </div>
                         </div>
                         <div class="row g-2">
                             <div class="col-6">
-                                <img src="assets/images/vehicle-scan-to-cad/deliverables4.png" alt="Cross Sections" class="deliverables-img">
+                                <img src="assets/images/vehicle-scan-to-cad/deliverables4.png" alt="Cross Sections"
+                                    class="deliverables-img">
                             </div>
                             <div class="col-6">
-                                <img src="assets/images/vehicle-scan-to-cad/deliverables5.png" alt="Engineering Drawings" class="deliverables-img">
+                                <img src="assets/images/vehicle-scan-to-cad/deliverables5.png"
+                                    alt="Engineering Drawings" class="deliverables-img">
                             </div>
                         </div>
                     </div>
@@ -528,9 +603,11 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                     <div class="why-card-left">
                         <h2 class="why-title">WHY AUTOMOTIVE COMPANIES<br>CHOOSE <span>PRECISE3DM</span></h2>
                         <ul class="why-list">
-                            <li><i class="fa-solid fa-circle-check check-icon"></i> Real Vehicle Benchmarking Experience</li>
+                            <li><i class="fa-solid fa-circle-check check-icon"></i> Real Vehicle Benchmarking Experience
+                            </li>
                             <li><i class="fa-solid fa-circle-check check-icon"></i> Latest Metrology Equipment</li>
-                            <li><i class="fa-solid fa-circle-check check-icon"></i> Dedicated Scanning Infrastructure</li>
+                            <li><i class="fa-solid fa-circle-check check-icon"></i> Dedicated Scanning Infrastructure
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -540,7 +617,8 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                     <div class="why-card-right">
                         <div class="why-right-100">100+</div>
                         <div class="why-right-subtitle">Vehicles Digitized</div>
-                        <p class="why-right-text">Successfully completed 100+ vehicle benchmarking and scanning projects across multiple segments.</p>
+                        <p class="why-right-text">Successfully completed 100+ vehicle benchmarking and scanning projects
+                            across multiple segments.</p>
                     </div>
                 </div>
             </div>
@@ -557,50 +635,58 @@ $keywords = "Vehicle Scan-to-CAD, Reverse Engineering, 3D Scanning, OEMs, CAD Da
                 <!-- Row 1 -->
                 <div class="col-lg-3 col-md-6 py-3">
                     <div class="industry-card">
-                        <img src="assets/images/vehicle-scan-to-cad/support1.png" alt="Electric Vehicles" class="industry-img">
+                        <img src="assets/images/vehicle-scan-to-cad/support1.png" alt="Electric Vehicles"
+                            class="industry-img">
                         <h4 class="industry-title">Electric Vehicles</h4>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 py-3">
                     <div class="industry-card">
-                        <img src="assets/images/vehicle-scan-to-cad/support2.png" alt="Passenger Cars" class="industry-img">
+                        <img src="assets/images/vehicle-scan-to-cad/support2.png" alt="Passenger Cars"
+                            class="industry-img">
                         <h4 class="industry-title">Passenger Cars</h4>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 py-3">
                     <div class="industry-card">
-                        <img src="assets/images/vehicle-scan-to-cad/support3.png" alt="Commercial Vehicles" class="industry-img">
+                        <img src="assets/images/vehicle-scan-to-cad/support3.png" alt="Commercial Vehicles"
+                            class="industry-img">
                         <h4 class="industry-title">Commercial Vehicles</h4>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 py-3">
                     <div class="industry-card">
-                        <img src="assets/images/vehicle-scan-to-cad/support4.png" alt="Agriculture Equipment" class="industry-img">
+                        <img src="assets/images/vehicle-scan-to-cad/support4.png" alt="Agriculture Equipment"
+                            class="industry-img">
                         <h4 class="industry-title">Agriculture Equipment</h4>
                     </div>
                 </div>
                 <!-- Row 2 -->
                 <div class="col-lg-3 col-md-6 py-3">
                     <div class="industry-card">
-                        <img src="assets/images/vehicle-scan-to-cad/support5.png" alt="Off-Highway Equipment" class="industry-img">
+                        <img src="assets/images/vehicle-scan-to-cad/support5.png" alt="Off-Highway Equipment"
+                            class="industry-img">
                         <h4 class="industry-title">Off-Highway Equipment</h4>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 py-3">
                     <div class="industry-card">
-                        <img src="assets/images/vehicle-scan-to-cad/support6.png" alt="Defense Vehicles" class="industry-img">
+                        <img src="assets/images/vehicle-scan-to-cad/support6.png" alt="Defense Vehicles"
+                            class="industry-img">
                         <h4 class="industry-title">Defense Vehicles</h4>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 py-3">
                     <div class="industry-card">
-                        <img src="assets/images/vehicle-scan-to-cad/support7.png" alt="Motorsport Engineering" class="industry-img">
+                        <img src="assets/images/vehicle-scan-to-cad/support7.png" alt="Motorsport Engineering"
+                            class="industry-img">
                         <h4 class="industry-title">Motorsport Engineering</h4>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 py-3">
                     <div class="industry-card">
-                        <img src="assets/images/vehicle-scan-to-cad/support8.png" alt="Mobility Startups" class="industry-img">
+                        <img src="assets/images/vehicle-scan-to-cad/support8.png" alt="Mobility Startups"
+                            class="industry-img">
                         <h4 class="industry-title">Mobility Startups</h4>
                     </div>
                 </div>

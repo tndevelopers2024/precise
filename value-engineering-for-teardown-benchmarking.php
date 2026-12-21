@@ -7,6 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Our expertise provides reports of material Chemical Compositions test, Data Analytics, comparative & features analysis, Idea generation, Digital vehicle 3D measurements. deformation analysis. Ergonomic studies">
     <meta name="description" content="Value Engineering service in india">
+    <link rel="canonical" href="https://www.precise3dm.com/value-engineering-for-teardown-benchmarking.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <!-- custom css-->

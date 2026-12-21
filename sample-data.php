@@ -27,7 +27,8 @@
    <meta property="og:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
    <meta property="og:description"
       content="Discover the OptimScan Q12, a cutting-edge 3D inspection scanner featuring 4×12.3MP cameras, dual scan ranges (430×300 mm & 160×110 mm), and Monocular-Stereo Fusion (MSF) technology. Achieve up to 0.005 mm accuracy with fast, automated workflows for industrial applications. " />
-
+    <link rel="canonical" href="https://www.precise3dm.com/sample-data.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
    <!--bootstrap css-->
    <link rel="stylesheet" href="assets/css/bootstrap.css">
    <!--owl css-->

@@ -7,6 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Our team of experts teardown the vehicle and do analyzes and prepares the strategy of design, Collect Physical data's, Photographs of the entire process and they generate BOM. Get quote">
     <meta name="keywords" content="Data collection for benchmarking, BOM, Teardown analaysis, Car teardown analaysis">
+    <link rel="canonical" href="https://www.precise3dm.com/vehicle-teardown-benchmarking-service-in-india.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <!-- custom css-->

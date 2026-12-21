@@ -27,7 +27,8 @@
    <meta property="og:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
    <meta property="og:description"
       content="Discover the GOM Core Scanner for high-precision 3D scanning, metrology, inspection, and reverse engineering. Find expert solutions at Precise3DM." />
-
+  <link rel="canonical" href="https://www.precise3dm.com/gom-core-scanner.php">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
    <!--bootstrap css-->
    <link rel="stylesheet" href="assets/css/bootstrap.css">
    <!--owl css-->

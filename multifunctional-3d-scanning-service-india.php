@@ -28,6 +28,7 @@
 
    <link rel="canonical" href="https://www.precise3dm.com/multifunctional-3d-scanning-service-india.php">
    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
+
    <!--bootstrap css-->
    <link rel="stylesheet" href="assets/css/bootstrap.css">
    <link rel="stylesheet" href="assets/css/optical-blue-light.css">
@@ -541,7 +542,8 @@
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample1">Yes, it's possible to 3D scan colored objects as
                      <a href="#">Einscan</a> has an accessory called "einscan color pack. That enables us to 3D scan an
-                     object with its own color.</p>
+                     object with its own color.
+                  </p>
                </div>
                <div class="col-md-12 text-left px-lg-0">
                </div>

@@ -6,6 +6,8 @@
     <title>What Do You Actually Get From 3D Scanning? | Precise3DM</title>
     <meta name="description" content="From raw scan data to manufacturing-ready CAD, understand exactly what you receive from 3D scanning and how to use it.">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
+    <link rel="canonical" href="https://www.precise3dm.com/what-do-you-actually-get-from-3d-scanning.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <!-- Font Awesome -->

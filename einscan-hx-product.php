@@ -27,7 +27,8 @@
    <meta property="og:image" content="https://www.precise3dm.com/assets/images/einscan-hx/CVR.png" />
    <meta property="og:description"
       content="Get a used Shining 3D EinScan HX handheld 3D scanner in Chennai. High-accuracy hybrid industrial 3D scanner at an affordable price." />
-
+    <link rel="canonical" href="https://www.precise3dm.com/einscan-hx-product.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
    <!--bootstrap css-->
    <link rel="stylesheet" href="assets/css/bootstrap.css">
    <!--owl css-->

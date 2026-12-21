@@ -25,8 +25,9 @@
     <meta property="og:image" content="https://www.precise3dm.com/assets/images/FreeCan UE7/FreeCan UE7/broucheue7/AUTOMOTIVE BENCHMARKING SERVICE.png" />
     <meta property="og:description" content="Our team of experts teardown the vehicle and do analyzes and prepares the strategy of design, Vehicle aspects, weight Analysis, Teardown, Data mapping. Get quote" />
     <meta property="twitter:url" content="http://precise3dm.com/3D-Reverse-Engineering-Services-in-the-USA.php" />
-    <link rel="canonical" href="https://precise3dm.com/3D-Reverse-Engineering-Services-in-the-USA.php"/>
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
+    <link rel="canonical" href="https://www.precise3dm.com/3D-Reverse-Engineering-Services-in-the-USA.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <!-- custom css-->

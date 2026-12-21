@@ -8,7 +8,8 @@
     <meta name="description" content="When should you choose NURBS surfaces? When is parametric CAD modeling better? A practical industrial guide for reverse engineering workflows." />
     
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
-
+    <link rel="canonical" href="https://www.precise3dm.com/difference-between-nurbs-surface-and-parametric-surface-in-3d-reverse-engineering.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <!-- Font Awesome -->

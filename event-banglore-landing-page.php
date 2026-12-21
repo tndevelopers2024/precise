@@ -18,19 +18,19 @@
    <meta name="twitter:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
    <meta name="twitter:card" content="Precise3dm" />
    <meta name="twitter:site" content="@precise3d_m" />
-   <meta property="twitter:title" content="Banglore Event Landing Page"/> 
+   <meta property="twitter:title" content="Banglore Event Landing Page" />
    <meta name="twitter:description"
       content="Precise3DM Provides complete digital manufacturing solution that includes 3D scanning services, 3D reverse engineering, 3D Printing services & 3d Inspection for all industries" />
    <meta property="og:type" content="3D Scanning" />
    <meta property="og:title"
       content="'India’s Exclusive On-the-Spot 3D Reverse Engineering Evening Event' - Bangalore" />
    <meta property="og:url" content="https://www.precise3dm.com/event-banglore-landing-page.php" />
-    <meta property="twitter:url" content="https://www.precise3dm.com/event-banglore-landing-page.php" />
-    <link rel="canonical" href="https://www.precise3dm.com/event-banglore-landing-page.php"/>
+   <meta property="twitter:url" content="https://www.precise3dm.com/event-banglore-landing-page.php" />
    <meta property="og:image" content="https://www.precise3dm.com/assets/images/about-logo.png" />
    <meta property="og:description"
       content="Precise3DM Provides complete digital manufacturing solution that includes 3D scanning services, 3D reverse engineering, 3D Printing services & 3d Inspection for all industries" />
-
+   <link rel="canonical" href="https://www.precise3dm.com/event-banglore-landing-page.php">
+   <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
    <!--bootstrap css-->
    <link rel="stylesheet" href="assets/css/bootstrap.css">
    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
@@ -61,7 +61,7 @@
       <img height="1" width="1" style="display:none;" alt=""
          src="https://px.ads.linkedin.com/collect/?pid=2283548&fmt=gif" />
    </noscript>
-   
+
    <script type="application/ld+json">
     {
       "@context": "https://schema.org/", 
@@ -79,8 +79,8 @@
       }]
     }
     </script>
-    
-    <script type="application/ld+json">
+
+   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Article",
@@ -109,10 +109,10 @@
     }
     </script>
 
-     <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FX95R9"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+   <!-- Google Tag Manager (noscript) -->
+   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FX95R9" height="0" width="0"
+         style="display:none;visibility:hidden"></iframe></noscript>
+   <!-- End Google Tag Manager (noscript) -->
 </head>
 
 <style>
@@ -136,10 +136,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </style>
 
 <body>
-     <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FX95R9"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+   <!-- Google Tag Manager (noscript) -->
+   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FX95R9" height="0" width="0"
+         style="display:none;visibility:hidden"></iframe></noscript>
+   <!-- End Google Tag Manager (noscript) -->
 
    <!-- ==========================
           Hero Section start

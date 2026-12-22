@@ -656,7 +656,7 @@
                               &rarr;</a>
                            <a href="brochures/EinScan-Trak-Brochure.pdf" download target="_blank"
                               class="nh-btn-outline-orange">Download Brochure &darr;</a>
-                           <a href="einscan-trak-3d-scanner-in-india.php" download target="_blank"
+                           <a href="einscan-trak-3d-scanner-in-india.php" target="_blank"
                               class="nh-btn-outline-orange">Know More</a>
                         </div>
 
@@ -796,7 +796,7 @@
                               &rarr;</a>
                            <a href="brochures/FreeScan Combo+ Wireless.pdf" download target="_blank"
                               class="nh-btn-outline-orange">Download Brochure &darr;</a>
-                           <a href="freescan-combo-plus.php" download target="_blank" class="nh-btn-outline-orange">Know
+                           <a href="freescan-combo-plus.php" target="_blank" class="nh-btn-outline-orange">Know
                               More</a>
                         </div>
 

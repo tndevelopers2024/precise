@@ -1023,6 +1023,27 @@ body.home-new-body {
   }
 }
 
+/* Wide viewports: Slide 1 contact shifts onto bright fade, match Slide 4/5 pill card */
+@media (min-width: 2000px) {
+  .nh-slide-1 .nh-top-contact {
+    background: #ffffff !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08) !important;
+    padding: 8px 18px !important;
+    border-radius: 10px !important;
+  }
+
+  .nh-slide-1 .nh-top-contact .nh-contact-label,
+  .nh-slide-1 .nh-top-contact .nh-contact-val,
+  .nh-slide-1 .nh-top-contact .nh-contact-val a {
+    color: #111827 !important;
+    font-weight: 700 !important;
+  }
+
+  .nh-slide-1 .nh-top-contact .nh-contact-val a:hover {
+    color: var(--nh-primary-orange) !important;
+  }
+}
+
 @media (min-width: 992px) and (max-width: 1360px) {
   .nh-slide-2 .nh-top-contact {
     margin-right: 160px !important;

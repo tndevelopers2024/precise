@@ -45,6 +45,62 @@
    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
    <link rel="canonical" href="https://www.precise3dm.com/" />
    <link rel="stylesheet" href="assets/css/automatic-desktop-3d-scanner.css" />
+   <style>
+     #FAQ h3.accordion-header {
+       font-size: inherit;
+       font-weight: inherit;
+       line-height: 1.3;
+       margin: 0;
+     }
+     #FAQ .accordion-button {
+       display: flex;
+       align-items: center;
+       padding: 18px 24px 18px 54px;
+       line-height: 1.35;
+       font-size: 20px !important;
+       font-weight: 700;
+     }
+     #FAQ .accordion-button span {
+       margin-left: 0;
+     }
+     #FAQ .accordion-button::after,
+     #FAQ .accordion-button:not(.collapsed)::after {
+       left: 20px;
+       top: 50%;
+       transform: translateY(-52%);
+       margin: 0;
+       width: 20px;
+       height: 20px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       font-size: 28px;
+       line-height: 1;
+     }
+     #FAQ .accordion-body {
+       padding: 0 24px 20px 54px;
+     }
+     #FAQ .accordion-body p {
+       margin-bottom: 0;
+     }
+     @media (max-width: 991px) {
+       #FAQ h3.accordion-header {
+         font-size: inherit !important;
+       }
+       #FAQ .accordion-button {
+         padding: 15px 18px 15px 46px;
+         font-size: 16px !important;
+       }
+       #FAQ .accordion-button::after,
+       #FAQ .accordion-button:not(.collapsed)::after {
+         left: 16px;
+         font-size: 24px;
+       }
+       #FAQ .accordion-body {
+         padding: 0 18px 16px 46px;
+       }
+     }
+   </style>
 
 
    <noscript>
@@ -596,12 +652,12 @@
          <div id="style-3" class="row mt-4">
             <div class="accordion" id="accordionExample">
                <div class="accordion-item">
-                  <h2 class="accordion-header" id="headingOne">
+                  <h3 class="accordion-header" id="headingOne">
                      <button class="accordion-button" type="button" data-bs-toggle="collapse"
                         data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
                         <span>Can this scanner capture colour data?</span>
                      </button>
-                  </h2>
+                  </h3>
                   <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
                      data-bs-parent="#accordionExample">
                      <div class="accordion-body">
@@ -612,12 +668,12 @@
                   </div>
                </div>
                <div class="accordion-item">
-                  <h2 class="accordion-header" id="headingTwo">
+                  <h3 class="accordion-header" id="headingTwo">
                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                         data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
                         <span>What is the recommended object size that can be scanned?</span>
                      </button>
-                  </h2>
+                  </h3>
                   <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
                      data-bs-parent="#accordionExample">
                      <div class="accordion-body">
@@ -627,12 +683,12 @@
                   </div>
                </div>
                <div class="accordion-item">
-                  <h2 class="accordion-header" id="headingThree">
+                  <h3 class="accordion-header" id="headingThree">
                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                         data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
                         <span>How many objects can be scanned in one go?</span>
                      </button>
-                  </h2>
+                  </h3>
                   <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
                      data-bs-parent="#accordionExample">
                      <div class="accordion-body">
@@ -642,12 +698,12 @@
                   </div>
                </div>
                <div class="accordion-item">
-                  <h2 class="accordion-header" id="headingFour">
+                  <h3 class="accordion-header" id="headingFour">
                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                         data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
                         <span>Is it possible to scan without placing markers on the object?</span>
                      </button>
-                  </h2>
+                  </h3>
                   <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
                      data-bs-parent="#accordionExample">
                      <div class="accordion-body">
@@ -657,12 +713,12 @@
                   </div>
                </div>
                <div class="accordion-item">
-                  <h2 class="accordion-header" id="heading5">
+                  <h3 class="accordion-header" id="heading5">
                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                         data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
                         <span>What materials can the scanner be used to scan?</span>
                      </button>
-                  </h2>
+                  </h3>
                   <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="heading5"
                      data-bs-parent="#accordionExample">
                      <div class="accordion-body">
@@ -673,12 +729,12 @@
                   </div>
                </div>
                <div class="accordion-item">
-                  <h2 class="accordion-header" id="heading6">
+                  <h3 class="accordion-header" id="heading6">
                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                         data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
                         <span>What level of accuracy and resolution does it offer?</span>
                      </button>
-                  </h2>
+                  </h3>
                   <div id="collapse6" class="accordion-collapse collapse" aria-labelledby="heading6"
                      data-bs-parent="#accordionExample">
                      <div class="accordion-body">
@@ -687,12 +743,12 @@
                   </div>
                </div>
                <div class="accordion-item">
-                  <h2 class="accordion-header" id="heading7">
+                  <h3 class="accordion-header" id="heading7">
                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                         data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
                         <span>Is scanning fully automated?</span>
                      </button>
-                  </h2>
+                  </h3>
                   <div id="collapse7" class="accordion-collapse collapse" aria-labelledby="heading7"
                      data-bs-parent="#accordionExample">
                      <div class="accordion-body">
@@ -702,12 +758,12 @@
                   </div>
                </div>
                <div class="accordion-item">
-                  <h2 class="accordion-header" id="heading8">
+                  <h3 class="accordion-header" id="heading8">
                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                         data-bs-target="#collapse8" aria-expanded="false" aria-controls="collapse8">
                         <span>How does it differ from the earlier AutoScan Inspec model?</span>
                      </button>
-                  </h2>
+                  </h3>
                   <div id="collapse8" class="accordion-collapse collapse" aria-labelledby="heading8"
                      data-bs-parent="#accordionExample">
                      <div class="accordion-body">
@@ -717,12 +773,12 @@
                   </div>
                </div>
                <div class="accordion-item">
-                  <h2 class="accordion-header" id="heading9">
+                  <h3 class="accordion-header" id="heading9">
                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                         data-bs-target="#collapse9" aria-expanded="false" aria-controls="collapse9">
                         <span>How compact and user-friendly is the device?</span>
                      </button>
-                  </h2>
+                  </h3>
                   <div id="collapse9" class="accordion-collapse collapse" aria-labelledby="heading9"
                      data-bs-parent="#accordionExample">
                      <div class="accordion-body">

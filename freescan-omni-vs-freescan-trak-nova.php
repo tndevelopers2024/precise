@@ -4,7 +4,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FreeScan Omni Vs FreeScan Trak Nova - Precise3DM</title>
+    <title>FreeScan Omni vs FreeScan Trak Nova | 3D Scanner Comparison</title>
+    <meta name="title" content="FreeScan Omni vs FreeScan Trak Nova | 3D Scanner Comparison"/>
+    <meta name="description" content="Compare FreeScan Omni and FreeScan Trak Nova 3D scanners by accuracy, scanning speed, technology, features, price and industrial applications"/>
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.precise3dm.com/freescan-omni-vs-freescan-trak-nova.php" />
+    <meta property="og:title" content="FreeScan Omni vs FreeScan Trak Nova | 3D Scanner Comparison" />
+    <meta property="og:description" content="Compare FreeScan Omni and FreeScan Trak Nova 3D scanners by accuracy, scanning speed, technology, features, price and industrial applications" />
+    <meta property="og:image" content="https://www.precise3dm.com/assets/images/freescan-omni-vs-freescan-trak-nova/usage1.png" />
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.precise3dm.com/freescan-omni-vs-freescan-trak-nova.php" />
+    <meta property="twitter:title" content="FreeScan Omni vs FreeScan Trak Nova | 3D Scanner Comparison" />
+    <meta property="twitter:description" content="Compare FreeScan Omni and FreeScan Trak Nova 3D scanners by accuracy, scanning speed, technology, features, price and industrial applications" />
+    <meta property="twitter:image" content="https://www.precise3dm.com/assets/images/freescan-omni-vs-freescan-trak-nova/usage1.png"/>
+
+    <link rel="canonical" href="https://www.precise3dm.com/freescan-omni-vs-freescan-trak-nova.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <!--custom css-->
@@ -27,7 +46,7 @@
                 <!-- Right side -->
                 <div class="col-md-6 position-relative z-1 text-right">
                     <h2>FreeScan Trak Nova</h2>
-                    <h1>Like a Portable <br><span>Optical CMM</span></h1>
+                    <h2 class="hero-h1-match">Like a Portable <br><span>Optical CMM</span></h2>
                     <p class="subtext">Built for large-scale dimensional control.</p>
                     <img src="assets/images/freescan-omni-vs-freescan-trak-nova/hero-right.png" alt="FreeScan Trak Nova Scanner" class="scanner-img">
                 </div>

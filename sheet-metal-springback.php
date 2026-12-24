@@ -17,7 +17,8 @@ ini_set('max_execution_time', '-1');
     <title>Sheet Metal Springback | Precise3DM</title>
     <meta name="description" content="Understand, Quantify & Compensate Springback Before It Impacts Your Production">
     <meta name="keywords" content="Sheet Metal Springback, 3D Inspection, Geomagic Control X">
-    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.precise3dm.com/sheet-metal-springback.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <meta name="googlebot" content="index, follow" />
     <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="revisit-after" content="7 days" />

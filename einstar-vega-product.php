@@ -121,6 +121,8 @@ if (isset($_POST['buy_now'])) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Einstar Vega</title>
+  <link rel="canonical" href="https://www.precise3dm.com/einstar-vega-product.php">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
 
   <!-- SEO (kept from your version) -->
   <meta name="description" content="Precise3DM Provides complete digital manufacturing solution that includes 3D scanning services, 3D reverse engineering, 3D Printing services & 3d Inspection for all industries">

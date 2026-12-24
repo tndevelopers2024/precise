@@ -13,7 +13,8 @@ $meta_description =
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <title><?= $page_title ?></title>
     <meta name="description" content="<?= $meta_description ?>">
-    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.precise3dm.com/electronics-manufacturing.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <meta name="googlebot" content="index, follow" />
     <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="revisit-after" content="7 days" />

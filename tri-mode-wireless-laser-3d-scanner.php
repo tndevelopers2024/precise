@@ -941,11 +941,11 @@
                         
                         <!-- FAQ 1 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingLeftOne">
+                            <h3 class="accordion-header" id="headingLeftOne">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLeftOne" aria-expanded="false" aria-controls="collapseLeftOne">
                                     <i class="faq-icon"></i> What is EinScan Rigil?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseLeftOne" class="accordion-collapse collapse" aria-labelledby="headingLeftOne" data-bs-parent="#faqAccordionLeft">
                                 <div class="accordion-body">
                                     Detailed information and specifications about the EinScan Rigil will be provided here.
@@ -955,11 +955,11 @@
 
                         <!-- FAQ 2 -->
                         <div class="accordion-item active-faq">
-                            <h2 class="accordion-header" id="headingLeftTwo">
+                            <h3 class="accordion-header" id="headingLeftTwo">
                                 <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLeftTwo" aria-expanded="true" aria-controls="collapseLeftTwo">
                                     <i class="faq-icon"></i> What is EinScan Rigil Lite?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseLeftTwo" class="accordion-collapse collapse show" aria-labelledby="headingLeftTwo" data-bs-parent="#faqAccordionLeft">
                                 <div class="accordion-body">
                                     Colour 3D scanning captures both the geometry and the colour/texture of the object, while industrial 3D Scanning only captures the shape.
@@ -969,11 +969,11 @@
 
                         <!-- FAQ 3 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingLeftThree">
+                            <h3 class="accordion-header" id="headingLeftThree">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLeftThree" aria-expanded="false" aria-controls="collapseLeftThree">
                                     <i class="faq-icon"></i> What is the difference between Rigil and Rigil Lite?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseLeftThree" class="accordion-collapse collapse" aria-labelledby="headingLeftThree" data-bs-parent="#faqAccordionLeft">
                                 <div class="accordion-body">
                                     Detailed comparison highlighting light source variations, scanning speed, and optimal use cases for each model.
@@ -983,11 +983,11 @@
 
                         <!-- FAQ 4 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingLeftFour">
+                            <h3 class="accordion-header" id="headingLeftFour">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLeftFour" aria-expanded="false" aria-controls="collapseLeftFour">
                                     <i class="faq-icon"></i> What is the price of EinScan Rigil in India?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseLeftFour" class="accordion-collapse collapse" aria-labelledby="headingLeftFour" data-bs-parent="#faqAccordionLeft">
                                 <div class="accordion-body">
                                     Please contact our sales team or authorized partners for the most accurate and up-to-date pricing for the Indian market.
@@ -997,11 +997,11 @@
 
                         <!-- FAQ 5 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingLeftFive">
+                            <h3 class="accordion-header" id="headingLeftFive">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLeftFive" aria-expanded="false" aria-controls="collapseLeftFive">
                                     <i class="faq-icon"></i> Can Rigil scan cars and motorcycles?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseLeftFive" class="accordion-collapse collapse" aria-labelledby="headingLeftFive" data-bs-parent="#faqAccordionLeft">
                                 <div class="accordion-body">
                                     Yes, its advanced tracking allows for the complete reverse engineering of large-scale automotive components like cars and bikes.
@@ -1011,11 +1011,11 @@
 
                         <!-- FAQ 6 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingLeftSix">
+                            <h3 class="accordion-header" id="headingLeftSix">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLeftSix" aria-expanded="false" aria-controls="collapseLeftSix">
                                     <i class="faq-icon"></i> Does Rigil work without a laptop?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseLeftSix" class="accordion-collapse collapse" aria-labelledby="headingLeftSix" data-bs-parent="#faqAccordionLeft">
                                 <div class="accordion-body">
                                     The unique architecture of certain wireless variants enables standalone scanning capabilities without immediate laptop tethering.
@@ -1025,11 +1025,11 @@
 
                         <!-- FAQ 7 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingLeftSeven">
+                            <h3 class="accordion-header" id="headingLeftSeven">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLeftSeven" aria-expanded="false" aria-controls="collapseLeftSeven">
                                     <i class="faq-icon"></i> What is the accuracy of EinScan Rigil?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseLeftSeven" class="accordion-collapse collapse" aria-labelledby="headingLeftSeven" data-bs-parent="#faqAccordionLeft">
                                 <div class="accordion-body">
                                     It achieves metrology-grade accuracy, making it highly reliable for rigorous quality control and dimensional inspection tasks.
@@ -1045,11 +1045,11 @@
                         
                         <!-- FAQ 8 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingRightOne">
+                            <h3 class="accordion-header" id="headingRightOne">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRightOne" aria-expanded="false" aria-controls="collapseRightOne">
                                     <i class="faq-icon"></i> Can Rigil be used for reverse engineering?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseRightOne" class="accordion-collapse collapse" aria-labelledby="headingRightOne" data-bs-parent="#faqAccordionRight">
                                 <div class="accordion-body">
                                     Absolutely. Its high-resolution output is perfectly tailored for scan-to-CAD workflows and detailed reverse engineering projects.
@@ -1059,11 +1059,11 @@
 
                         <!-- FAQ 9 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingRightTwo">
+                            <h3 class="accordion-header" id="headingRightTwo">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRightTwo" aria-expanded="false" aria-controls="collapseRightTwo">
                                     <i class="faq-icon"></i> Can Rigil create CAD models?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseRightTwo" class="accordion-collapse collapse" aria-labelledby="headingRightTwo" data-bs-parent="#faqAccordionRight">
                                 <div class="accordion-body">
                                     The scanner generates polygon meshes which can be imported into engineering software (like Geomagic Design X) to create solid CAD models.
@@ -1073,11 +1073,11 @@
 
                         <!-- FAQ 10 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingRightThree">
+                            <h3 class="accordion-header" id="headingRightThree">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRightThree" aria-expanded="false" aria-controls="collapseRightThree">
                                     <i class="faq-icon"></i> Can Rigil be used for 3D printing?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseRightThree" class="accordion-collapse collapse" aria-labelledby="headingRightThree" data-bs-parent="#faqAccordionRight">
                                 <div class="accordion-body">
                                     Yes, it exports standard STL or OBJ files that are immediately ready for slicing and additive manufacturing.
@@ -1087,11 +1087,11 @@
 
                         <!-- FAQ 11 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingRightFour">
+                            <h3 class="accordion-header" id="headingRightFour">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRightFour" aria-expanded="false" aria-controls="collapseRightFour">
                                     <i class="faq-icon"></i> Can Rigil be used for vinyl wrapping?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseRightFour" class="accordion-collapse collapse" aria-labelledby="headingRightFour" data-bs-parent="#faqAccordionRight">
                                 <div class="accordion-body">
                                     Yes, when paired with specialized 3D flattening software, the scan data is exceptional for generating highly accurate PPF or vinyl wrap templates.
@@ -1101,11 +1101,11 @@
 
                         <!-- FAQ 12 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingRightFive">
+                            <h3 class="accordion-header" id="headingRightFive">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRightFive" aria-expanded="false" aria-controls="collapseRightFive">
                                     <i class="faq-icon"></i> Does Rigil work with ExactFlat?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseRightFive" class="accordion-collapse collapse" aria-labelledby="headingRightFive" data-bs-parent="#faqAccordionRight">
                                 <div class="accordion-body">
                                     Yes, scan files exported from the Rigil ecosystem seamlessly integrate directly into ExactFlat for digital pattern making.
@@ -1115,11 +1115,11 @@
 
                         <!-- FAQ 13 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingRightSix">
+                            <h3 class="accordion-header" id="headingRightSix">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRightSix" aria-expanded="false" aria-controls="collapseRightSix">
                                     <i class="faq-icon"></i> What software is compatible with Rigil?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseRightSix" class="accordion-collapse collapse" aria-labelledby="headingRightSix" data-bs-parent="#faqAccordionRight">
                                 <div class="accordion-body">
                                     It is compatible with all leading engineering platforms including Geomagic Suite, SolidWorks, and major 3D inspection applications.
@@ -1129,11 +1129,11 @@
 
                         <!-- FAQ 14 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingRightSeven">
+                            <h3 class="accordion-header" id="headingRightSeven">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRightSeven" aria-expanded="false" aria-controls="collapseRightSeven">
                                     <i class="faq-icon"></i> Is training provided?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseRightSeven" class="accordion-collapse collapse" aria-labelledby="headingRightSeven" data-bs-parent="#faqAccordionRight">
                                 <div class="accordion-body">
                                     Yes, full on-site installation and comprehensive hardware/software training regimens are provided upon delivery.
@@ -1143,11 +1143,11 @@
 
                         <!-- FAQ 15 -->
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingRightEight">
+                            <h3 class="accordion-header" id="headingRightEight">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRightEight" aria-expanded="false" aria-controls="collapseRightEight">
                                     <i class="faq-icon"></i> Who is the official supplier of EinScan Rigil in India?
                                 </button>
-                            </h2>
+                            </h3>
                             <div id="collapseRightEight" class="accordion-collapse collapse" aria-labelledby="headingRightEight" data-bs-parent="#faqAccordionRight">
                                 <div class="accordion-body">
                                     Precise3DM serves as the premier official partner and technical support provider for SHINING 3D systems rapidly expanding across India.

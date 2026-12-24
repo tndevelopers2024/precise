@@ -1,7 +1,4 @@
 <?php
-$title = "Industrial 3D Scanner Buying Guide 2026: Choosing the Right shining 3d Metrology Scanner and Inspection Software";
-$description = "Find the ideal SHINING 3D scanner for reverse engineering, quality inspection, and large-scale industrial measurement.";
-$keywords = "Industrial 3D Scanner, Shining 3D, Metrology Scanner, Inspection Software, Precise3DM";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -9,9 +6,26 @@ $keywords = "Industrial 3D Scanner, Shining 3D, Metrology Scanner, Inspection So
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo $title; ?> | Precise3DM</title>
-    <meta name="description" content="<?php echo $description; ?>">
-    <meta name="keywords" content="<?php echo $keywords; ?>">
+    <title>How to Choose the Right Metrology-Grade 3D Scanner</title>
+    <meta name="title" content="How to Choose the Right Metrology-Grade 3D Scanner"/>
+    <meta name="description" content="Learn how to choose the right metrology-grade 3D scanner based on accuracy, resolution, scanning speed, component size and industrial inspection requirements"/>
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.precise3dm.com/right-metorology-grade-scanner.php" />
+    <meta property="og:title" content="How to Choose the Right Metrology-Grade 3D Scanner" />
+    <meta property="og:description" content="Learn how to choose the right metrology-grade 3D scanner based on accuracy, resolution, scanning speed, component size and industrial inspection requirements" />
+    <meta property="og:image" content="https://www.precise3dm.com/assets/images/blog-26-right-metorology-grade-scanner/scanner-2.png" />
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.precise3dm.com/right-metorology-grade-scanner.php" />
+    <meta property="twitter:title" content="How to Choose the Right Metrology-Grade 3D Scanner" />
+    <meta property="twitter:description" content="Learn how to choose the right metrology-grade 3D scanner based on accuracy, resolution, scanning speed, component size and industrial inspection requirements" />
+    <meta property="twitter:image" content="https://www.precise3dm.com/assets/images/blog-26-right-metorology-grade-scanner/scanner-2.png"/>
+
+    <link rel="canonical" href="https://www.precise3dm.com/right-metorology-grade-scanner.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap.css">

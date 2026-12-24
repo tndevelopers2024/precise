@@ -9,7 +9,8 @@
    <meta name="description" content="Professional PEEK 3D printing services for aerospace, medical, automotive, and industrial applications with high-strength engineering materials.">
    <meta name="keywords"
       content="PEEK 3D Printing, Industrial 3D Printing, High Performance 3D Printing, Precise3DM, 3D Printing India, PEEK Material 3D Print">
-   <meta name="robots" content="index, follow" />
+   <link rel="canonical" href="https://www.precise3dm.com/peek-3d-printing-services.php">
+   <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
    
    <!--bootstrap css-->
    <link rel="stylesheet" href="assets/css/bootstrap.css">

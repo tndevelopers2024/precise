@@ -1838,11 +1838,11 @@ $img = "assets/images/freescan-combo-plus";
             <div class="accordion" id="fcpFaqAccordion">
                 <!-- FAQ 1 -->
                 <div class="accordion-item auto-faq-item mb-3 border-0">
-                    <h2 class="accordion-header" id="fcpHeading1">
+                    <h3 class="accordion-header" id="fcpHeading1">
                         <button class="accordion-button auto-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#fcpCollapse1" aria-expanded="true" aria-controls="fcpCollapse1">
                             <span>What is FreeScan Combo+ Wireless?</span>
                         </button>
-                    </h2>
+                    </h3>
                     <div id="fcpCollapse1" class="accordion-collapse collapse show" aria-labelledby="fcpHeading1" data-bs-parent="#fcpFaqAccordion">
                         <div class="accordion-body auto-faq-body">
                             <p class="mb-0">FreeScan Combo+ Wireless is a wireless hybrid-light-source metrology handheld 3D scanner from SHINING 3D. It combines blue laser and infrared VCSEL technologies with wireless connectivity, multiple scanning modes and integrated Video Photogrammetry.</p>
@@ -1852,11 +1852,11 @@ $img = "assets/images/freescan-combo-plus";
 
                 <!-- FAQ 2 -->
                 <div class="accordion-item auto-faq-item mb-3 border-0">
-                    <h2 class="accordion-header" id="fcpHeading2">
+                    <h3 class="accordion-header" id="fcpHeading2">
                         <button class="accordion-button collapsed auto-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#fcpCollapse2" aria-expanded="false" aria-controls="fcpCollapse2">
                             <span>What is the accuracy of FreeScan Combo+ Wireless?</span>
                         </button>
-                    </h2>
+                    </h3>
                     <div id="fcpCollapse2" class="accordion-collapse collapse" aria-labelledby="fcpHeading2" data-bs-parent="#fcpFaqAccordion">
                         <div class="accordion-body auto-faq-body">
                             <p class="mb-0">The scanner provides accuracy of up to 0.02 mm. Its volumetric accuracy is specified as 0.02 + 0.03 mm/m, while VPG-enabled volumetric accuracy is 0.02 mm + 0.015 mm/m.</p>
@@ -1866,11 +1866,11 @@ $img = "assets/images/freescan-combo-plus";
 
                 <!-- FAQ 3 -->
                 <div class="accordion-item auto-faq-item mb-3 border-0">
-                    <h2 class="accordion-header" id="fcpHeading3">
+                    <h3 class="accordion-header" id="fcpHeading3">
                         <button class="accordion-button collapsed auto-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#fcpCollapse3" aria-expanded="false" aria-controls="fcpCollapse3">
                             <span>How fast can FreeScan Combo+ Wireless scan?</span>
                         </button>
-                    </h2>
+                    </h3>
                     <div id="fcpCollapse3" class="accordion-collapse collapse" aria-labelledby="fcpHeading3" data-bs-parent="#fcpFaqAccordion">
                         <div class="accordion-body auto-faq-body">
                             <p class="mb-0">The FreeScan Combo+ Wireless can scan at up to 9,106,000 points per second.</p>
@@ -1880,11 +1880,11 @@ $img = "assets/images/freescan-combo-plus";
 
                 <!-- FAQ 4 -->
                 <div class="accordion-item auto-faq-item mb-3 border-0">
-                    <h2 class="accordion-header" id="fcpHeading4">
+                    <h3 class="accordion-header" id="fcpHeading4">
                         <button class="accordion-button collapsed auto-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#fcpCollapse4" aria-expanded="false" aria-controls="fcpCollapse4">
                             <span>How many laser lines does it have?</span>
                         </button>
-                    </h2>
+                    </h3>
                     <div id="fcpCollapse4" class="accordion-collapse collapse" aria-labelledby="fcpHeading4" data-bs-parent="#fcpFaqAccordion">
                         <div class="accordion-body auto-faq-body">
                             <p class="mb-0">The new FreeScan Combo+ Wireless has 93 blue laser lines for high-speed scanning and 25 parallel laser lines for detailed scanning. It also has a single-line laser mode for deep pockets.</p>
@@ -1894,11 +1894,11 @@ $img = "assets/images/freescan-combo-plus";
 
                 <!-- FAQ 5 -->
                 <div class="accordion-item auto-faq-item mb-3 border-0">
-                    <h2 class="accordion-header" id="fcpHeading5">
+                    <h3 class="accordion-header" id="fcpHeading5">
                         <button class="accordion-button collapsed auto-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#fcpCollapse5" aria-expanded="false" aria-controls="fcpCollapse5">
                             <span>Can it scan without markers?</span>
                         </button>
-                    </h2>
+                    </h3>
                     <div id="fcpCollapse5" class="accordion-collapse collapse" aria-labelledby="fcpHeading5" data-bs-parent="#fcpFaqAccordion">
                         <div class="accordion-body auto-faq-body">
                             <p class="mb-0">Yes. The infrared scanning mode enables marker-free scanning on suitable feature-rich surfaces. The integrated VPG workflow also does not require coded markers.</p>
@@ -1908,11 +1908,11 @@ $img = "assets/images/freescan-combo-plus";
 
                 <!-- FAQ 6 -->
                 <div class="accordion-item auto-faq-item mb-3 border-0">
-                    <h2 class="accordion-header" id="fcpHeading6">
+                    <h3 class="accordion-header" id="fcpHeading6">
                         <button class="accordion-button collapsed auto-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#fcpCollapse6" aria-expanded="false" aria-controls="fcpCollapse6">
                             <span>Can it scan black and reflective surfaces?</span>
                         </button>
-                    </h2>
+                    </h3>
                     <div id="fcpCollapse6" class="accordion-collapse collapse" aria-labelledby="fcpHeading6" data-bs-parent="#fcpFaqAccordion">
                         <div class="accordion-body auto-faq-body">
                             <p class="mb-0">Yes. The blue laser source provides strong adaptability for dark and reflective industrial surfaces.</p>
@@ -1922,11 +1922,11 @@ $img = "assets/images/freescan-combo-plus";
 
                 <!-- FAQ 7 -->
                 <div class="accordion-item auto-faq-item mb-3 border-0">
-                    <h2 class="accordion-header" id="fcpHeading7">
+                    <h3 class="accordion-header" id="fcpHeading7">
                         <button class="accordion-button collapsed auto-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#fcpCollapse7" aria-expanded="false" aria-controls="fcpCollapse7">
                             <span>Is FreeScan Combo+ Wireless truly wireless?</span>
                         </button>
-                    </h2>
+                    </h3>
                     <div id="fcpCollapse7" class="accordion-collapse collapse" aria-labelledby="fcpHeading7" data-bs-parent="#fcpFaqAccordion">
                         <div class="accordion-body auto-faq-body">
                             <p class="mb-0">Yes. The scanner supports wireless connectivity using Wi-Fi 7. It can also operate in wired mode when required.</p>

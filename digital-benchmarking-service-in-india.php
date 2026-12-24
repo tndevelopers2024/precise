@@ -152,7 +152,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="container">
                         <div class="row tear-features">
                             <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">Vehicle & scanner setup</h1>
+                                <h2 class="text-white text-uppercase">Vehicle & scanner setup</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -171,7 +171,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             </div>
                             
                             <!--<div class="col-6 zoom-out no-left-padding">-->
-                            <!--    <h1 class="text-white text-uppercase">Vehicle & scanner setup</h1>-->
+                            <!--    <h2 class="text-white text-uppercase">Vehicle & scanner setup</h2>-->
                             <!--    <ul class="tear-kf-list">-->
                             <!--        <li>Vehicle is ensured with all recommended fluids, tyre pressure at proper level & proper fixation of parts</li>-->
                             <!--        <li>Gom tritop is used for photogrammetry to make global points for scanning to reduce error and increase more accuracy.</li>-->
@@ -187,7 +187,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                         <div class="row tear-features">
                               <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">Deformation Analysis</h1>
+                                <h2 class="text-white text-uppercase">Deformation Analysis</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -209,7 +209,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!--    </div>-->
                             <!--</div>-->
                             <!--<div class="col-6 zoom-out">-->
-                            <!--    <h1 class="text-white text-uppercase">Deformation Analysis</h1>-->
+                            <!--    <h2 class="text-white text-uppercase">Deformation Analysis</h2>-->
                             <!--    <ul class="tear-kf-list">-->
                             <!--        <li>Scanning the weights details of GVWR, curb, curb +1 for value engineering.</li>-->
 
@@ -219,7 +219,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <div class="row tear-features">
                              <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">3D Optical</h1>
+                                <h2 class="text-white text-uppercase">3D Optical</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -233,7 +233,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             </div>
                             
                             <!--<div class="col-6 zoom-out no-left-padding">-->
-                            <!--    <h1 class="text-white text-uppercase">3D Optical</h1>-->
+                            <!--    <h2 class="text-white text-uppercase">3D Optical</h2>-->
                             <!--    <ul class="tear-kf-list">-->
                             <!--        <li>Global scan: (Vehicle Exterior, interior, underbody, wheels, engine compartment, trunk compartment)</li>-->
 
@@ -247,7 +247,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <div class="row tear-features">
                              <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">Additional scans</h1>
+                                <h2 class="text-white text-uppercase">Additional scans</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -269,7 +269,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!--    </div>-->
                             <!--</div>-->
                             <!--<div class="col-6 zoom-out no-left-padding">-->
-                            <!--    <h1 class="text-white text-uppercase">Additional scans</h1>-->
+                            <!--    <h2 class="text-white text-uppercase">Additional scans</h2>-->
                             <!--    <ul class="tear-kf-list">-->
                             <!--        <li>(Doors positions, orvm positions, wiper sweep area, black ceramics & dotted area, Seat tracking, seat positions, gear positions, steering positions, handbrake positions, glove box opened)</li>-->
                             <!--    </ul>-->
@@ -279,7 +279,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div class="row tear-features">
                             
                               <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">Ergonomics study</h1>
+                                <h2 class="text-white text-uppercase">Ergonomics study</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -301,7 +301,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             
 
                             <!--<div class="col-6 zoom-out no-left-padding">-->
-                            <!--    <h1 class="text-white text-uppercase">Ergonomics study</h1>-->
+                            <!--    <h2 class="text-white text-uppercase">Ergonomics study</h2>-->
                             <!--    <ul class="tear-kf-list">-->
                             <!--        <li>Manikin is scanned according to SAE standards for ergonomics study and interior measurements.</li>-->
 

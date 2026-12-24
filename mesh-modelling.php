@@ -914,11 +914,11 @@ ini_set('max_execution_time', '-1');
 
                             <!-- FAQ 1 -->
                             <div class="accordion-item stm-faq-item">
-                                <h2 class="accordion-header" id="faqHeading1">
+                                <h3 class="accordion-header" id="faqHeading1">
                                     <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
                                         What is the difference between a point cloud and a mesh model?
                                     </button>
-                                </h2>
+                                </h3>
                                 <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#stmFaqAccordionLeft">
                                     <div class="accordion-body stm-faq-body">
                                         A point cloud consists of individual measured points, while a mesh model connects those points into surfaces that can be visualized, edited, printed, or engineered.
@@ -928,11 +928,11 @@ ini_set('max_execution_time', '-1');
 
                             <!-- FAQ 2 -->
                             <div class="accordion-item stm-faq-item">
-                                <h2 class="accordion-header" id="faqHeading2">
+                                <h3 class="accordion-header" id="faqHeading2">
                                     <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
                                         Can LiDAR scan data be used for 3D printing?
                                     </button>
-                                </h2>
+                                </h3>
                                 <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#stmFaqAccordionLeft">
                                     <div class="accordion-body stm-faq-body">
                                         Not directly. The point cloud must first be converted into a mesh model and optimized for additive manufacturing.
@@ -942,11 +942,11 @@ ini_set('max_execution_time', '-1');
 
                             <!-- FAQ 3 -->
                             <div class="accordion-item stm-faq-item">
-                                <h2 class="accordion-header" id="faqHeading3">
+                                <h3 class="accordion-header" id="faqHeading3">
                                     <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
                                         Can mesh models contain color information?
                                     </button>
-                                </h2>
+                                </h3>
                                 <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#stmFaqAccordionLeft">
                                     <div class="accordion-body stm-faq-body">
                                         Yes. Textured mesh models can preserve RGB color information captured during scanning.
@@ -956,11 +956,11 @@ ini_set('max_execution_time', '-1');
 
                             <!-- FAQ 4 -->
                             <div class="accordion-item stm-faq-item">
-                                <h2 class="accordion-header" id="faqHeading4">
+                                <h3 class="accordion-header" id="faqHeading4">
                                     <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
                                         What software is used to convert point clouds into mesh models?
                                     </button>
-                                </h2>
+                                </h3>
                                 <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#stmFaqAccordionLeft">
                                     <div class="accordion-body stm-faq-body">
                                         Professional software such as Geomagic Wrap is commonly used for scan processing, mesh generation, optimization, and NURBS creation.
@@ -977,11 +977,11 @@ ini_set('max_execution_time', '-1');
 
                             <!-- FAQ 5 -->
                             <div class="accordion-item stm-faq-item">
-                                <h2 class="accordion-header" id="faqHeading5">
+                                <h3 class="accordion-header" id="faqHeading5">
                                     <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
                                         Can mesh models be converted into CAD models?
                                     </button>
-                                </h2>
+                                </h3>
                                 <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#stmFaqAccordionRight">
                                     <div class="accordion-body stm-faq-body">
                                         Yes. Mesh models can be reconstructed into NURBS surfaces and CAD geometry suitable for engineering applications.
@@ -991,11 +991,11 @@ ini_set('max_execution_time', '-1');
 
                             <!-- FAQ 6 -->
                             <div class="accordion-item stm-faq-item">
-                                <h2 class="accordion-header" id="faqHeading6">
+                                <h3 class="accordion-header" id="faqHeading6">
                                     <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse6" aria-expanded="false" aria-controls="faqCollapse6">
                                         What file formats are commonly used?
                                     </button>
-                                </h2>
+                                </h3>
                                 <div id="faqCollapse6" class="accordion-collapse collapse" aria-labelledby="faqHeading6" data-bs-parent="#stmFaqAccordionRight">
                                     <div class="accordion-body stm-faq-body">
                                         Common formats include STL, OBJ, PLY, FBX, STEP, and IGES.
@@ -1005,11 +1005,11 @@ ini_set('max_execution_time', '-1');
 
                             <!-- FAQ 7 -->
                             <div class="accordion-item stm-faq-item">
-                                <h2 class="accordion-header" id="faqHeading7">
+                                <h3 class="accordion-header" id="faqHeading7">
                                     <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
                                         How accurate are mesh models generated from scans?
                                     </button>
-                                </h2>
+                                </h3>
                                 <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7" data-bs-parent="#stmFaqAccordionRight">
                                     <div class="accordion-body stm-faq-body">
                                         Accuracy depends on scanner accuracy, scan quality, point density, and processing methodology.
@@ -1019,11 +1019,11 @@ ini_set('max_execution_time', '-1');
 
                             <!-- FAQ 8 -->
                             <div class="accordion-item stm-faq-item">
-                                <h2 class="accordion-header" id="faqHeading8">
+                                <h3 class="accordion-header" id="faqHeading8">
                                     <button class="accordion-button collapsed stm-faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse8" aria-expanded="false" aria-controls="faqCollapse8">
                                         Do I need expensive hardware to process scan data?
                                     </button>
-                                </h2>
+                                </h3>
                                 <div id="faqCollapse8" class="accordion-collapse collapse" aria-labelledby="faqHeading8" data-bs-parent="#stmFaqAccordionRight">
                                     <div class="accordion-body stm-faq-body">
                                         Not always. Organizations can either build in-house capabilities or outsource scan-to-mesh workflows depending on project requirements.

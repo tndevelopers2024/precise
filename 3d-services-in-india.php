@@ -153,6 +153,62 @@
     </script>
 
   <link rel="stylesheet" href="assets/css/metrology-grade-3d-scanners.css" />
+  <style>
+    #FAQ h3.accordion-header {
+      font-size: inherit;
+      font-weight: inherit;
+      line-height: 1.3;
+      margin: 0;
+    }
+    #FAQ .accordion-button {
+      display: flex;
+      align-items: center;
+      padding: 18px 24px 18px 54px;
+      line-height: 1.35;
+      font-size: 20px !important;
+      font-weight: 700;
+    }
+    #FAQ .accordion-button span {
+      margin-left: 0;
+    }
+    #FAQ .accordion-button::after,
+    #FAQ .accordion-button:not(.collapsed)::after {
+      left: 20px;
+      top: 50%;
+      transform: translateY(-52%);
+      margin: 0;
+      width: 20px;
+      height: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      line-height: 1;
+    }
+    #FAQ .accordion-body {
+      padding: 0 24px 20px 54px;
+    }
+    #FAQ .accordion-body p {
+      margin-bottom: 0;
+    }
+    @media (max-width: 991px) {
+      #FAQ h3.accordion-header {
+        font-size: inherit !important;
+      }
+      #FAQ .accordion-button {
+        padding: 15px 18px 15px 46px;
+        font-size: 16px !important;
+      }
+      #FAQ .accordion-button::after,
+      #FAQ .accordion-button:not(.collapsed)::after {
+        left: 16px;
+        font-size: 24px;
+      }
+      #FAQ .accordion-body {
+        padding: 0 18px 16px 46px;
+      }
+    }
+  </style>
 </head>
 
 <body class="pre-bg-black">
@@ -253,12 +309,12 @@
         <div class="accordion" id="accordionExample">
           <!-- 1 -->
           <div class="accordion-item">
-            <h2 class="accordion-header" id="headingOne">
+            <h3 class="accordion-header" id="headingOne">
               <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
                 aria-expanded="true" aria-controls="collapseOne">
                 <span>What is a custom 3D printing service online?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -269,12 +325,12 @@
           </div>
           <!-- 2 -->
           <div class="accordion-item">
-            <h2 class="accordion-header" id="headingTwo">
+            <h3 class="accordion-header" id="headingTwo">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
                 <span>What is an FDM 3D printing service in India?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -285,12 +341,12 @@
           </div>
           <!-- 3 -->
           <div class="accordion-item">
-            <h2 class="accordion-header" id="headingThree">
+            <h3 class="accordion-header" id="headingThree">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
                 <span>What are 3D scanning services in India used for?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -302,12 +358,12 @@
           </div>
           <!-- 4 -->
           <div class="accordion-item">
-            <h2 class="accordion-header" id="headingFour">
+            <h3 class="accordion-header" id="headingFour">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
                 <span>How can I get 3D printing services in India?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">

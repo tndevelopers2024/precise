@@ -154,7 +154,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div class="row tear-features">
                             
                              <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">Comparative & Feature Analysis</h1>
+                                <h2 class="text-white text-uppercase">Comparative & Feature Analysis</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -169,7 +169,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             
                             
                             <!--<div class="col-6 zoom-out no-left-padding">-->
-                            <!--    <h1 class="text-white text-uppercase">Comparative & Feature Analysis</h1>-->
+                            <!--    <h2 class="text-white text-uppercase">Comparative & Feature Analysis</h2>-->
                             <!--    <ul class="tear-kf-list">-->
                             <!--        <li>Detailed comparison analysis of two or more vehicles with Engine power, suspension type, gearbox model, safety features, consumables, no of assemblies, total no of parts, materials usages percentage, weight comparison, etc</li>-->
                             <!--    </ul>-->
@@ -183,7 +183,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                         <div class="row tear-features">
                             <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">Data Analytics</h1>
+                                <h2 class="text-white text-uppercase">Data Analytics</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -203,7 +203,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!--    </div>-->
                             <!--</div>-->
                             <!--<div class="col-6 zoom-out no-left-padding">-->
-                            <!--    <h1 class="text-white text-uppercase">Data Analytics</h1>-->
+                            <!--    <h2 class="text-white text-uppercase">Data Analytics</h2>-->
                             <!--    <ul class="tear-kf-list">-->
                             <!--        <li>Detailed analysis of vehicle body structure, built type, gear ratio, engine power details, suspension details, safety features, cooling system, consumables usage, individual assembly system weight details, Biw structure details.</li>-->
 
@@ -212,7 +212,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <div class="row tear-features">
                              <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">Chemical Compositions</h1>
+                                <h2 class="text-white text-uppercase">Chemical Compositions</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -227,7 +227,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             
                             
                             <!--<div class="col-6 zoom-out no-left-padding">-->
-                            <!--    <h1 class="text-white text-uppercase">Chemical Compositions</h1>-->
+                            <!--    <h2 class="text-white text-uppercase">Chemical Compositions</h2>-->
                             <!--    <ul class="tear-kf-list">-->
                             <!--        <li>Chemical analysis of metals can identify and quantify the elemental composition of the material and help support your quality control process and material cost analytics.</li>-->
 
@@ -243,7 +243,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div class="row tear-features">
                             
                              <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">Idea generation</h1>
+                                <h2 class="text-white text-uppercase">Idea generation</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -263,7 +263,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!--    </div>-->
                             <!--</div>-->
                             <!--<div class="col-6 zoom-out no-left-padding">-->
-                            <!--    <h1 class="text-white text-uppercase">Idea generation </h1>-->
+                            <!--    <h2 class="text-white text-uppercase">Idea generation </h2>-->
                             <!--    <ul class="tear-kf-list">-->
                             <!--        <li>Based on the comparative & feature analysis and data analytics report will be generated on cost saving ideas in manufacturing process, material usage, design optimization and product development</li>-->
 
@@ -273,7 +273,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <!-- <div class="row tear-features">
                             <div class="col-6 zoom-out no-left-padding">
-                                <h1 class="text-white text-uppercase">Connector details of the control units</h1>
+                                <h2 class="text-white text-uppercase">Connector details of the control units</h2>
                                 <ul class="tear-kf-list">
                                     <li>Details of pin count in pcb, pin type and its material, connector type, cable type, pin count (flexible flat cable), connector material, insulator used in connector.</li>
 

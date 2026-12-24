@@ -23,14 +23,16 @@ h1,h2,h3,h4,h5,h6,p,b,span,strong{
     margin-bottom: 5px;
     color: #fff;
 }
-.hero-section h1 {
+.hero-section h1,
+.hero-section h2.hero-h1-match {
     font-size: 48px;
     font-weight: 700;
     margin-bottom: 15px;
     color: #fff;
     line-height: 1.2;
 }
-.hero-section h1 span {
+.hero-section h1 span,
+.hero-section h2.hero-h1-match span {
     color: #ff7b00; /* Orange color from the design */
 }
 .hero-section p.subtext {
@@ -91,7 +93,8 @@ h1,h2,h3,h4,h5,h6,p,b,span,strong{
 
 /* Responsive adjustments */
 @media (max-width: 768px) {
-    .hero-section h1 {
+    .hero-section h1,
+    .hero-section h2.hero-h1-match {
         font-size: 36px;
     }
     .hero-section h2 {

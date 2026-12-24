@@ -4,7 +4,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>3D Scanner Capex Investment in 2026 | Precise3DM</title>
+    <title>3D Scanner CAPEX Investment & ROI Guide 2027</title>
+    <meta name="title" content="3D Scanner CAPEX Investment & ROI Guide 2027"/>
+    <meta name="description" content="Explore industrial 3D scanner investment, pricing, ROI, CAPEX planning and total cost of ownership to make informed purchasing decisions with Precise3DM"/>
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.precise3dm.com/3d-scanner-for-capex-investment.php" />
+    <meta property="og:title" content="3D Scanner CAPEX Investment & ROI Guide 2027" />
+    <meta property="og:description" content="Explore industrial 3D scanner investment, pricing, ROI, CAPEX planning and total cost of ownership to make informed purchasing decisions with Precise3DM" />
+    <meta property="og:image" content="https://www.precise3dm.com/assets/images/3d-scanner-capex-invesment/capex-invesment-right-hero-img.png" />
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.precise3dm.com/3d-scanner-for-capex-investment.php" />
+    <meta property="twitter:title" content="3D Scanner CAPEX Investment & ROI Guide 2027" />
+    <meta property="twitter:description" content="Explore industrial 3D scanner investment, pricing, ROI, CAPEX planning and total cost of ownership to make informed purchasing decisions with Precise3DM" />
+    <meta property="twitter:image" content="https://www.precise3dm.com/assets/images/3d-scanner-capex-invesment/capex-invesment-right-hero-img.png"/>
+
+    <link rel="canonical" href="https://www.precise3dm.com/3d-scanner-for-capex-investment.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
     <!--bootstrap css-->
     <link rel="stylesheet" href="assets/css/bootstrap.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">

@@ -22,7 +22,9 @@
     <link rel="stylesheet" href="assets/css/automotive-benchmarking-scan-to-cad.css?v=25">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-01.png">
 
-    <title>BIW scan to CAD service in india</title>
+    <title>BIW scan to CAD service in india</title>
+    <link rel="canonical" href="https://www.precise3dm.com/biw-scan-to-cad-service-in-india.php">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1" />
 	<!-- Global site tag (gtag.js) - Google Analytics -->
 		<script async src="https://www.googletagmanager.com/gtag/js?id=UA-96527116-1"></script>
 		<script>

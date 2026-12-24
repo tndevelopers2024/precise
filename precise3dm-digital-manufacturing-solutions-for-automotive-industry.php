@@ -1187,11 +1187,11 @@ $meta_description =
                <div class="accordion" id="accordionExample">
                   <!-- 1 -->
                   <div class="accordion-item auto-faq-item mb-3 border-0">
-                     <h2 class="accordion-header" id="headingOne">
+                     <h3 class="accordion-header" id="headingOne">
                         <button class="accordion-button collapsed auto-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
                            <span>What is the cost of handheld colour 3D scanning services?</span>
                         </button>
-                     </h2>
+                     </h3>
                      <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
                         <div class="accordion-body auto-faq-body">
                            <p>Please contact our sales team for a detailed quotation based on your specific component and requirements.</p>
@@ -1200,11 +1200,11 @@ $meta_description =
                   </div>
                   <!-- 2 -->
                   <div class="accordion-item auto-faq-item mb-3 border-0">
-                     <h2 class="accordion-header" id="headingTwo">
+                     <h3 class="accordion-header" id="headingTwo">
                         <button class="accordion-button auto-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="true" aria-controls="collapseTwo">
                            <span>What is colour 3D Scanning, and how does it differ from industrial 3D Scanning?</span>
                         </button>
-                     </h2>
+                     </h3>
                      <div id="collapseTwo" class="accordion-collapse collapse show" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
                         <div class="accordion-body auto-faq-body">
                            <p>Colour 3D scanning captures both the geometry and the colour/texture of the object, while industrial 3D Scanning only captures the shape.</p>
@@ -1213,11 +1213,11 @@ $meta_description =
                   </div>
                   <!-- 3 -->
                   <div class="accordion-item auto-faq-item mb-3 border-0">
-                     <h2 class="accordion-header" id="headingThree">
+                     <h3 class="accordion-header" id="headingThree">
                         <button class="accordion-button collapsed auto-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
                            <span>How long does it take when you do a 3D Scan with colour?</span>
                         </button>
-                     </h2>
+                     </h3>
                      <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
                         <div class="accordion-body auto-faq-body">
                            <p>The time required depends on the size and complexity of the object. Handheld colour scanning is generally fast and efficient.</p>
@@ -1226,11 +1226,11 @@ $meta_description =
                   </div>
                   <!-- 4 -->
                   <div class="accordion-item auto-faq-item mb-3 border-0">
-                     <h2 class="accordion-header" id="headingFour">
+                     <h3 class="accordion-header" id="headingFour">
                         <button class="accordion-button collapsed auto-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
                            <span>Who benefits from Precise3DM's Handheld Color 3D Scanning Services?</span>
                         </button>
-                     </h2>
+                     </h3>
                      <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExample">
                         <div class="accordion-body auto-faq-body">
                            <p>Industries such as automotive, aerospace, heritage preservation, reverse engineering, and entertainment benefit from high-quality colour 3D scanning.</p>
@@ -1239,11 +1239,11 @@ $meta_description =
                   </div>
                   <!-- 5 -->
                   <div class="accordion-item auto-faq-item mb-3 border-0">
-                     <h2 class="accordion-header" id="headingFive">
+                     <h3 class="accordion-header" id="headingFive">
                         <button class="accordion-button collapsed auto-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
                            <span>Is your Colour 3D scanning service available for outdoor or indoor objects?</span>
                         </button>
-                     </h2>
+                     </h3>
                      <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExample">
                         <div class="accordion-body auto-faq-body">
                            <p>Yes, our portable scanning systems allow us to perform accurate colour 3D scanning both indoors and outdoors.</p>

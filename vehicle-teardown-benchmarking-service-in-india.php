@@ -153,7 +153,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="container">
                         <div class="row tear-features">
                             <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">VEHICLE ASPECTS</h1>
+                                <h2 class="text-white text-uppercase">VEHICLE ASPECTS</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -175,7 +175,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                         <div class="row tear-features">
                             <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">Weight Analysis</h1>
+                                <h2 class="text-white text-uppercase">Weight Analysis</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -197,7 +197,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <div class="row tear-features">
                             <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">Teardown Process</h1>
+                                <h2 class="text-white text-uppercase">Teardown Process</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -221,7 +221,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <div class="row tear-features">
                             <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">Teardown Levels</h1>
+                                <h2 class="text-white text-uppercase">Teardown Levels</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">
@@ -242,7 +242,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <div class="row tear-features">
                             <div class="col-12 ">
-                                <h1 class="text-white text-uppercase">Data Mapping</h1>
+                                <h2 class="text-white text-uppercase">Data Mapping</h2>
                             </div>
                             <div class="col-md-4">
                                 <div class="tear-kf-img">

@@ -234,7 +234,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <!-- Buttons -->
                     <div class="hero-buttons mb-4">
-                        <a href="3d-printing-service-request.php" class="btn-hero-orange me-3 mb-2">Get Quote</a>
+                        <a href="scanning-solution-form.php" class="btn-hero-orange me-3 mb-2">Get Quote</a>
                         <a href="contact-us.php" class="btn-hero-orange mb-2">Talk to Experts</a>
                     </div>
 

@@ -1696,8 +1696,11 @@ headeer top
                                 </ul>
                               </li>
                               <li class="dropdown-submenu">
-                                <a class="dropdown-item text-left py-2"
-                                  href="automated-3d-scanning-inspection-solutions-for-smart-manufacturing.php">RobotScan</a>
+                                <a class="dropdown-item dropdown-toggle text-left py-2" href="#">RobotScan</a>
+                                <ul class="dropdown-menu">
+                                  <li><a class="dropdown-item text-left py-2"
+                                      href="automated-3d-scanning-inspection-solutions-for-smart-manufacturing.php">Automated 3D Inspection</a></li>
+                                </ul>
                               </li>
                             </ul>
                           </li>
@@ -2503,9 +2506,19 @@ headeer top
                     </li>
                     <li class="nav-item">
                       <div class="mob-down-list sub-down-list">
-                        <a class="nav-link"
-                          href="automated-3d-scanning-inspection-solutions-for-smart-manufacturing.php">RobotScan</a>
+                        <a class="nav-link" href="#">RobotScan</a>
+                        <div class="down-icon">
+                          <i class="fa-solid fa-sort-down"></i>
+                        </div>
                       </div>
+                      <ul class="sub-menu">
+                        <li class="nav-item">
+                          <div class="mob-down-list sub-down-list">
+                            <a class="nav-link"
+                              href="automated-3d-scanning-inspection-solutions-for-smart-manufacturing.php">Automated 3D Inspection</a>
+                          </div>
+                        </li>
+                      </ul>
                     </li>
                   </ul>
                 </li>

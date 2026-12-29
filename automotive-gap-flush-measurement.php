@@ -591,7 +591,7 @@
                     <div class="faq-col">
                         <div class="faq-card">
                             <div class="faq-card-header">
-                                <h4><span class="faq-icon">+</span> What is Gap &amp; Flush Measurement?</h4>
+                                <h3><span class="faq-icon">+</span> What is Gap &amp; Flush Measurement?</h3>
                             </div>
                             <div class="faq-card-body" style="display: none;">
                                 <p>It is the process of inspecting the alignment (flush) and distance (gap) between two adjacent surfaces for automotive components.</p>
@@ -600,7 +600,7 @@
 
                         <div class="faq-card">
                             <div class="faq-card-header">
-                                <h4><span class="faq-icon">+</span> Why is Gap &amp; Flush important in vehicle manufacturing?</h4>
+                                <h3><span class="faq-icon">+</span> Why is Gap &amp; Flush important in vehicle manufacturing?</h3>
                             </div>
                             <div class="faq-card-body" style="display: none;">
                                 <p>Proper gap and flush ensure aerodynamic efficiency, prevent water leaks, reduce wind noise, and provide a premium quality appearance.</p>
@@ -609,7 +609,7 @@
 
                         <div class="faq-card">
                             <div class="faq-card-header">
-                                <h4><span class="faq-icon">+</span> Which scanner is best for automotive gap inspection?</h4>
+                                <h3><span class="faq-icon">+</span> Which scanner is best for automotive gap inspection?</h3>
                             </div>
                             <div class="faq-card-body" style="display: none;">
                                 <p>Handheld metrology-grade laser scanners are consistently rated as the fastest and most accurate configuration for this application.</p>
@@ -618,7 +618,7 @@
 
                         <div class="faq-card">
                             <div class="faq-card-header">
-                                <h4><span class="faq-icon">+</span> Can the software compare against CAD models?</h4>
+                                <h3><span class="faq-icon">+</span> Can the software compare against CAD models?</h3>
                             </div>
                             <div class="faq-card-body" style="display: none;">
                                 <p>Yes, our software seamlessly aligns scan data to nominal CAD to calculate deviations across all critical dimensions.</p>
@@ -627,7 +627,7 @@
                         
                         <div class="faq-card">
                             <div class="faq-card-header">
-                                <h4><span class="faq-icon">+</span> Can you inspect complete vehicles?</h4>
+                                <h3><span class="faq-icon">+</span> Can you inspect complete vehicles?</h3>
                             </div>
                             <div class="faq-card-body" style="display: none;">
                                 <p>Yes, we can perform comprehensive whole-car inspections including body panels, interiors, doors, and complex geometric assemblies.</p>
@@ -639,7 +639,7 @@
                     <div class="faq-col">
                         <div class="faq-card">
                             <div class="faq-card-header">
-                                <h4><span class="faq-icon">+</span> Can measurements be exported to Excel?</h4>
+                                <h3><span class="faq-icon">+</span> Can measurements be exported to Excel?</h3>
                             </div>
                             <div class="faq-card-body" style="display: none;">
                                 <p>Absolutely. Formatted measurement values can easily be exported to Excel, CSV, and secure server databases.</p>
@@ -648,7 +648,7 @@
 
                         <div class="faq-card">
                             <div class="faq-card-header">
-                                <h4><span class="faq-icon">+</span> Do you provide onsite inspection services?</h4>
+                                <h3><span class="faq-icon">+</span> Do you provide onsite inspection services?</h3>
                             </div>
                             <div class="faq-card-body" style="display: none;">
                                 <p>Yes, our application engineers travel globally to deliver onsite measurements directly across your active production floors.</p>
@@ -657,7 +657,7 @@
 
                         <div class="faq-card">
                             <div class="faq-card-header">
-                                <h4><span class="faq-icon">+</span> Can we buy both scanner and software?</h4>
+                                <h3><span class="faq-icon">+</span> Can we buy both scanner and software?</h3>
                             </div>
                             <div class="faq-card-body" style="display: none;">
                                 <p>Yes, we offer CAPEX complete bundles allowing you to establish an entirely localized inspection process.</p>
@@ -666,7 +666,7 @@
 
                         <div class="faq-card">
                             <div class="faq-card-header">
-                                <h4><span class="faq-icon">+</span> Can the system generate automated reports?</h4>
+                                <h3><span class="faq-icon">+</span> Can the system generate automated reports?</h3>
                             </div>
                             <div class="faq-card-body" style="display: none;">
                                 <p>Once a routine is established, automated batch reporting outputs consistent standard PDF analytics rapidly.</p>
@@ -675,7 +675,7 @@
 
                         <div class="faq-card">
                             <div class="faq-card-header">
-                                <h4><span class="faq-icon">+</span> What file formats do you deliver?</h4>
+                                <h3><span class="faq-icon">+</span> What file formats do you deliver?</h3>
                             </div>
                             <div class="faq-card-body" style="display: none;">
                                 <p>We provide full resolution STL meshes, PLY point clouds, and rich PDF, PPT, and CSV inspection logs.</p>

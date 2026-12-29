@@ -466,12 +466,12 @@ if (isset($_POST['buy_now'])) {
       <div id="style-3" class="row mt-4">
         <div class="accordion" id="accordionExample">
           <div class="accordion-item">
-            <h2 class="accordion-header" id="headingOne">
+            <h3 class="accordion-header" id="headingOne">
               <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
                 aria-expanded="true" aria-controls="collapseOne">
                 <span>What is the Einstar Vega 3D Scanner, and what makes it different from other 3D scanners?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -480,12 +480,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="headingTwo">
+            <h3 class="accordion-header" id="headingTwo">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
                 <span>How easy is it to operate for a first-time user?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -494,12 +494,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="headingThree">
+            <h3 class="accordion-header" id="headingThree">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
                 <span>Does the Einstar Vega come with scanning software?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -508,12 +508,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="headingFour">
+            <h3 class="accordion-header" id="headingFour">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
                 <span>What is included in the box when I buy the Einstar Vega online?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -522,12 +522,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="heading5">
+            <h3 class="accordion-header" id="heading5">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
                 <span>Does it come with a warranty and local support in India?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="heading5"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -536,12 +536,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="heading6">
+            <h3 class="accordion-header" id="heading6">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
                 <span>Can I get a live demo before buying the Einstar Vega?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapse6" class="accordion-collapse collapse" aria-labelledby="heading6"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -550,12 +550,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="heading7">
+            <h3 class="accordion-header" id="heading7">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
                 <span>How do I place an order and make the payment?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapse7" class="accordion-collapse collapse" aria-labelledby="heading7"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -564,12 +564,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="heading8">
+            <h3 class="accordion-header" id="heading8">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapse8" aria-expanded="false" aria-controls="collapse8">
                 <span>What is the delivery time once I purchase the scanner online?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapse8" class="accordion-collapse collapse" aria-labelledby="heading8"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -578,12 +578,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="heading9">
+            <h3 class="accordion-header" id="heading9">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapse9" aria-expanded="false" aria-controls="collapse9">
                 <span>Do you provide training on how to use the Einstar Vega?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapse9" class="accordion-collapse collapse" aria-labelledby="heading9"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -592,12 +592,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="heading10">
+            <h3 class="accordion-header" id="heading10">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapse10" aria-expanded="false" aria-controls="collapse10">
                 <span>What if I face issues after purchase?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapse10" class="accordion-collapse collapse" aria-labelledby="heading10"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -606,12 +606,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="heading11">
+            <h3 class="accordion-header" id="heading11">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapse11" aria-expanded="false" aria-controls="collapse11">
                 <span>Can I integrate the scan data with my CAD software?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapse11" class="accordion-collapse collapse" aria-labelledby="heading11"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -620,12 +620,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="heading12">
+            <h3 class="accordion-header" id="heading12">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapse12" aria-expanded="false" aria-controls="collapse12">
                 <span>Why should I buy the Einstar Vega from Precise3DM and not from another seller?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapse12" class="accordion-collapse collapse" aria-labelledby="heading12"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -634,12 +634,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="heading13">
+            <h3 class="accordion-header" id="heading13">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapse13" aria-expanded="false" aria-controls="collapse13">
                 <span>Do you offer EMI or financing options?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapse13" class="accordion-collapse collapse" aria-labelledby="heading13"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -648,12 +648,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="heading14">
+            <h3 class="accordion-header" id="heading14">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapse14" aria-expanded="false" aria-controls="collapse14">
                 <span>Can the Einstar Vega scan shiny or dark surfaces without special treatment?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapse14" class="accordion-collapse collapse" aria-labelledby="heading14"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">
@@ -662,12 +662,12 @@ if (isset($_POST['buy_now'])) {
             </div>
           </div>
           <div class="accordion-item">
-            <h2 class="accordion-header" id="heading15">
+            <h3 class="accordion-header" id="heading15">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#collapse15" aria-expanded="false" aria-controls="collapse15">
                 <span>Is the Einstar Vega portable? Can I carry it to client sites?</span>
               </button>
-            </h2>
+            </h3>
             <div id="collapse15" class="accordion-collapse collapse" aria-labelledby="heading15"
               data-bs-parent="#accordionExample">
               <div class="accordion-body">

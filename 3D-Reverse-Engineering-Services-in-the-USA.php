@@ -870,7 +870,7 @@ Expert 3D Specialists for Your Project Needs
     </style>
     <section id="faq" class="faq pre-bg-white section-padding" style="background-color:#ffffff !important">
          <div class="container">
-         <h2 class="main-heads">>Frequently Asked Questions</h2>
+         <h2 class="main-heads">Frequently Asked Questions</h2>
        <hr class="main-line" />
             <div class="row faqrow my-5">
                 <div class="col-12 faq-content-business">
@@ -878,7 +878,7 @@ Expert 3D Specialists for Your Project Needs
                    <div class="col-md-12 text-left px-lg-0">
                   </div>
                <div class="col-md-12 text-left px-lg-0 faqsectionforscroll ">
-                  <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample" aria-expanded="false" aria-controls="collapseExample">What is 3D Reverse engineering?</h5>
+                  <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample" aria-expanded="false" aria-controls="collapseExample">What is 3D Reverse engineering?</h3>
                    <div class="left-border">
                      <p class="collapse text" id="collapseExample" >
                      3D reverse engineering is the process of creating a 3D digital model of an existing physical
@@ -889,8 +889,8 @@ Expert 3D Specialists for Your Project Needs
                   </div>
                   <div class="col-md-12 text-left px-lg-0">
                   </div>
-                  <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample1" aria-expanded="false" aria-controls="collapseExample">
-                  What types of objects can be Reverse-engineered?</h5>
+                  <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample1" aria-expanded="false" aria-controls="collapseExample">
+                  What types of objects can be Reverse-engineered?</h3>
                   <div class="left-border">
                      <p class="collapse text" id="collapseExample1" >
                      Precise3DM can reverse engineer a wide range of objects,
@@ -899,8 +899,8 @@ Expert 3D Specialists for Your Project Needs
                   </div>
                   <div class="col-md-12 text-left px-lg-0">
                   </div>
-                  <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample3" aria-expanded="false" aria-controls="collapseExample">
-                  What is the process for Precise3DM's 3D reverse engineering service?</h5>
+                  <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample3" aria-expanded="false" aria-controls="collapseExample">
+                  What is the process for Precise3DM's 3D reverse engineering service?</h3>
                   <div class="left-border">
                      <p class="collapse text" id="collapseExample3" >
                      Precise3DM's 3D reverse engineering service typically involves the following steps:
@@ -912,8 +912,8 @@ Exporting the 3D model in the desired file format to use in a down stream.</p>
                   </div>
                   <div class="col-md-12 text-left px-lg-0">
                   </div>
-                  <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample4" aria-expanded="false" aria-controls="collapseExample">
-                  What types of 3D file formats can Precise3DM deliver?</h5>
+                  <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample4" aria-expanded="false" aria-controls="collapseExample">
+                  What types of 3D file formats can Precise3DM deliver?</h3>
                   <div class="left-border">
                      <p class="collapse text" id="collapseExample4" >
                       Precise3DM can deliver a variety of 3D file formats, including STL,
@@ -922,7 +922,7 @@ Exporting the 3D model in the desired file format to use in a down stream.</p>
                   </div>
                   <div class="col-md-12 text-left px-lg-0">
                   </div>
-                  <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample5" aria-expanded="false" aria-controls="collapseExample">How long does it take to complete a 3D reverse engineering project with Precise3DM?</h5>
+                  <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample5" aria-expanded="false" aria-controls="collapseExample">How long does it take to complete a 3D reverse engineering project with Precise3DM?</h3>
                   <div class="left-border">
                      <p class="collapse text" id="collapseExample5" >
                      The time it takes to complete a 3D reverse engineering project
@@ -931,8 +931,8 @@ Exporting the 3D model in the desired file format to use in a down stream.</p>
                      of detail. A rough estimate of the time required can be provided after evaluating the specifics of the project.</p>                  </div>
 <div class="col-md-12 text-left px-lg-0">
                   </div>
-                  <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample4" aria-expanded="false" aria-controls="collapseExample">
-                  What is the cost of Precise3DM's 3D reverse engineering service?       </h5>
+                  <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample4" aria-expanded="false" aria-controls="collapseExample">
+                  What is the cost of Precise3DM's 3D reverse engineering service?       </h3>
                   <div class="left-border">
                      <p class="collapse text" id="collapseExample4" >
                      The cost of Precise3DM's 3D reverse engineering service varies depending on the size 
@@ -942,8 +942,8 @@ Exporting the 3D model in the desired file format to use in a down stream.</p>
                   </div>
                   <div class="col-md-12 text-left px-lg-0">
                   </div>
-                  <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample4" aria-expanded="false" aria-controls="collapseExample">
-                  How accurate is the 3D model produced through reverse engineering?       </h5>
+                  <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample4" aria-expanded="false" aria-controls="collapseExample">
+                  How accurate is the 3D model produced through reverse engineering?       </h3>
                   <div class="left-border">
                      <p class="collapse text" id="collapseExample4" >
                      The accuracy of the 3D model produced through reverse

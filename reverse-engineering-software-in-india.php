@@ -870,8 +870,8 @@
                                 <div class="row ">
 
                                     <div class="col-md-11 text-left px-lg-0 ">
-                                        <h4 class="text-uppercase text-white mt-2 mb-4 mx-lg-0 mx-2">Frequently asked
-                                            questions </h4>
+                                        <h2 class="text-uppercase text-white mt-2 mb-4 mx-lg-0 mx-2" style=\"font-size: 1.5rem;\">Frequently asked
+                                            questions </h2>
                                     </div>
                                 </div>
 
@@ -879,7 +879,7 @@
 
                                     <div class="col-md-11 text-left px-lg-0 ">
 
-                                        <h5 class="pre-color">What is Geomagic?</h5>
+                                        <h3 class="pre-color">What is Geomagic?</h3>
                                         <div class="left-border">
                                             <p class="text-white">Geomagic is a brand and company name that was used to
                                                 develop 3d scanning reverse engineering software and 3D inspection
@@ -889,8 +889,8 @@
                                             </p>
                                         </div>
 
-                                        <h5 class="pre-color ">Which software is used for reverse engineering After 3D
-                                            scanning?</h5>
+                                        <h3 class="pre-color ">Which software is used for reverse engineering After 3D
+                                            scanning?</h3>
                                         <div class="left-border">
                                             <p class="text-white ">After scanning the object, they produce .STL files,
                                                 3D scan to Reverse Engineering software that was used to reverse
@@ -898,14 +898,14 @@
                                                 comprehensive scan to CAD modeling software. </p>
                                         </div>
 
-                                        <h5 class="pre-color "> Is a 3d scanner to CAD possible?</h5>
+                                        <h3 class="pre-color "> Is a 3d scanner to CAD possible?</h3>
                                         <div class="left-border">
                                             <p class="text-white "> ''3D'' and ''digital'' are the same word. They both
                                                 mean reverse engineering, from a scan or digital data to a CAD model. 
                                             </p>
                                         </div>
 
-                                        <h5 class="pre-color ">  What are the parametric file and NURBS file?</h5>
+                                        <h3 class="pre-color ">  What are the parametric file and NURBS file?</h3>
                                         <div class="left-border">
                                             <p class="text-white ">Parametric file and NURBS file are CAD models files.
                                                 A parametric file has prismatic features and NURBS files have patches. 

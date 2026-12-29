@@ -1463,7 +1463,7 @@ ini_set('max_execution_time', '-1');
             <div class="col-md-12 mt-5  down"></div>
             <div class="col-md-1"></div>
             <div class="col-md-10 pt-100px" id="faq">
-                <h3 class=" " style="color: #FFF2D4;">FREQUENTLY ASKED QUESTIONS</h3>
+                <h2 class=" " style="color: #FFF2D4;" style=\"font-size: 1.75rem; color: #FFF2D4;\">FREQUENTLY ASKED QUESTIONS</h2>
 
 
             </div>
@@ -1477,99 +1477,99 @@ ini_set('max_execution_time', '-1');
 
 
 
-                        <h5 class="pre-colorfs " style="color: #ff931e;">What is the technology behind Freescan
-                            UE7/UE11?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">What is the technology behind Freescan
+                            UE7/UE11?</h3>
                         <div class="left-border">
                             <p class="text-white ">FreeScan UE7/UE11 is a blue laser handheld metrology-based scanner
                                 that has high precision and stable repeatability. </p>
                         </div>
-                        <h5 class="pre-colorfs " style="color: #ff931e;">Why is a laser scanner preferred over a
-                            structured light scanner?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">Why is a laser scanner preferred over a
+                            structured light scanner?</h3>
                         <div class="left-border">
                             <p class="text-white ">A laser Handheld scanner is a shop floor 3D Scanner that can scan
                                 black and shiny surfaces in harsh environments, wherein the case of a structured light
                                 scanner it not possible and it also needs a lab setup.</p>
                         </div>
 
-                        <h5 class="pre-colorfs " style="color: #ff931e;">Why is a laser scanner preferred over a
-                            structured light scanner?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">Why is a laser scanner preferred over a
+                            structured light scanner?</h3>
                         <div class="left-border">
                             <p class="text-white ">A laser Handheld scanner is a shop floor 3D Scanner that can scan
                                 black and shiny surfaces in harsh environments, wherein the case of a structured light
                                 scanner it not possible and it also needs a lab setup.</p>
                         </div>
-                        <h5 class="pre-colorfs " style="color: #ff931e;">Can I scan shiny, black, and transparent
-                            material with Freescan UE?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">Can I scan shiny, black, and transparent
+                            material with Freescan UE?</h3>
                         <div class="left-border">
                             <p class="text-white ">You can scan shiny and black material with Freescan UE, but
                                 transparent object needs developer spray because the transparent object doesn't reflect
                                 the lights. It observes the light. </p>
                         </div>
-                        <h5 class="pre-colorfs " style="color: #ff931e;">What is the smallest object Freescan UE can
-                            scan?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">What is the smallest object Freescan UE can
+                            scan?</h3>
                         <div class="left-border">
                             <p class="text-white ">It is recommended to use freescan UE for objects more than 50mm.</p>
                         </div>
-                        <h5 class="pre-colorfs " style="color: #ff931e;">Why is a laser scanner preferred over a
-                            structured light scanner?What is accuracy, resolution, speed of FreeScan ?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">Why is a laser scanner preferred over a
+                            structured light scanner?What is accuracy, resolution, speed of FreeScan ?</h3>
                         <div class="left-border">
                             <p class="text-white ">FreeScan UE7/UE11 is a blue laser handheld metrology-based scanner
                                 that has high precision and stable repeatability.</p>
                         </div>
 
-                        <h5 class="pre-colorfs " style="color: #ff931e;">What is the largest object Freescan UE can
-                            scan?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">What is the largest object Freescan UE can
+                            scan?</h3>
                         <div class="left-border">
                             <p class="text-white ">Freescan UE can scan large objects such as 2 Wheeler Frames,
                                 Automotive BIW bodies, Aircraft Interiors, Large Vehicle Interiors, Extra Large Pumps
                                 and Valves.</p>
                         </div>
-                        <h5 class="pre-colorfs " style="color: #ff931e;">Can Freescan UE light fall into the human body?
-                            Is it harmful?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">Can Freescan UE light fall into the human body?
+                            Is it harmful?</h3>
                         <div class="left-border">
                             <p class="text-white ">Yes, it's okay if lights fall in your body when you 3d Scan as it
                                 uses a blue laser of Class 2M certificate, which is harmless to humans.</p>
                         </div>
-                        <h5 class="pre-colorfs " style="color: #ff931e;">What is the accuracy, resolution, and speed of
-                            FreeScan UE7?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">What is the accuracy, resolution, and speed of
+                            FreeScan UE7?</h3>
                         <div class="left-border">
                             <p class="text-white ">Freescan UE7 has an accuracy of 0.02 with a resolution of 0.05 mm and
                                 a speed of 6,50,000 points/sec, perfect for scanning large parts with high accuracy.</p>
                         </div>
-                        <h5 class="pre-colorfs " style="color: #ff931e;">What is the accuracy, resolution, and speed of
-                            FreeScan UE11?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">What is the accuracy, resolution, and speed of
+                            FreeScan UE11?</h3>
                         <div class="left-border">
                             <p class="text-white ">Freescan UE11 has an accuracy of 0.02 with a resolution of 0.05 mm
                                 and a speed of 10,20,000 points/sec, perfect for rapid scanning while maintaining high
                                 accuracy.</p>
                         </div>
-                        <h5 class="pre-colorfs " style="color: #ff931e;">What should be the distance between the marker
-                            stickers?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">What should be the distance between the marker
+                            stickers?</h3>
                         <div class="left-border">
                             <p class="text-white ">Depending on the curvature, the distance should be between 8cm - 15cm
                                 for flat surfaces and less for curved surfaces.</p>
                         </div>
-                        <h5 class="pre-colorfs " style="color: #ff931e;">What can be done when the object is small
-                            enough not to stick the markers?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">What can be done when the object is small
+                            enough not to stick the markers?</h3>
                         <div class="left-border">
                             <p class="text-white ">It is not necessary to stick markers all over the parts. If the part
                                 is small, You can stick markers on a reference table and place the object to be scanned
                                 on it.</p>
                         </div>
-                        <h5 class="pre-colorfs " style="color: #ff931e;">How often should I calibrate the Freescan UE?
-                        </h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">How often should I calibrate the Freescan UE?
+                        </h3>
                         <div class="left-border">
                             <p class="text-white ">You should calibrate the scanner when you carry it to a new place or
                                 if the scanner experiences jerks during the transport.</p>
                         </div>
-                        <h5 class="pre-colorfs " style="color: #ff931e;">What types of scan data format can I export
-                            with the Freescan UE scanner?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">What types of scan data format can I export
+                            with the Freescan UE scanner?</h3>
                         <div class="left-border">
                             <p class="text-white ">OBJ, STL, ASC, PLY, P3, 3MF. These are the format in which scan
                                 output can be acquired.</p>
                         </div>
-                        <h5 class="pre-colorfs " style="color: #ff931e;">Can I get accurate dimensions with just the STL
-                            file format of the scan data?</h5>
+                        <h3 class="pre-colorfs " style="color: #ff931e;">Can I get accurate dimensions with just the STL
+                            file format of the scan data?</h3>
                         <div class="left-border">
                             <p class="text-white ">Yes, you can get accurate dimensions with the help of Geomagic
                                 Control X software.</p>

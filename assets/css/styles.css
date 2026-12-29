@@ -257,16 +257,22 @@ footer.main-footer {
 
 /*faq*/
 
-.faq h5.pre-color::before {
+.faq h5.pre-color::before,
+.faq h3.pre-color::before {
     content: "-";
     margin-right: 20px;
     font-size: 28px;
 }
 
-.faq h5.pre-color.collapsed::before {
+.faq h5.pre-color.collapsed::before,
+.faq h3.pre-color.collapsed::before {
     content: "+";
     margin-right: 20px;
     font-size: 28px;
+}
+
+.faq h3.pre-color {
+    font-size: 1.25rem;
 }
 
 .left-border {

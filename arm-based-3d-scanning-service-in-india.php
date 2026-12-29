@@ -550,10 +550,10 @@
    <section id="faq" class="faq pre-bg-grey section-padding faq-link" id="faq">
       <div class="container">
          <div class="row">
-            <h4 class="text-uppercase text-white mt-2 mb-4 mx-lg-0 mx-2">Frequently asked questions </h4>
+            <h2 class="text-uppercase text-white mt-2 mb-4 mx-lg-0 mx-2" style=\"font-size: 1.5rem;\">Frequently asked questions </h2>
             <div class="col-md-12 text-left px-lg-0">
-               <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample" aria-expanded="false"
-                  aria-controls="collapseExample">What are the applications of laser arm 3D scanners?</h5>
+               <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample" aria-expanded="false"
+                  aria-controls="collapseExample">What are the applications of laser arm 3D scanners?</h3>
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample">It is ideal for inspection and quality control,
                      point cloud comparison with CAD, reverse engineering, rapid prototyping, and <a
@@ -563,8 +563,8 @@
                </div>
                <div class="col-md-12 text-left px-lg-0">
                </div>
-               <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample1" aria-expanded="false"
-                  aria-controls="collapseExample">How big can I scan using an arm Laser 3D scanning?</h5>
+               <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample1" aria-expanded="false"
+                  aria-controls="collapseExample">How big can I scan using an arm Laser 3D scanning?</h3>
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample1">You can 3D scan objects from 100 mm to a maximum
                      of 500 mm sized items. However, it's possible to 3D scan an even bigger object by using <a
@@ -573,23 +573,23 @@
                </div>
                <div class="col-md-12 text-left px-lg-0">
                </div>
-               <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample3" aria-expanded="false"
-                  aria-controls="collapseExample">What can I 3D scan using arm laser 3d scanners?</h5>
+               <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample3" aria-expanded="false"
+                  aria-controls="collapseExample">What can I 3D scan using arm laser 3d scanners?</h3>
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample3">3D Scanning of sheet metal components, Die
                      casting parts, plastic components, two-wheeler bike frames with many holes positions, and butting
                      surfaces, or any medium-size objects that have got 2D geometric features and freeform shapes.</p>
                </div>
-               <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample4" aria-expanded="false"
-                  aria-controls="collapseExample">Can I move the parts while 3D Scanning using the Faro arm?</h5>
+               <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample4" aria-expanded="false"
+                  aria-controls="collapseExample">Can I move the parts while 3D Scanning using the Faro arm?</h3>
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample4">Movement during the Scanning will cause scanning
                      inaccuracies, which means that while scanning with a CMM arm, it is important for the proposed part
                      or parts to be motionless.</p>
                </div>
-               <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample5" aria-expanded="false"
+               <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample5" aria-expanded="false"
                   aria-controls="collapseExample">What are the cities in India where you provide 3D scanning services?
-               </h5>
+               </h3>
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample5">We provide 3D scanning services in India's
                      populous metro cities, mainly 3D Scanning in <a
@@ -597,9 +597,9 @@
                         href="3d-scanning-service-in-mumbai.php">Mumbai</a>, <a
                         href="3d-scanning-service-in-pune.php">Pune</a>, Bangalore, New Delhi, and Chandigarh. </p>
                </div>
-               <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample6" aria-expanded="false"
+               <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample6" aria-expanded="false"
                   aria-controls="collapseExample">Does the faro scanner give CAD output directly from the physical
-                  component?</h5>
+                  component?</h3>
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample6">No, 3D scanners directly manufacture ready 3D
                      models. There is a <a href="scan-to-cad-service.php">digital reverse engineering</a> process that

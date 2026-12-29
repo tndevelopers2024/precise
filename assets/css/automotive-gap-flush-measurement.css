@@ -1473,7 +1473,8 @@
     user-select: none;
 }
 
-.faq-card-header h4 {
+.faq-card-header h4,
+.faq-card-header h3 {
     font-size: 16px;
     font-weight: 700;
     color: #2b2b2b;

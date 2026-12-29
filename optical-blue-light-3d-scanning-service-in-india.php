@@ -558,10 +558,10 @@
    <section id="faq" class="faq pre-bg-grey section-padding faq-link" id="faq">
       <div class="container">
          <div class="row">
-            <h4 class="text-uppercase text-white mt-2 mb-4 mx-lg-0 mx-2">Frequently asked questions </h4>
+            <h2 class="text-uppercase text-white mt-2 mb-4 mx-lg-0 mx-2" style=\"font-size: 1.5rem;\">Frequently asked questions </h2>
             <div class="col-md-12 text-left px-lg-0">
-               <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample" aria-expanded="false"
-                  aria-controls="collapseExample">What size objects can you 3D scan by Gom 3D scanners?</h5>
+               <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample" aria-expanded="false"
+                  aria-controls="collapseExample">What size objects can you 3D scan by Gom 3D scanners?</h3>
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample">We Precise3DM equipped with four measuring volumes
                      that enable us to scan smaller coins to a bigger plane. Additionally, we also have a photogrammetry
@@ -570,8 +570,8 @@
                </div>
                <div class="col-md-12 text-left px-lg-0">
                </div>
-               <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample1" aria-expanded="false"
-                  aria-controls="collapseExample">Do you provide an onsite 3D scanning service with Gom?</h5>
+               <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample1" aria-expanded="false"
+                  aria-controls="collapseExample">Do you provide an onsite 3D scanning service with Gom?</h3>
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample1">Yes, we provide onsite 3D Scanning in any part of
                      the country. You need to fill out Gom onsite <a href="3d-scanning-services-in-india.php">3D
@@ -583,8 +583,8 @@
                </div>
                <div class="col-md-12 text-left px-lg-0">
                </div>
-               <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample3" aria-expanded="false"
-                  aria-controls="collapseExample">What are components that can be 3d scanned using Gom 3D scanner?</h5>
+               <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample3" aria-expanded="false"
+                  aria-controls="collapseExample">What are components that can be 3d scanned using Gom 3D scanner?</h3>
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample3">3D Scanning of entire aerospace,3D Scanning of
                      full car interior and exterior, 3D Scanning of heavy machines,3D Scanning of large-sized

@@ -453,11 +453,11 @@
    <section id="faq" class="faq pre-bg-grey section-padding faq-link" id="faq">
       <div class="container">
          <div class="row">
-            <h4 class="text-uppercase text-white mt-2 mb-4 mx-lg-0 mx-2">Frequently asked questions </h4>
+            <h2 class="text-uppercase text-white mt-2 mb-4 mx-lg-0 mx-2" style=\"font-size: 1.5rem;\">Frequently asked questions </h2>
             <div class="col-md-12 text-left px-lg-0">
-               <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample" aria-expanded="false"
+               <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample" aria-expanded="false"
                   aria-controls="collapseExample">Is there any specific environment required during long-range laser 3D
-                  scanning?</h5>
+                  scanning?</h3>
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample">There is no controlled environment required, as
                      The <a href="long-range-3d-scanner-india-faro-focus-350.php">Focus S 350</a> provides scanning
@@ -466,8 +466,8 @@
                </div>
                <div class="col-md-12 text-left px-lg-0">
                </div>
-               <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample1" aria-expanded="false"
-                  aria-controls="collapseExample">What is the output format of a long-range 3D scanning service?</h5>
+               <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample1" aria-expanded="false"
+                  aria-controls="collapseExample">What is the output format of a long-range 3D scanning service?</h3>
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample1">Typically long-range <a
                         href="3d-services-in-india.php">3D scanners</a> provide point cloud data as output .xyz ,.obj
@@ -476,8 +476,8 @@
                </div>
                <div class="col-md-12 text-left px-lg-0">
                </div>
-               <h5 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample3" aria-expanded="false"
-                  aria-controls="collapseExample">What can you 3D scan with long-range 3D scanners?</h5>
+               <h3 class="pre-color collapsed" data-toggle="collapse" href="#collapseExample3" aria-expanded="false"
+                  aria-controls="collapseExample">What can you 3D scan with long-range 3D scanners?</h3>
                <div class="left-border">
                   <p class="collapse text-white" id="collapseExample3">3D Scanning of Building, 3D Scanning of
                      historical temples,3D Scanning of the entire plant, big ships, and aeroplane and much more very

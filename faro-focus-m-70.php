@@ -500,9 +500,9 @@
     <section id="faq" class="faq section-padding">
         <div class="container">
             <div class="row faqsectionforscroll">
-                <h4 class="text-uppercase text-white mt-2 mb-4 mx-lg-0 mx-2">Frequently asked questions </h4>
+                <h2 class="text-uppercase text-white mt-2 mb-4 mx-lg-0 mx-2" style=\"font-size: 1.5rem;\">Frequently asked questions </h2>
                 <div class="col-md-12 text-left px-lg-0">
-                    <h5 class="pre-color">What size objects can you 3D Scan by GOM 3D Scanners?</h5>
+                    <h3 class="pre-color">What size objects can you 3D Scan by GOM 3D Scanners?</h3>
                     <div class="left-border">
                         <p class="text-white">We Precise3DM are equipped with four measuring volumes that enable us to
                             scan things from small coins to entire aeroplanes. Additionally, we also have a
@@ -513,7 +513,7 @@
                     </div>
                     <div class="col-md-12 text-left px-lg-0">
                     </div>
-                    <h5 class="pre-color ">Do you provide an on-site 3D Scanning Service with GOM?</h5>
+                    <h3 class="pre-color ">Do you provide an on-site 3D Scanning Service with GOM?</h3>
                     <div class="left-border">
                         <p class="text-white ">Yes, we provide on-site 3D Scanning in any part of the country. You need
                             to fill out our GOM on-site 3D scanning service form. Our GOM 3D scanner expert near your
@@ -523,7 +523,7 @@
                     </div>
                     <div class="col-md-12 text-left px-lg-0">
                     </div>
-                    <h5 class="pre-color">What are the components that can be 3D scanned using GOM 3D scanner?</h5>
+                    <h3 class="pre-color">What are the components that can be 3D scanned using GOM 3D scanner?</h3>
                     <div class="left-border">
                         <p class="text-white ">3D Scanning of entire aeroplane, 3D Scanning of full car interior and
                             exterior, 3D Scanning of heavy machines, 3D Scanning of large-sized castings, 3D Scanning of

@@ -145,10 +145,14 @@
 .backfs{
     background-color: #212121;
 }
-.backfs h5.pre-colorfs::before {
+.backfs h5.pre-colorfs::before,
+.backfs h3.pre-colorfs::before {
     content: "-";
     margin-right: 20px;
     font-size: 28px;
+}
+.backfs h3.pre-colorfs {
+    font-size: 1.25rem;
 }
 .left-border {
     padding-left: 30px;
@@ -294,10 +298,14 @@
   .backfs{
     background-color: #212121;
 }
-.backfs h5.pre-colorfs::before {
+.backfs h5.pre-colorfs::before,
+.backfs h3.pre-colorfs::before {
     content: "-";
     margin-right: 20px;
     font-size: 28px;
+}
+.backfs h3.pre-colorfs {
+    font-size: 1.25rem;
 }
 .left-border {
     padding-left: 30px;

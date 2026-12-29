@@ -42,7 +42,7 @@ ini_set('max_execution_time', '-1');
 
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="assets/css/home.css">
-    <link rel="stylesheet" href="freeue7.css">
+    <link rel="stylesheet" href="assets/css/freeue7.css">
     <link rel="stylesheet" href="assets/css/scanner-styles.css">
     <link rel="stylesheet" type="text/css" href="assets/css/new.css">
     <link rel="stylesheet" href="assets/css/owl.carousel.min.css">

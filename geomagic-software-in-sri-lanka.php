@@ -639,7 +639,7 @@ $meta_description = "The World's Most Trusted Reverse Engineering & 3D Inspectio
                 <div class="gsisl-faq-item active">
                     <div class="gsisl-faq-header">
                         <span class="gsisl-faq-icon"></span>
-                        <span class="gsisl-faq-title">What is Geomagic Design X?</span>
+                        <h3 class="gsisl-faq-title">What is Geomagic Design X?</h3>
                     </div>
                     <div class="gsisl-faq-body-wrapper">
                         <div class="gsisl-faq-body">
@@ -654,7 +654,7 @@ $meta_description = "The World's Most Trusted Reverse Engineering & 3D Inspectio
                 <div class="gsisl-faq-item">
                     <div class="gsisl-faq-header">
                         <span class="gsisl-faq-icon"></span>
-                        <span class="gsisl-faq-title">What is Geomagic Control X used for?</span>
+                        <h3 class="gsisl-faq-title">What is Geomagic Control X used for?</h3>
                     </div>
                     <div class="gsisl-faq-body-wrapper">
                         <div class="gsisl-faq-body">
@@ -669,7 +669,7 @@ $meta_description = "The World's Most Trusted Reverse Engineering & 3D Inspectio
                 <div class="gsisl-faq-item">
                     <div class="gsisl-faq-header">
                         <span class="gsisl-faq-icon"></span>
-                        <span class="gsisl-faq-title">What is Geomagic Wrap?</span>
+                        <h3 class="gsisl-faq-title">What is Geomagic Wrap?</h3>
                     </div>
                     <div class="gsisl-faq-body-wrapper">
                         <div class="gsisl-faq-body">
@@ -684,7 +684,7 @@ $meta_description = "The World's Most Trusted Reverse Engineering & 3D Inspectio
                 <div class="gsisl-faq-item">
                     <div class="gsisl-faq-header">
                         <span class="gsisl-faq-icon"></span>
-                        <span class="gsisl-faq-title">Can I try Geomagic before purchasing?</span>
+                        <h3 class="gsisl-faq-title">Can I try Geomagic before purchasing?</h3>
                     </div>
                     <div class="gsisl-faq-body-wrapper">
                         <div class="gsisl-faq-body">
@@ -699,7 +699,7 @@ $meta_description = "The World's Most Trusted Reverse Engineering & 3D Inspectio
                 <div class="gsisl-faq-item">
                     <div class="gsisl-faq-header">
                         <span class="gsisl-faq-icon"></span>
-                        <span class="gsisl-faq-title">Does Precise3DM provide training?</span>
+                        <h3 class="gsisl-faq-title">Does Precise3DM provide training?</h3>
                     </div>
                     <div class="gsisl-faq-body-wrapper">
                         <div class="gsisl-faq-body">
@@ -714,7 +714,7 @@ $meta_description = "The World's Most Trusted Reverse Engineering & 3D Inspectio
                 <div class="gsisl-faq-item">
                     <div class="gsisl-faq-header">
                         <span class="gsisl-faq-icon"></span>
-                        <span class="gsisl-faq-title">What support is included?</span>
+                        <h3 class="gsisl-faq-title">What support is included?</h3>
                     </div>
                     <div class="gsisl-faq-body-wrapper">
                         <div class="gsisl-faq-body">
@@ -729,7 +729,7 @@ $meta_description = "The World's Most Trusted Reverse Engineering & 3D Inspectio
                 <div class="gsisl-faq-item">
                     <div class="gsisl-faq-header">
                         <span class="gsisl-faq-icon"></span>
-                        <span class="gsisl-faq-title">Which CAD software is supported?</span>
+                        <h3 class="gsisl-faq-title">Which CAD software is supported?</h3>
                     </div>
                     <div class="gsisl-faq-body-wrapper">
                         <div class="gsisl-faq-body">

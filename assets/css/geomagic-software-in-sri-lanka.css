@@ -495,6 +495,14 @@ body {
     color: #444;
 }
 
+.gsisl-faq-header h3.gsisl-faq-title {
+    font-size: inherit;
+    font-weight: inherit;
+    color: inherit;
+    margin: 0;
+    line-height: inherit;
+}
+
 .gsisl-faq-icon {
     color: var(--gsisl-orange, #f89c1e);
     font-size: 1.5rem;
